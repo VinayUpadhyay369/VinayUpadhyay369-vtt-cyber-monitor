@@ -1,0 +1,104 @@
+name: VTT Technology & Cyber Intelligence 90-Minute Monitor
+
+on:
+  schedule:
+    # Exact 90-minute 24/7 cadence:
+    # 00:00, 01:30, 03:00, 04:30, 06:00, 07:30, 09:00, 10:30,
+    # 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00, 22:30 UTC
+    - cron: '0 */3 * * *'
+    - cron: '30 1,4,7,10,13,16,19,22 * * *'
+  workflow_dispatch:
+    inputs:
+      publish_mode:
+        description: 'Buffer ShareMode (addToQueue or shareNow)'
+        required: false
+        default: 'addToQueue'
+        type: choice
+        options:
+          - addToQueue
+          - shareNow
+      dry_run:
+        description: 'Run scan, rubric, Buffer dedupe, and Bento render without pushing/publishing'
+        required: false
+        default: false
+        type: boolean
+      min_score:
+        description: 'Minimum VTT rubric score threshold (0-100)'
+        required: false
+        default: '85'
+        type: string
+      initial_lookback_hours:
+        description: 'Lookback hours if ledger.json has no previous cutoff yet'
+        required: false
+        default: '48'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vtt-cyber-monitor-90m
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    name: 90-Minute Cyber Intelligence Scan & Publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Install Playwright Chromium with OS dependencies
+        run: python -m playwright install --with-deps chromium
+
+      - name: Configure Git author for automated asset & ledger commits
+        run: |
+          git config user.name "VTT Cyber Monitor Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Run VTT 90-Minute Technology & Cyber Intelligence Monitor
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_ORG_ID: '6a24471ec35a1b9f38b08a7a'
+          BUFFER_CHANNEL_ID: '6adddd022f1f5ed648c718d5'
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REF_NAME: 'main'
+          PUBLISH_MODE: ${{ inputs.publish_mode || 'addToQueue' }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+          MIN_SCORE: ${{ inputs.min_score || '85' }}
+          INITIAL_LOOKBACK_HOURS: ${{ inputs.initial_lookback_hours || '48' }}
+        run: |
+          ARGS="--mode ${PUBLISH_MODE} --min-score ${MIN_SCORE} --initial-lookback-hours ${INITIAL_LOOKBACK_HOURS}"
+          if [ "${DRY_RUN}" = "true" ]; then
+            ARGS="${ARGS} --dry-run"
+          else
+            ARGS="${ARGS} --git-push"
+          fi
+          python monitor_90m.py ${ARGS}
+
+      - name: Upload run report & Bento visual artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vtt-cyber-monitor-run-${{ github.run_number }}
+          path: |
+            last_run_report.json
+            published_assets/**/*.png
+          if-no-files-found: ignore
+          retention-days: 7

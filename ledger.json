@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "last_successful_scan_utc": null,
+  "last_published_at_utc": null,
+  "lookback_overlap_minutes": 15,
+  "total_runs": 0,
+  "published_items": [],
+  "seen_uids": {},
+  "recent_runs": []
+}
