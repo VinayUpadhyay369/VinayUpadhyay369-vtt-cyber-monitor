@@ -1,10 +1,76 @@
 {
   "version": 1,
-  "last_successful_scan_utc": null,
-  "last_published_at_utc": null,
+  "last_successful_scan_utc": "2026-12-06T20:50:29Z",
+  "last_published_at_utc": "2026-12-06T20:50:29Z",
   "lookback_overlap_minutes": 15,
-  "total_runs": 0,
-  "published_items": [],
-  "seen_uids": {},
-  "recent_runs": []
+  "total_runs": 1,
+  "published_items": [
+    {
+      "uid": "qatar_ncsa_b50d22d46cb973e8",
+      "source": "Qatar NCSA",
+      "domain": "ics_ot_critical_infra",
+      "title": "CODESYS Control Remote Code Execution Vulnerability (PLC2SHELL)",
+      "url": "https://ncsa.gov.qa/en/media/cybersecurity-advisories/584113",
+      "cves": [
+        "CVE-2026-127148"
+      ],
+      "score": 100,
+      "buffer_post_id": "6b15caac47f48793951bd25c",
+      "buffer_mode": "addToQueue",
+      "image_path": "published_assets/2026-12-06/20261206_205029_codesys-control-remote-code-execution.png",
+      "image_url": "https://raw.githubusercontent.com/VinayUpadhyay369/VinayUpadhyay369-vtt-cyber-monitor/main/published_assets/2026-12-06/20261206_205029_codesys-control-remote-code-execution.png",
+      "published_at_utc": "2026-12-06T20:50:29Z"
+    }
+  ],
+  "seen_uids": {
+    "qatar_ncsa_b50d22d46cb973e8": "2026-12-06T20:50:29Z",
+    "cisa_kev_670909de15648890": "2026-12-06T20:50:29Z",
+    "cisa_kev_2242462bee56832b": "2026-12-06T20:50:29Z",
+    "cisa_kev_608ca118a6b472b4": "2026-12-06T20:50:29Z",
+    "cisa_kev_a72ee50274fae0e9": "2026-12-06T20:50:29Z",
+    "cisco_psirt_d2431cc217e8804a": "2026-12-06T20:50:29Z",
+    "qatar_ncsa_f3cf5d61f74ef486": "2026-12-06T20:50:29Z",
+    "the_hacker_news_af1bb1136a601254": "2026-12-06T20:50:29Z",
+    "the_hacker_news_b8b355ffbd6836f1": "2026-12-06T20:50:29Z",
+    "the_hacker_news_d7d1e6ef4e8e97e8": "2026-12-06T20:50:29Z",
+    "the_hacker_news_b05de738a6900c14": "2026-12-06T20:50:29Z",
+    "bleepingcomputer_b6200fcfe71a0688": "2026-12-06T20:50:29Z",
+    "microsoft_msrc_50c76c7cce0ee1fa": "2026-12-06T20:50:29Z",
+    "bleepingcomputer_af2a0e66b5ac4646": "2026-12-06T20:50:29Z",
+    "bleepingcomputer_4462b1e08640ceaf": "2026-12-06T20:50:29Z",
+    "bleepingcomputer_91006484c4af0b05": "2026-12-06T20:50:29Z",
+    "bleepingcomputer_80883d8de013bf64": "2026-12-06T20:50:29Z",
+    "securityweek_9b4ee5864f26556e": "2026-12-06T20:50:29Z",
+    "the_hacker_news_0f9e8f4b7fae00b3": "2026-12-06T20:50:29Z",
+    "the_hacker_news_7a17d31498e47970": "2026-12-06T20:50:29Z",
+    "bleepingcomputer_9f2a0469c09c6811": "2026-12-06T20:50:29Z",
+    "microsoft_msrc_db34bddd80ba0ded": "2026-12-06T20:50:29Z",
+    "bleepingcomputer_dc35364b1bee2a1a": "2026-12-06T20:50:29Z",
+    "the_hacker_news_51668550c68f144d": "2026-12-06T20:50:29Z",
+    "bleepingcomputer_2762bcf77240ab73": "2026-12-06T20:50:29Z",
+    "microsoft_msrc_912ee54caf86e2f0": "2026-12-06T20:50:29Z",
+    "microsoft_msrc_3ad360a1cfef2c94": "2026-12-06T20:50:29Z",
+    "microsoft_msrc_a43aad0a8ef60c99": "2026-12-06T20:50:29Z",
+    "microsoft_msrc_59b35444f391af15": "2026-12-06T20:50:29Z",
+    "microsoft_msrc_5dbaad7e1ae0414e": "2026-12-06T20:50:29Z",
+    "microsoft_msrc_9e5597f2980555c3": "2026-12-06T20:50:29Z",
+    "microsoft_msrc_fa662ccbcd1b16a7": "2026-12-06T20:50:29Z",
+    "microsoft_msrc_5958567ac7722e5f": "2026-12-06T20:50:29Z",
+    "microsoft_msrc_cf28045e9760f937": "2026-12-06T20:50:29Z",
+    "microsoft_msrc_262b5fdde428cd44": "2026-12-06T20:50:29Z",
+    "microsoft_msrc_d567a07ea74a3242": "2026-12-06T20:50:29Z"
+  },
+  "recent_runs": [
+    {
+      "run_utc": "2026-12-06T20:50:29Z",
+      "cutoff_utc": "2026-12-04T20:50:29Z",
+      "status": "published",
+      "healthy_sources": 8,
+      "fetched": 214,
+      "in_window": 38,
+      "qualifying": 11,
+      "published_post_id": "6b15caac47f48793951bd25c",
+      "published_title": "CODESYS Control Remote Code Execution Vulnerability (PLC2SHELL)"
+    }
+  ]
 }
