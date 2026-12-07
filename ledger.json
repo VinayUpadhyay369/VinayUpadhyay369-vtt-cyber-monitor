@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_successful_scan_utc": "2026-12-07T03:41:18Z",
+  "last_successful_scan_utc": "2026-12-07T08:48:50Z",
   "last_published_at_utc": "2026-12-06T20:50:29Z",
   "lookback_overlap_minutes": 15,
-  "total_runs": 3,
+  "total_runs": 4,
   "published_items": [
     {
       "uid": "qatar_ncsa_b50d22d46cb973e8",
@@ -23,7 +23,7 @@
     }
   ],
   "seen_uids": {
-    "qatar_ncsa_b50d22d46cb973e8": "2026-12-07T03:41:18Z",
+    "qatar_ncsa_b50d22d46cb973e8": "2026-12-07T08:48:50Z",
     "cisa_kev_670909de15648890": "2026-12-06T20:50:29Z",
     "cisa_kev_2242462bee56832b": "2026-12-06T20:50:29Z",
     "cisa_kev_608ca118a6b472b4": "2026-12-06T20:50:29Z",
@@ -60,7 +60,12 @@
     "microsoft_msrc_262b5fdde428cd44": "2026-12-06T20:50:29Z",
     "microsoft_msrc_d567a07ea74a3242": "2026-12-06T20:50:29Z",
     "bleepingcomputer_f510aca221414be0": "2026-12-07T02:20:26Z",
-    "bleepingcomputer_254aa3addf80eca7": "2026-12-07T02:20:26Z"
+    "bleepingcomputer_254aa3addf80eca7": "2026-12-07T02:20:26Z",
+    "bleepingcomputer_8885328e5b7d856f": "2026-12-07T08:48:50Z",
+    "the_hacker_news_974b026206af03ed": "2026-12-07T08:48:50Z",
+    "securityweek_d2e96eb3b010faf5": "2026-12-07T08:48:50Z",
+    "the_hacker_news_c392c9f11f9b43a5": "2026-12-07T08:48:50Z",
+    "the_hacker_news_d47b27caea1a3b19": "2026-12-07T08:48:50Z"
   },
   "recent_runs": [
     {
@@ -94,6 +99,19 @@
       "in_window": 1,
       "qualifying": 1,
       "published_post_id": null,
+      "published_title": null
+    },
+    {
+      "run_utc": "2026-12-07T08:48:50Z",
+      "cutoff_utc": "2026-12-07T03:26:18Z",
+      "status": "no_qualifying_story",
+      "healthy_sources": 8,
+      "fetched": 210,
+      "in_window": 6,
+      "qualifying": 4,
+      "published_post_id": null,
+      "published_asset_id": null,
+      "external_link": null,
       "published_title": null
     }
   ]
