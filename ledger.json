@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_successful_scan_utc": "2026-12-07T08:48:50Z",
+  "last_successful_scan_utc": "2026-12-07T22:41:11Z",
   "last_published_at_utc": "2026-12-06T20:50:29Z",
   "lookback_overlap_minutes": 15,
-  "total_runs": 4,
+  "total_runs": 5,
   "published_items": [
     {
       "uid": "qatar_ncsa_b50d22d46cb973e8",
@@ -23,7 +23,7 @@
     }
   ],
   "seen_uids": {
-    "qatar_ncsa_b50d22d46cb973e8": "2026-12-07T08:48:50Z",
+    "qatar_ncsa_b50d22d46cb973e8": "2026-12-07T22:41:11Z",
     "cisa_kev_670909de15648890": "2026-12-06T20:50:29Z",
     "cisa_kev_2242462bee56832b": "2026-12-06T20:50:29Z",
     "cisa_kev_608ca118a6b472b4": "2026-12-06T20:50:29Z",
@@ -65,7 +65,29 @@
     "the_hacker_news_974b026206af03ed": "2026-12-07T08:48:50Z",
     "securityweek_d2e96eb3b010faf5": "2026-12-07T08:48:50Z",
     "the_hacker_news_c392c9f11f9b43a5": "2026-12-07T08:48:50Z",
-    "the_hacker_news_d47b27caea1a3b19": "2026-12-07T08:48:50Z"
+    "the_hacker_news_d47b27caea1a3b19": "2026-12-07T08:48:50Z",
+    "cisa_kev_65aa2333d798368d": "2026-12-07T22:41:11Z",
+    "the_hacker_news_1dbd5cbf5b3c184a": "2026-12-07T22:41:11Z",
+    "the_hacker_news_956efe2eaaeed958": "2026-12-07T22:41:11Z",
+    "securityweek_71b117fd7c4c3172": "2026-12-07T22:41:11Z",
+    "securityweek_d8c65cde8ebc6623": "2026-12-07T22:41:11Z",
+    "bleepingcomputer_1df2415a53be03b4": "2026-12-07T22:41:11Z",
+    "securityweek_607d7a60b0b94a61": "2026-12-07T22:41:11Z",
+    "bleepingcomputer_db1e4dcb38ccd327": "2026-12-07T22:41:11Z",
+    "bleepingcomputer_a15df84be2b30bef": "2026-12-07T22:41:11Z",
+    "securityweek_34ea22e018d677f6": "2026-12-07T22:41:11Z",
+    "the_hacker_news_1a07e12a8e60d38c": "2026-12-07T22:41:11Z",
+    "the_hacker_news_9d4ae8c6f1650d71": "2026-12-07T22:41:11Z",
+    "the_hacker_news_c063b07ca1a72bf9": "2026-12-07T22:41:11Z",
+    "securityweek_e1ba59f1220dae49": "2026-12-07T22:41:11Z",
+    "bleepingcomputer_f2ab31f6807978be": "2026-12-07T22:41:11Z",
+    "bleepingcomputer_833515b4da55873c": "2026-12-07T22:41:11Z",
+    "bleepingcomputer_fea6f4cb232771dd": "2026-12-07T22:41:11Z",
+    "bleepingcomputer_9aba00800b2e5f0f": "2026-12-07T22:41:11Z",
+    "bleepingcomputer_1b0b417bf972cca8": "2026-12-07T22:41:11Z",
+    "securityweek_0b8706de56fb5dbc": "2026-12-07T22:41:11Z",
+    "securityweek_3def03fd447b4d51": "2026-12-07T22:41:11Z",
+    "bleepingcomputer_92e2f38440289096": "2026-12-07T22:41:11Z"
   },
   "recent_runs": [
     {
@@ -109,6 +131,19 @@
       "fetched": 210,
       "in_window": 6,
       "qualifying": 4,
+      "published_post_id": null,
+      "published_asset_id": null,
+      "external_link": null,
+      "published_title": null
+    },
+    {
+      "run_utc": "2026-12-07T22:41:11Z",
+      "cutoff_utc": "2026-12-07T08:33:50Z",
+      "status": "no_qualifying_story",
+      "healthy_sources": 8,
+      "fetched": 210,
+      "in_window": 23,
+      "qualifying": 3,
       "published_post_id": null,
       "published_asset_id": null,
       "external_link": null,
