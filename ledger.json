@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_successful_scan_utc": "2026-12-06T20:50:29Z",
+  "last_successful_scan_utc": "2026-12-07T02:20:26Z",
   "last_published_at_utc": "2026-12-06T20:50:29Z",
   "lookback_overlap_minutes": 15,
-  "total_runs": 1,
+  "total_runs": 2,
   "published_items": [
     {
       "uid": "qatar_ncsa_b50d22d46cb973e8",
@@ -23,7 +23,7 @@
     }
   ],
   "seen_uids": {
-    "qatar_ncsa_b50d22d46cb973e8": "2026-12-06T20:50:29Z",
+    "qatar_ncsa_b50d22d46cb973e8": "2026-12-07T02:20:26Z",
     "cisa_kev_670909de15648890": "2026-12-06T20:50:29Z",
     "cisa_kev_2242462bee56832b": "2026-12-06T20:50:29Z",
     "cisa_kev_608ca118a6b472b4": "2026-12-06T20:50:29Z",
@@ -58,7 +58,9 @@
     "microsoft_msrc_5958567ac7722e5f": "2026-12-06T20:50:29Z",
     "microsoft_msrc_cf28045e9760f937": "2026-12-06T20:50:29Z",
     "microsoft_msrc_262b5fdde428cd44": "2026-12-06T20:50:29Z",
-    "microsoft_msrc_d567a07ea74a3242": "2026-12-06T20:50:29Z"
+    "microsoft_msrc_d567a07ea74a3242": "2026-12-06T20:50:29Z",
+    "bleepingcomputer_f510aca221414be0": "2026-12-07T02:20:26Z",
+    "bleepingcomputer_254aa3addf80eca7": "2026-12-07T02:20:26Z"
   },
   "recent_runs": [
     {
@@ -71,6 +73,17 @@
       "qualifying": 11,
       "published_post_id": "6b15caac47f48793951bd25c",
       "published_title": "CODESYS Control Remote Code Execution Vulnerability (PLC2SHELL)"
+    },
+    {
+      "run_utc": "2026-12-07T02:20:26Z",
+      "cutoff_utc": "2026-12-06T20:35:29Z",
+      "status": "no_qualifying_story",
+      "healthy_sources": 8,
+      "fetched": 214,
+      "in_window": 3,
+      "qualifying": 1,
+      "published_post_id": null,
+      "published_title": null
     }
   ]
 }
