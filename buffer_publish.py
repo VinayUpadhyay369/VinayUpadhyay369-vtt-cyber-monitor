@@ -1,35 +1,39 @@
 #!/usr/bin/env python3
-"""Buffer GraphQL publishing and duplicate-check client for Vinay's Take on Tech.
+"""Buffer GraphQL & TUS Media Upload client for Vinay's Take on Tech.
 
-Uses Buffer's live GraphQL API (https://api.buffer.com/graphql) with the
-CreatePostInput schema:
-  - assets: [{image: {url, metadata: {altText}}}]
-  - channelId: "6adddd022f1f5ed648c718d5"
-  - mode: addToQueue | shareNow | shareNext | customScheduled
-  - schedulingType: automatic | notification
+Follows the VTT Product Release Intelligence method:
+  1. Direct TUS upload to https://uploads.buffer.com/uploads -> native Buffer S3 asset ID.
+  2. GraphQL createPost attaching image by native asset `id` + `metadata.altText`.
+  3. Immediate delivery (`shareNow` by default) + post-publish delivery polling
+     (`wait_for_post_delivery`) for verified `status == "sent"`, `sentAt`, and
+     live LinkedIn `externalLink`.
+  4. Full channel history retrieval across `draft`, `scheduled`, and `sent` statuses.
 """
 
 from __future__ import annotations
 
 import argparse
+import base64
 import json
 import os
 import sys
 import time
 import urllib.error
 import urllib.request
+from pathlib import Path
 from typing import Any
 
 BUFFER_GRAPHQL_URL = "https://api.buffer.com/graphql"
+BUFFER_UPLOAD_URL = "https://uploads.buffer.com/uploads"
 DEFAULT_ORGANIZATION_ID = "6a24471ec35a1b9f38b08a7a"
 DEFAULT_CHANNEL_ID = "6adddd022f1f5ed648c718d5"
-VALID_MODES = ("addToQueue", "shareNow", "shareNext", "customScheduled")
+VALID_MODES = ("shareNow", "addToQueue", "shareNext", "customScheduled")
 VALID_SCHEDULING_TYPES = ("automatic", "notification")
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 
 
 class BufferAPIError(RuntimeError):
-    """Raised when a Buffer GraphQL API request fails."""
+    """Raised when a Buffer GraphQL or TUS upload request fails."""
 
 
 def _graphql_request(
@@ -78,6 +82,64 @@ def _graphql_request(
     return data.get("data") or {}
 
 
+def upload_image_tus(
+    api_key: str,
+    file_path: str | Path,
+    *,
+    organization_id: str = DEFAULT_ORGANIZATION_ID,
+    timeout: int = 45,
+) -> dict[str, Any]:
+    """Upload a local PNG/JPG directly to Buffer's TUS endpoint (native S3 asset ID)."""
+    if not api_key or not api_key.strip():
+        raise BufferAPIError("BUFFER_API_KEY is missing or empty.")
+
+    path = Path(file_path)
+    if not path.exists() or not path.is_file():
+        raise BufferAPIError(f"Image file does not exist: {path}")
+
+    raw = path.read_bytes()
+    if not raw:
+        raise BufferAPIError(f"Image file is empty: {path}")
+    if path.suffix.lower() == ".png" and not raw.startswith(PNG_SIGNATURE):
+        raise BufferAPIError(f"File is not a valid PNG signature: {path}")
+
+    filename = path.name
+    fn_b64 = base64.b64encode(filename.encode("utf-8")).decode("ascii")
+    org_b64 = base64.b64encode(organization_id.encode("utf-8")).decode("ascii")
+
+    req = urllib.request.Request(
+        BUFFER_UPLOAD_URL,
+        data=raw,
+        headers={
+            "Authorization": f"Bearer {api_key.strip()}",
+            "Tus-Resumable": "1.0.0",
+            "Content-Type": "application/offset+octet-stream",
+            "Upload-Length": str(len(raw)),
+            "Upload-Metadata": f"filename {fn_b64},organizationId {org_b64}",
+            "User-Agent": "VTT-Cyber-Monitor/1.0",
+        },
+        method="POST",
+    )
+
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            raw_body = resp.read().decode("utf-8", errors="replace")
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace") if exc.fp else ""
+        raise BufferAPIError(f"Buffer TUS upload HTTP {exc.code}: {body[:500]}") from exc
+    except urllib.error.URLError as exc:
+        raise BufferAPIError(f"Buffer TUS upload network error: {exc.reason}") from exc
+
+    try:
+        body = json.loads(raw_body)
+    except json.JSONDecodeError as exc:
+        raise BufferAPIError(f"Buffer TUS upload returned non-JSON: {raw_body[:400]}") from exc
+
+    if not body.get("id") or body.get("status") != "ready":
+        raise BufferAPIError(f"Buffer TUS upload did not return ready asset: {body}")
+    return body
+
+
 def verify_public_image_url(
     image_url: str,
     *,
@@ -85,7 +147,7 @@ def verify_public_image_url(
     delay_seconds: float = 4.0,
     timeout: int = 20,
 ) -> dict[str, Any]:
-    """Verify that a raw.githubusercontent.com PNG URL is publicly reachable (HTTP 200)."""
+    """Verify that a public HTTPS PNG URL is reachable (HTTP 200) with PNG signature."""
     last_error = "Unknown error"
     for attempt in range(1, retries + 1):
         try:
@@ -133,7 +195,7 @@ def fetch_recent_posts(
     limit: int = 50,
     statuses: list[str] | None = None,
 ) -> list[dict[str, Any]]:
-    """Fetch recent Buffer posts on the configured organization and channel for dedupe."""
+    """Fetch recent Buffer posts on the configured organization and channel."""
     query = """
     query FetchChannelPosts($input: PostsInput!, $first: Int) {
       posts(input: $input, first: $first) {
@@ -144,6 +206,7 @@ def fetch_recent_posts(
             shareMode
             dueAt
             sentAt
+            externalLink
             createdAt
             text
           }
@@ -173,21 +236,50 @@ def fetch_recent_posts(
     return posts
 
 
+def fetch_all_channel_history(
+    api_key: str,
+    *,
+    organization_id: str = DEFAULT_ORGANIZATION_ID,
+    channel_id: str = DEFAULT_CHANNEL_ID,
+    per_status_limit: int = 40,
+) -> list[dict[str, Any]]:
+    """Fetch draft, scheduled, and sent Buffer posts so no status bucket is missed."""
+    seen_ids: set[str] = set()
+    merged: list[dict[str, Any]] = []
+    for status in ("draft", "scheduled", "sent"):
+        batch = fetch_recent_posts(
+            api_key,
+            organization_id=organization_id,
+            channel_id=channel_id,
+            limit=per_status_limit,
+            statuses=[status],
+        )
+        for post in batch:
+            pid = str(post.get("id") or "")
+            if pid and pid not in seen_ids:
+                seen_ids.add(pid)
+                merged.append(post)
+    return merged
+
+
 def create_post(
     api_key: str,
     *,
     text: str,
-    image_url: str,
     alt_text: str,
+    image_path: str | Path | None = None,
+    asset_id: str | None = None,
+    image_url: str | None = None,
+    organization_id: str = DEFAULT_ORGANIZATION_ID,
     channel_id: str = DEFAULT_CHANNEL_ID,
-    mode: str = "addToQueue",
+    mode: str = "shareNow",
     scheduling_type: str = "automatic",
     needs_approval: bool = False,
     due_at: str | None = None,
     save_to_draft: bool = False,
     verify_image: bool = True,
 ) -> dict[str, Any]:
-    """Create a Buffer LinkedIn post using the live CreatePostInput GraphQL schema."""
+    """Create a Buffer LinkedIn post via TUS native asset ID (preferred) or URL."""
     if mode not in VALID_MODES:
         raise ValueError(f"Unsupported Buffer mode {mode!r}; expected one of {VALID_MODES}")
     if scheduling_type not in VALID_SCHEDULING_TYPES:
@@ -201,12 +293,48 @@ def create_post(
     if len(cleaned_text) >= 3000:
         raise ValueError(f"Post text must be < 3000 characters (got {len(cleaned_text)}).")
 
-    cleaned_alt = (alt_text or "Vinay's Take on Tech intelligence brief infographic").strip()
+    cleaned_alt = (alt_text or "Vinay's Take on Tech cyber intelligence brief infographic").strip()
     if len(cleaned_alt) > 1000:
         cleaned_alt = cleaned_alt[:997].rsplit(" ", 1)[0].rstrip(" ,;:-") + "..."
 
-    if verify_image:
-        verify_public_image_url(image_url)
+    uploaded_asset: dict[str, Any] | None = None
+    resolved_asset_id = asset_id
+    if image_path and not resolved_asset_id:
+        uploaded_asset = upload_image_tus(
+            api_key,
+            image_path,
+            organization_id=organization_id,
+        )
+        resolved_asset_id = str(uploaded_asset["id"])
+
+    if not resolved_asset_id and not image_url:
+        raise ValueError("Provide image_path, asset_id, or image_url when creating a post.")
+
+    assets: list[dict[str, Any]] = []
+    if resolved_asset_id:
+        assets.append(
+            {
+                "image": {
+                    "id": resolved_asset_id,
+                    "metadata": {
+                        "altText": cleaned_alt,
+                    },
+                }
+            }
+        )
+    elif image_url:
+        if verify_image:
+            verify_public_image_url(image_url)
+        assets.append(
+            {
+                "image": {
+                    "url": image_url,
+                    "metadata": {
+                        "altText": cleaned_alt,
+                    },
+                }
+            }
+        )
 
     mutation = """
     mutation CreateVTTPost($input: CreatePostInput!) {
@@ -220,6 +348,7 @@ def create_post(
             schedulingType
             dueAt
             sentAt
+            externalLink
             createdAt
             channelId
             text
@@ -253,16 +382,7 @@ def create_post(
         "mode": mode,
         "schedulingType": scheduling_type,
         "needsApproval": bool(needs_approval),
-        "assets": [
-            {
-                "image": {
-                    "url": image_url,
-                    "metadata": {
-                        "altText": cleaned_alt,
-                    },
-                }
-            }
-        ],
+        "assets": assets,
     }
     if save_to_draft:
         post_input["saveToDraft"] = True
@@ -277,7 +397,7 @@ def create_post(
         raise BufferAPIError(f"Buffer createPost failed ({typename}): {err_msg}")
 
     post = payload.get("post") or {}
-    return {
+    result: dict[str, Any] = {
         "ok": True,
         "post_id": post.get("id"),
         "status": post.get("status"),
@@ -285,14 +405,62 @@ def create_post(
         "scheduling_type": post.get("schedulingType"),
         "due_at": post.get("dueAt"),
         "sent_at": post.get("sentAt"),
+        "external_link": post.get("externalLink"),
         "created_at": post.get("createdAt"),
         "channel_id": post.get("channelId"),
+        "asset_id": resolved_asset_id,
     }
+    if uploaded_asset:
+        result["uploaded_asset"] = {
+            "id": uploaded_asset.get("id"),
+            "source": uploaded_asset.get("source"),
+            "status": uploaded_asset.get("status"),
+            "image": uploaded_asset.get("image"),
+        }
+    return result
+
+
+def wait_for_post_delivery(
+    api_key: str,
+    post_id: str,
+    *,
+    timeout_sec: int = 90,
+    poll_sec: int = 10,
+) -> dict[str, Any]:
+    """Poll Buffer post status after shareNow to capture verified LinkedIn externalLink."""
+    query = """
+    query PollBufferPost($id: PostId!) {
+      post(input: { id: $id }) {
+        id
+        status
+        shareMode
+        dueAt
+        sentAt
+        externalLink
+        error {
+          message
+        }
+      }
+    }
+    """
+    deadline = time.time() + timeout_sec
+    last: dict[str, Any] = {}
+    while True:
+        data = _graphql_request(api_key, query, {"id": post_id})
+        last = data.get("post") or {}
+        st = last.get("status")
+        if st == "sent":
+            return last
+        if st == "error" or last.get("error"):
+            raise BufferAPIError(f"Buffer delivery failed for {post_id}: {last}")
+        if time.time() >= deadline:
+            return last
+        time.sleep(poll_sec)
 
 
 def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Buffer live GraphQL client for Vinay's Take on Tech"
+        description="Buffer live GraphQL & TUS client for Vinay's Take on Tech"
     )
     parser.add_argument(
         "--org-id",
@@ -307,18 +475,20 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--check-recent",
         action="store_true",
-        help="List recent posts on the channel (read-only API verification)",
+        help="List recent draft/scheduled/sent posts on the channel (read-only verification)",
     )
-    parser.add_argument("--limit", type=int, default=20, help="Number of recent posts to fetch")
+    parser.add_argument("--limit", type=int, default=20, help="Number of posts per status to fetch")
     parser.add_argument("--text", help="LinkedIn caption text")
     parser.add_argument("--text-file", help="Path to UTF-8 file containing LinkedIn caption text")
-    parser.add_argument("--image-url", help="Public HTTPS image URL (raw.githubusercontent.com)")
+    parser.add_argument("--image-path", help="Local PNG/JPG path to upload directly via Buffer TUS")
+    parser.add_argument("--asset-id", help="Pre-uploaded Buffer S3 asset ID")
+    parser.add_argument("--image-url", help="Fallback public HTTPS image URL")
     parser.add_argument("--alt-text", default="", help="Accessibility alt text for the image")
     parser.add_argument(
         "--mode",
         choices=VALID_MODES,
-        default="addToQueue",
-        help="Buffer ShareMode (addToQueue or shareNow)",
+        default="shareNow",
+        help="Buffer ShareMode (default: shareNow)",
     )
     parser.add_argument(
         "--scheduling-type",
@@ -329,9 +499,14 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--due-at", default=None, help="ISO-8601 timestamp for customScheduled")
     parser.add_argument("--save-to-draft", action="store_true", help="Save as Buffer draft")
     parser.add_argument(
+        "--wait-delivery",
+        action="store_true",
+        help="Poll Buffer post delivery until status == sent and capture externalLink",
+    )
+    parser.add_argument(
         "--skip-image-verify",
         action="store_true",
-        help="Skip HTTP 200 PNG check before calling Buffer",
+        help="Skip HTTP 200 PNG check when using fallback --image-url",
     )
     return parser.parse_args(argv)
 
@@ -344,11 +519,11 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     if args.check_recent:
-        posts = fetch_recent_posts(
+        posts = fetch_all_channel_history(
             api_key,
             organization_id=args.org_id,
             channel_id=args.channel_id,
-            limit=args.limit,
+            per_status_limit=args.limit,
         )
         summary = [
             {
@@ -356,6 +531,8 @@ def main(argv: list[str] | None = None) -> int:
                 "status": p.get("status"),
                 "createdAt": p.get("createdAt"),
                 "dueAt": p.get("dueAt"),
+                "sentAt": p.get("sentAt"),
+                "externalLink": p.get("externalLink"),
                 "headline": (p.get("text") or "").splitlines()[0][:110] if p.get("text") else "",
             }
             for p in posts
@@ -368,15 +545,21 @@ def main(argv: list[str] | None = None) -> int:
         with open(args.text_file, "r", encoding="utf-8") as fh:
             text = fh.read()
 
-    if not text or not args.image_url:
-        print("ERROR: Provide --check-recent OR (--text/--text-file and --image-url).", file=sys.stderr)
+    if not text or (not args.image_path and not args.asset_id and not args.image_url):
+        print(
+            "ERROR: Provide --check-recent OR (--text/--text-file and --image-path/--asset-id/--image-url).",
+            file=sys.stderr,
+        )
         return 2
 
     result = create_post(
         api_key,
         text=text,
-        image_url=args.image_url,
         alt_text=args.alt_text,
+        image_path=args.image_path,
+        asset_id=args.asset_id,
+        image_url=args.image_url,
+        organization_id=args.org_id,
         channel_id=args.channel_id,
         mode=args.mode,
         scheduling_type=args.scheduling_type,
@@ -384,6 +567,8 @@ def main(argv: list[str] | None = None) -> int:
         save_to_draft=args.save_to_draft,
         verify_image=not args.skip_image_verify,
     )
+    if args.wait_delivery and args.mode == "shareNow" and result.get("post_id"):
+        result["delivery"] = wait_for_post_delivery(api_key, str(result["post_id"]))
     print(json.dumps(result, indent=2))
     return 0
 

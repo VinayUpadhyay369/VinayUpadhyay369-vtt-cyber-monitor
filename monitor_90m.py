@@ -13,12 +13,16 @@ Scans 8 authoritative technology & cybersecurity intelligence sources:
 
 Enforces:
   - Gap-free cutoff tracking in ledger.json (15-minute overlap window)
-  - VTT 100-point executive rubric (strict >= 85/100 publication gate)
-  - Live Buffer duplicate check (Org 6a24471ec35a1b9f38b08a7a / Channel 6adddd022f1f5ed648c718d5)
+  - VTT 100-point executive rubric: Evidence 30, Operational Impact 25,
+    Leadership Relevance 20, Recency 15, Practical Value 10 (strict >= 85/100)
+  - Live Buffer duplicate check across draft, scheduled, and sent posts
+    (Org 6a24471ec35a1b9f38b08a7a / Channel 6adddd022f1f5ed648c718d5)
   - Word-boundary trimming everywhere
   - Domain-tailored executive LinkedIn caption (< 3,000 chars) + accessibility alt text
   - 1080x1350 mobile-first Bento PNG via render_bento.py with unaltered VTT logo
-  - Git-push PNG -> verify raw.githubusercontent.com HTTP 200 -> publish via buffer_publish.py
+  - Direct Buffer TUS upload (uploads.buffer.com -> native S3 asset ID), immediate
+    shareNow publishing, wait_for_post_delivery polling for live externalLink, and
+    ledger.json + asset archival to GitHub main
 """
 
 from __future__ import annotations
@@ -159,6 +163,7 @@ def clean_html_text(raw: str | None) -> str:
     text = TAG_RE.sub(" ", text)
     text = text.replace("\xa0", " ")
     text = WS_RE.sub(" ", text).strip()
+    text = re.sub(r"\s*The post\b.+?\bappeared first on\b.*$", "", text, flags=re.IGNORECASE).strip()
     return text
 
 
@@ -809,6 +814,7 @@ def is_within_cutoff(item: IntelItem, cutoff_utc: datetime, seen_uids: dict[str,
 
 # ---------------------------------------------------------------------------
 # VTT 100-Point Executive Rubric (Strict >= 85/100)
+# Evidence 30 | Operational Impact 25 | Leadership Relevance 20 | Recency 15 | Practical Value 10
 # ---------------------------------------------------------------------------
 
 def score_item(
@@ -818,15 +824,53 @@ def score_item(
 ) -> tuple[int, dict[str, int]]:
     text = f"{item.title} {item.summary}".lower()
 
-    # 1. Enterprise & Qatar/GCC Relevance (0-25)
-    if item.source == "Qatar NCSA":
-        relevance = 25
-    elif item.source == "CISA KEV":
-        relevance = 23
-    elif item.source in ("Cisco PSIRT", "Microsoft MSRC", "UK NCSC"):
-        relevance = 21
+    # Multi-source corroboration signal
+    corroborated = any(corroboration_counts.get(cve, 0) > 1 for cve in item.cves)
+    if not corroborated and "plc2shell" in text and corroboration_counts.get("PLC2SHELL", 0) > 1:
+        corroborated = True
+
+    # 1. Evidence & Primary Source Authority (0-30)
+    if item.source in ("Qatar NCSA", "CISA KEV", "Cisco PSIRT", "Microsoft MSRC", "UK NCSC"):
+        evidence = 27
+        if item.cves or item.raw_meta.get("advisory_id"):
+            evidence = 29
+        if corroborated or item.source in ("Qatar NCSA", "CISA KEV"):
+            evidence = 30
     else:
-        relevance = 18
+        evidence = 20
+        if item.cves or any(t in text for t in ("fbi", "cisa", "ncsc", "ncsa", "google", "microsoft", "cisco", "nist", "sec filing", "8-k", "confirmed")):
+            evidence = 24
+        if corroborated:
+            evidence = min(30, evidence + 4)
+
+    # 2. Operational Impact & Exploitation Status (0-25)
+    if item.actively_exploited:
+        operational_impact = 24
+    elif item.severity == "Critical":
+        operational_impact = 22
+    elif item.severity == "High":
+        operational_impact = 18
+    elif item.severity == "Strategic":
+        operational_impact = 17
+    elif any(t in text for t in ("took systems offline", "systems offline", "forced offline", "ransomware", "force majeure", "outage")):
+        operational_impact = 19
+    else:
+        operational_impact = 12
+
+    if any(t in text for t in ("remote code execution", "unauthenticated", "zero-day", "0-day", "command injection", "authentication bypass", "secrets-management", "plc2shell", "catastrophic", "distrust")):
+        operational_impact = min(25, operational_impact + 3)
+    if item.ransomware_linked:
+        operational_impact = min(25, operational_impact + 2)
+
+    # 3. Leadership Relevance — CIO/CTO/CISO/Architect & Qatar/GCC (0-20)
+    if item.source == "Qatar NCSA":
+        leadership_relevance = 20
+    elif item.source == "CISA KEV":
+        leadership_relevance = 19
+    elif item.source in ("Cisco PSIRT", "Microsoft MSRC", "UK NCSC"):
+        leadership_relevance = 18
+    else:
+        leadership_relevance = 14
 
     enterprise_boost_terms = (
         "cisco", "microsoft", "azure", "entra", "aws", "palo alto", "fortinet",
@@ -837,103 +881,67 @@ def score_item(
         "veeam", "geoserver", "watchguard", "openvpn", "bind 9", "apache tomcat",
     )
     if any(t in text for t in enterprise_boost_terms):
-        relevance = min(25, relevance + 3)
+        leadership_relevance = min(20, leadership_relevance + 2)
 
     # Down-rank narrow consumer / non-enterprise WordPress plugin advisories
     if any(t in text for t in ("wordpress", "wp file manager", "wp rocket", "openoffice", "android consumer")):
-        relevance = max(10, relevance - 8)
+        leadership_relevance = max(8, leadership_relevance - 8)
 
-    # 2. Severity & Operational Impact (0-25)
-    if item.actively_exploited:
-        impact = 24
-    elif item.severity == "Critical":
-        impact = 22
-    elif item.severity == "High":
-        impact = 18
-    elif item.severity == "Strategic":
-        impact = 17
-    else:
-        impact = 12
-
-    if any(t in text for t in ("remote code execution", "unauthenticated", "zero-day", "0-day", "command injection", "authentication bypass", "secrets-management", "plc2shell", "catastrophic", "distrust")):
-        impact = min(25, impact + 3)
-    if item.ransomware_linked:
-        impact = min(25, impact + 2)
-
-    # 3. Timeliness & Freshness (0-20)
+    # 4. Recency (0-15)
     age_hours = max(0.0, (now_utc - item.published_at).total_seconds() / 3600.0)
     if item.published_is_date_only:
         day_delta = (now_utc.date() - item.published_at.date()).days
         if day_delta <= 0:
-            freshness = 20
+            recency = 15
         elif day_delta == 1:
-            freshness = 18
+            recency = 14
         elif day_delta <= 2:
-            freshness = 16
+            recency = 12
         elif day_delta <= 4:
-            freshness = 13
+            recency = 10
         else:
-            freshness = 8
+            recency = 6
     else:
         if age_hours <= 6:
-            freshness = 20
+            recency = 15
         elif age_hours <= 24:
-            freshness = 18
+            recency = 14
         elif age_hours <= 48:
-            freshness = 16
+            recency = 12
         elif age_hours <= 72:
-            freshness = 13
+            recency = 10
         else:
-            freshness = 8
+            recency = 6
 
-    # 4. Source Authority & Primary Evidence (0-15)
-    if item.source in ("Qatar NCSA", "CISA KEV", "Cisco PSIRT", "Microsoft MSRC", "UK NCSC"):
-        authority = 14
-        if item.cves or item.raw_meta.get("advisory_id"):
-            authority = 15
-    else:
-        authority = 11
-        if item.cves or any(t in text for t in ("fbi", "cisa", "ncsc", "google", "microsoft", "cisco", "nist")):
-            authority = 13
-
-    # 5. Executive CISO / CIO Actionability (0-15)
-    actionability = 11
+    # 5. Practical Value for Defensive Action (0-10)
+    practical_value = 7
     if any(
         t in text
         for t in (
             "patch", "mitigation", "workaround", "upgrade", "rotate", "bod 26-04",
             "segmentation", "firewall", "migration", "forensic", "sla", "guidelines",
             "distrust", "remediation", "urgent action", "critical infrastructure",
+            "update", "advisory",
         )
     ):
-        actionability = 14
+        practical_value = 9
     if item.source in ("Qatar NCSA", "CISA KEV") or item.raw_meta.get("required_action") or item.raw_meta.get("workaround"):
-        actionability = 15
+        practical_value = 10
 
-    # Multi-source corroboration bonus (+3 max)
-    corroboration_bonus = 0
-    for cve in item.cves:
-        if corroboration_counts.get(cve, 0) > 1:
-            corroboration_bonus = 3
-            break
-    if corroboration_bonus == 0 and "plc2shell" in text and corroboration_counts.get("PLC2SHELL", 0) > 1:
-        corroboration_bonus = 3
-
-    # Roundup / digest / low-signal penalty
+    # Roundup / digest / unverified allegation / trivial stub penalties
     penalty = 0
     if any(pat in item.title.lower() for pat in ROUNDUP_PATTERNS):
-        penalty = 20
+        penalty += 20
     if item.source == "Microsoft MSRC" and item.summary.strip().lower().strip(".") in ("information published", item.title.lower()):
         penalty += 12
 
-    total = max(0, min(100, relevance + impact + freshness + authority + actionability + corroboration_bonus - penalty))
+    total = max(0, min(100, evidence + operational_impact + leadership_relevance + recency + practical_value - penalty))
     breakdown = {
-        "relevance": relevance,
-        "impact": impact,
-        "freshness": freshness,
-        "authority": authority,
-        "actionability": actionability,
-        "corroboration": corroboration_bonus,
+        "evidence": evidence,
+        "operational_impact": operational_impact,
+        "leadership_relevance": leadership_relevance,
+        "recency": recency,
+        "practical_value": practical_value,
         "penalty": -penalty,
     }
     return total, breakdown
@@ -957,6 +965,7 @@ def check_duplicate(
     item_cves = set(item.cves)
     item_adv_id = str(item.raw_meta.get("advisory_id") or "").strip().lower()
     item_tokens = _tokenize_for_dedupe(f"{item.title} {item.vendor}")
+    item_ext_tokens = _tokenize_for_dedupe(f"{item.title} {item.vendor} {item.summary[:220]}")
 
     # 1. Check local ledger published_items
     for pub in ledger.get("published_items") or []:
@@ -972,7 +981,12 @@ def check_duplicate(
         if item_tokens and pub_tokens:
             union = item_tokens | pub_tokens
             inter = item_tokens & pub_tokens
-            if len(inter) >= 4 or (len(union) > 0 and (len(inter) / len(union)) >= 0.48):
+            min_ratio = len(inter) / max(1, min(len(item_tokens), len(pub_tokens)))
+            if (
+                len(inter) >= 4
+                or (len(inter) >= 3 and min_ratio >= 0.70)
+                or (len(union) > 0 and (len(inter) / len(union)) >= 0.48)
+            ):
                 return True, f"ledger topic overlap ({', '.join(sorted(inter)[:5])})"
 
     # 2. Check live Buffer posts on Org 6a24471ec35a1b9f38b08a7a / Channel 6adddd022f1f5ed648c718d5
@@ -991,13 +1005,19 @@ def check_duplicate(
         if overlap_cves:
             return True, f"Buffer post {post_id} already covers {', '.join(sorted(overlap_cves))}"
 
-        # Compare against first 400 chars (headline + intro) of Buffer post
-        post_head_tokens = _tokenize_for_dedupe(post_text[:450])
+        # Compare headline/vendor tokens against first 650 chars (headline + intro + CVE context)
+        post_head_tokens = _tokenize_for_dedupe(post_text[:650])
         if item_tokens and post_head_tokens:
             inter = item_tokens & post_head_tokens
             ratio = len(inter) / max(1, min(len(item_tokens), len(post_head_tokens)))
-            if len(inter) >= 4 and ratio >= 0.55:
+            if (len(inter) >= 4 and ratio >= 0.50) or (len(inter) >= 3 and len(item_tokens) <= 5 and ratio >= 0.70):
                 return True, f"Buffer post {post_id} topic similarity ({', '.join(sorted(inter)[:5])})"
+
+        if item_ext_tokens and post_head_tokens:
+            inter_ext = item_ext_tokens & post_head_tokens
+            ext_ratio = len(inter_ext) / max(1, len(item_ext_tokens))
+            if len(inter_ext) >= 5 and ext_ratio >= 0.45:
+                return True, f"Buffer post {post_id} summary similarity ({', '.join(sorted(inter_ext)[:5])})"
 
     return False, ""
 
@@ -1017,7 +1037,8 @@ DOMAIN_PROFILES: dict[str, dict[str, Any]] = {
         "actions": [
             "Inventory all exposed industrial runtime controllers and engineering workstations immediately.",
             "Enforce Purdue-level firewall segmentation restricting online protocol ports to trusted hosts.",
-            "Apply vendor patches under NCSA/CISA risk-based SLAs and monitor OT east-west telemetry.",
+            "Apply vendor patches under NCSA/CISA risk-based SLAs and verify manual operational fallbacks.",
+            "Monitor OT east-west telemetry and restrict remote vendor access to MFA-enforced jump hosts.",
         ],
         "question": "How rapidly can your OT security teams isolate vulnerable PLC/ICS runtimes without interrupting plant operations?",
         "hashtags": ["#OTSecurity", "#ICSSecurity", "#CriticalInfrastructure", "#IndustrialCybersecurity", "#QatarTech", "#CISO", "#CyberSecurity", "#VinaysTakeOnTech"],
@@ -1032,6 +1053,7 @@ DOMAIN_PROFILES: dict[str, dict[str, Any]] = {
         "actions": [
             "Map affected systems against Qatar NCSA Vulnerability Management Guidelines v1.0 SLAs.",
             "Deploy official vendor patches or documented compensating firewall controls immediately.",
+            "Restrict internet-facing administrative planes and enforce phishing-resistant MFA.",
             "Activate SOC threat hunting for exploitation artifacts and prepare incident escalation paths.",
         ],
         "question": "Are your vulnerability remediation SLAs aligned with Qatar NCSA's risk-based prioritization framework?",
@@ -1046,8 +1068,9 @@ DOMAIN_PROFILES: dict[str, dict[str, Any]] = {
         "hook_prefix": "Internet-facing network and security infrastructure remains the fastest entry point for enterprise intrusion.",
         "actions": [
             "Audit management interfaces and edge appliances for exposure and affected software releases.",
-            "Apply vendor security updates immediately and restrict admin planes to out-of-band networks.",
-            "Inspect firewall, VPN, and AAA logs for anomalous sessions or unauthorized configuration changes.",
+            "Apply vendor security updates immediately and isolate admin planes to out-of-band networks.",
+            "Inspect firewall, VPN, and AAA logs for anomalous sessions, rogue accounts, or config drift.",
+            "Enforce strict east-west segmentation so edge compromise cannot reach core internal VLANs.",
         ],
         "question": "How quickly can your NetSec team verify exposure and patch internet-facing network appliances across regional sites?",
         "hashtags": ["#NetworkSecurity", "#NetSec", "#ZeroTrust", "#EnterpriseSecurity", "#QatarTech", "#CISO", "#CyberSecurity", "#VinaysTakeOnTech"],
@@ -1063,6 +1086,7 @@ DOMAIN_PROFILES: dict[str, dict[str, Any]] = {
             "Audit affected cloud gateways, API management instances, and IAM servers for internet exposure.",
             "Apply vendor mitigations immediately and rotate potentially exposed credentials, keys, and tokens.",
             "Run forensic triage across admin audit logs to verify zero unauthorized policy or secret access.",
+            "Enforce conditional access, short-lived tokens, and strict API rate limiting on control planes.",
         ],
         "question": "If an API gateway or identity server is compromised today, how fast can your team rotate secrets and prove zero lateral movement?",
         "hashtags": ["#CloudSecurity", "#IAM", "#IdentitySecurity", "#ZeroTrust", "#QatarTech", "#CISO", "#CyberSecurity", "#VinaysTakeOnTech"],
@@ -1078,6 +1102,7 @@ DOMAIN_PROFILES: dict[str, dict[str, Any]] = {
             "Build a live inventory of certificates, cryptographic dependencies, and AI-exposed workflows.",
             "Embed cryptographic agility and automated PKI rotation into 2026–2027 architecture roadmaps.",
             "Stress-test SOC playbooks against machine-speed reconnaissance and autonomous exploitation.",
+            "Replace static machine credentials with short-lived scoped tokens and human-gated AI ops.",
         ],
         "question": "Is cryptographic agility and AI-speed defense already funded in your 2027 security architecture roadmap?",
         "hashtags": ["#AISecurity", "#PostQuantum", "#Cryptography", "#CyberStrategy", "#QatarTech", "#CISO", "#CIO", "#VinaysTakeOnTech"],
@@ -1093,6 +1118,7 @@ DOMAIN_PROFILES: dict[str, dict[str, Any]] = {
             "Run targeted CMDB and vulnerability scans to identify every internet-facing affected instance.",
             "Prioritize emergency patching or virtual WAF/IPS shielding for critical business assets.",
             "Hunt endpoint and server telemetry for indicators of unauthorized execution or persistence.",
+            "Verify backups, isolate suspect hosts, and enforce phishing-resistant MFA on admin accounts.",
         ],
         "question": "What is your current mean-time-to-remediate when a critical advisory hits core enterprise infrastructure?",
         "hashtags": ["#CyberSecurity", "#ThreatIntelligence", "#VulnerabilityManagement", "#InfoSec", "#QatarTech", "#CISO", "#EnterpriseIT", "#VinaysTakeOnTech"],
@@ -1255,12 +1281,23 @@ def build_bento_payload(item: IntelItem, now_utc: datetime) -> dict[str, Any]:
         "action_title": profile["action_title"],
         "risk_bullets": risk_bullets[:3],
         "action_bullets": bento_actions,
-        "full_actions": full_actions[:3],
+        "full_actions": full_actions[:4],
         "takeaway_label": profile["takeaway_label"],
         "takeaway": trim_word_boundary(takeaway, 210),
         "footer_kicker": "VINAY'S TAKE ON TECH · 90-MIN CYBER MONITOR",
         "footer_meta": f"Source: {item.source} · VTT Rubric {item.score}/100 · {date_label}",
     }
+
+
+def _classification_status(item: IntelItem) -> str:
+    low = f"{item.title} {item.summary}".lower()
+    if item.actively_exploited or item.source == "CISA KEV":
+        return "Confirmed Active Exploitation"
+    if any(k in low for k in ("investigat", "alleged", "claimed", "unconfirmed", "reportedly")):
+        return "Reported Incident / Under Investigation"
+    if any(k in low for k in ("took systems offline", "cyberattack", "confirmed breach", "disclosed breach", "data breach")):
+        return "Confirmed Cyber Incident"
+    return "Confirmed Vendor / CERT Advisory"
 
 
 def build_linkedin_caption_and_alt(
@@ -1271,17 +1308,25 @@ def build_linkedin_caption_and_alt(
     profile = DOMAIN_PROFILES.get(item.domain, DOMAIN_PROFILES["endpoint_enterprise_app"])
     emoji = profile["emoji"]
 
+    pub_utc = item.published_at.astimezone(timezone.utc)
+    pub_ast = item.published_at.astimezone(AST_TZ)
+    if item.published_is_date_only:
+        ts_label = f"{pub_utc.strftime('%d %b %Y')} (UTC/AST date)"
+    else:
+        ts_label = f"{pub_ast.strftime('%d %b %Y %H:%M AST')} ({pub_utc.strftime('%H:%M UTC')})"
+
+    status_label = _classification_status(item)
     cve_line = f"Tracked as {', '.join(item.cves[:4])}." if item.cves else ""
     exploit_note = (
-        "Active exploitation is confirmed—treat this as an emergency priority."
+        f"Verification Status: {status_label}. Active exploitation is confirmed—treat this as an emergency priority."
         if item.actively_exploited
-        else f"Rated {item.severity} severity by {item.source}."
+        else f"Verification Status: {status_label} (Severity: {item.severity}, Source: {item.source}, Published: {ts_label})."
     )
 
     summary_sentences = _extract_key_sentences(item.summary, max_sentences=2)
     what_changed = trim_word_boundary(
         " ".join(summary_sentences) if summary_sentences else item.summary,
-        460,
+        440,
     )
 
     if item.raw_meta.get("due_date"):
@@ -1305,7 +1350,7 @@ def build_linkedin_caption_and_alt(
 
     caption_actions = bento_payload.get("full_actions") or bento_payload["action_bullets"]
     actions_joined = " ".join(
-        f"({i}) {trim_word_boundary(a, 240)}" for i, a in enumerate(caption_actions, start=1)
+        f"({i}) {trim_word_boundary(a, 220)}" for i, a in enumerate(caption_actions[:4], start=1)
     )
 
     mentions = _collect_mentions(item)
@@ -1315,10 +1360,10 @@ def build_linkedin_caption_and_alt(
         f"{emoji} {item.title}",
         f"{profile['hook_prefix']} {exploit_note} {cve_line}".strip(),
         "(Full severity metrics, threat breakdown, and CISO action plan are in the Bento brief below 👇)",
-        "Here is what CIOs, CISOs, and security architects need to know right now:",
-        f"🎯 What Changed: {what_changed}",
-        f"⚡ Enterprise & GCC Risk: {gcc_risk}",
-        f"🛡️ Immediate CISO / CIO Actions: {actions_joined}",
+        "Here is what CIOs, CTOs, CISOs, and network architects need to know right now:",
+        f"🎯 What's Verified ({item.source} · {ts_label}): {what_changed}",
+        f"⚡ Operational & GCC Impact: {gcc_risk}",
+        f"🛡️ Practical Defensive Actions: {actions_joined}",
         f"💡 Executive Takeaway from Vinay's Take on Tech: {bento_payload['takeaway']}",
         f"💬 Question for CISOs & Tech Leaders: {profile['question']}",
         f"Primary Source ({item.source}): {item.url}",
@@ -1412,9 +1457,13 @@ def write_step_summary(report: dict[str, Any]) -> None:
             ]
         )
         if winner.get("image_url"):
-            lines.append(f"- **Public Bento PNG (HTTP 200 Verified):** {winner.get('image_url')}")
+            lines.append(f"- **Archival Bento PNG:** {winner.get('image_url')}")
+        if winner.get("buffer_asset_id"):
+            lines.append(f"- **Buffer Native S3 Asset ID:** `{winner.get('buffer_asset_id')}`")
         if winner.get("buffer_post_id"):
-            lines.append(f"- **Buffer Post ID:** `{winner.get('buffer_post_id')}` (`{winner.get('buffer_mode')}` / `{winner.get('buffer_status')}`)")
+            lines.append(f"- **Buffer Post ID:** `{winner.get('buffer_post_id')}` (`{winner.get('buffer_mode')}` / `{winner.get('delivery_status') or winner.get('buffer_status')}`)")
+        if winner.get("external_link"):
+            lines.append(f"- **Live LinkedIn URL:** {winner.get('external_link')}")
 
     lines.extend(["", "### Source Scan Telemetry", "", "| Source | Status | Fetched |", "|---|---|---|"])
     for src, meta in (report.get("source_telemetry") or {}).items():
@@ -1430,16 +1479,35 @@ def write_step_summary(report: dict[str, Any]) -> None:
 
 def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
     now_utc = datetime.now(timezone.utc)
+    now_ast = now_utc.astimezone(AST_TZ)
     ledger = load_ledger(LEDGER_PATH)
     cutoff_utc = compute_gap_free_cutoff(ledger, now_utc, initial_lookback_hours=args.initial_lookback_hours)
 
-    print(f"[INIT] Scan started UTC: {now_utc.isoformat()}")
+    print(f"[INIT] Scan started UTC: {now_utc.isoformat()} (AST: {now_ast.strftime('%Y-%m-%d %H:%M AST')})")
     print(f"[INIT] Gap-free cutoff UTC: {cutoff_utc.isoformat()} (overlap={ledger.get('lookback_overlap_minutes', 15)}m)")
 
     # 1. Scan all 8 sources
     all_items, telemetry = scan_all_sources()
     healthy_sources = sum(1 for m in telemetry.values() if m.get("status") == "ok")
     print(f"[SCAN] Total fetched: {len(all_items)} across {healthy_sources}/8 healthy sources")
+
+    if healthy_sources == 0:
+        print("[ERROR] All intelligence feeds failed. Keeping previous successful cutoff.", file=sys.stderr)
+        report = {
+            "status": "all_feeds_failed",
+            "scan_started_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "cutoff_utc": cutoff_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "min_score": args.min_score,
+            "total_fetched": 0,
+            "in_window_count": 0,
+            "qualifying_count": 0,
+            "source_telemetry": telemetry,
+        }
+        with open(REPORT_PATH, "w", encoding="utf-8") as fh:
+            json.dump(report, fh, indent=2, ensure_ascii=False)
+            fh.write("\n")
+        write_step_summary(report)
+        return report
 
     # Corroboration map across sources (by CVE + key slug)
     corroboration_sources: dict[str, set[str]] = {}
@@ -1468,19 +1536,19 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
             f"{trim_word_boundary(cand.title, 78)}"
         )
 
-    # 3. Buffer duplicate check on Org 6a24471ec35a1b9f38b08a7a / Channel 6adddd022f1f5ed648c718d5
+    # 3. Buffer duplicate check across draft, scheduled, and sent posts
     api_key = os.environ.get("BUFFER_API_KEY", "").strip()
     buffer_posts: list[dict[str, Any]] = []
     buffer_check_status = "skipped_no_key"
     if api_key:
-        buffer_posts = buffer_publish.fetch_recent_posts(
+        buffer_posts = buffer_publish.fetch_all_channel_history(
             api_key,
             organization_id=args.org_id,
             channel_id=args.channel_id,
-            limit=60,
+            per_status_limit=40,
         )
-        buffer_check_status = f"ok ({len(buffer_posts)} recent posts checked)"
-        print(f"[BUFFER] Duplicate check loaded {len(buffer_posts)} recent channel posts.")
+        buffer_check_status = f"ok ({len(buffer_posts)} draft/scheduled/sent posts checked)"
+        print(f"[BUFFER] Duplicate check loaded {len(buffer_posts)} channel posts (draft/scheduled/sent).")
     elif not args.dry_run:
         raise RuntimeError("BUFFER_API_KEY is required when not running in --dry-run mode.")
 
@@ -1521,6 +1589,7 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
         ],
     }
 
+    pushed_paths: list[Path] = []
     if winner is None:
         print(f"[RESULT] No new non-duplicate advisory met VTT rubric >= {args.min_score}/100.")
     else:
@@ -1559,67 +1628,88 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
 
         if args.dry_run:
             report["status"] = "dry_run_rendered"
-            print("[DRY-RUN] Skipping git push, raw URL verification, and Buffer publish.")
+            print("[DRY-RUN] Skipping Buffer TUS upload, publish, and git push.")
         else:
-            # 5. Git-push PNG to main BEFORE verifying raw.githubusercontent.com HTTP 200
-            if args.git_push:
-                commit_sha = git_commit_and_push(
-                    [png_path],
-                    f"chore(assets): publish bento visual for {slugify(winner.title, 40)}",
-                    branch=args.branch,
-                )
-                print(f"[GIT] Pushed PNG to {args.branch} (commit {commit_sha[:10]})")
+            # 5. Record version-guarded ledger claim BEFORE Buffer submission
+            claim_entry: dict[str, Any] = {
+                "uid": winner.uid,
+                "source": winner.source,
+                "domain": winner.domain,
+                "title": winner.title,
+                "url": winner.url,
+                "cves": winner.cves,
+                "score": winner.score,
+                "score_breakdown": winner.score_breakdown,
+                "claimed_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "claimed_ast": now_ast.strftime("%Y-%m-%d %H:%M AST"),
+                "image_path": rel_png,
+                "image_url": image_url,
+                "status": "claimed",
+            }
+            ledger["published_items"].append(claim_entry)
+            save_ledger(ledger, LEDGER_PATH)
 
-            # 6. Verify raw.githubusercontent.com HTTP 200 + PNG signature BEFORE Buffer publish
-            verify_res = buffer_publish.verify_public_image_url(image_url)
-            print(
-                f"[VERIFY] Public image HTTP {verify_res['status']} confirmed "
-                f"(attempt {verify_res['attempt']}): {image_url}"
-            )
-
-            # 7. Publish to Buffer using live GraphQL CreatePostInput schema
+            # 6. Upload PNG directly via Buffer TUS -> native S3 asset ID + publish via shareNow
             pub_res = buffer_publish.create_post(
                 api_key,
                 text=caption,
-                image_url=image_url,
+                image_path=png_path,
                 alt_text=alt_text,
+                organization_id=args.org_id,
                 channel_id=args.channel_id,
                 mode=args.mode,
                 scheduling_type="automatic",
                 needs_approval=False,
-                verify_image=False,  # already verified immediately above
             )
             print(
-                f"[BUFFER] Published successfully! post_id={pub_res['post_id']} "
+                f"[BUFFER] Created post_id={pub_res['post_id']} asset_id={pub_res.get('asset_id')} "
                 f"status={pub_res['status']} mode={pub_res['share_mode']}"
             )
 
+            delivery: dict[str, Any] = {}
+            if args.mode == "shareNow" and pub_res.get("post_id"):
+                delivery = buffer_publish.wait_for_post_delivery(
+                    api_key,
+                    str(pub_res["post_id"]),
+                    timeout_sec=90,
+                    poll_sec=10,
+                )
+                print(
+                    f"[BUFFER] Delivery verified: status={delivery.get('status')} "
+                    f"sentAt={delivery.get('sentAt')} externalLink={delivery.get('externalLink')}"
+                )
+
+            delivery_status = delivery.get("status") or pub_res.get("status")
+            sent_at = delivery.get("sentAt") or pub_res.get("sent_at")
+            external_link = delivery.get("externalLink") or pub_res.get("external_link")
+
             selected_summary["buffer_post_id"] = pub_res["post_id"]
+            selected_summary["buffer_asset_id"] = pub_res.get("asset_id")
             selected_summary["buffer_status"] = pub_res["status"]
+            selected_summary["delivery_status"] = delivery_status
             selected_summary["buffer_mode"] = pub_res["share_mode"]
+            selected_summary["sent_at"] = sent_at
+            selected_summary["external_link"] = external_link
             selected_summary["published_at_utc"] = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
             report["published"] = selected_summary
             report["status"] = "published"
 
-            ledger["published_items"].append(
+            claim_entry.update(
                 {
-                    "uid": winner.uid,
-                    "source": winner.source,
-                    "domain": winner.domain,
-                    "title": winner.title,
-                    "url": winner.url,
-                    "cves": winner.cves,
-                    "score": winner.score,
+                    "status": delivery_status or "submitted",
                     "buffer_post_id": pub_res["post_id"],
+                    "buffer_asset_id": pub_res.get("asset_id"),
                     "buffer_mode": pub_res["share_mode"],
-                    "image_path": rel_png,
-                    "image_url": image_url,
+                    "delivery_status": delivery_status,
+                    "sent_at": sent_at,
+                    "external_link": external_link,
                     "published_at_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
                 }
             )
             ledger["last_published_at_utc"] = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
+            pushed_paths.append(png_path)
 
-    # 8. Advance gap-free cutoff only when scan was healthy (and not dry-run)
+    # 7. Advance gap-free cutoff only when scan was healthy (and not dry-run)
     if not args.dry_run and healthy_sources >= 4:
         now_iso = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
         for it in in_window:
@@ -1636,17 +1726,21 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
                 "in_window": len(in_window),
                 "qualifying": len(qualifying),
                 "published_post_id": (report.get("published") or {}).get("buffer_post_id"),
+                "published_asset_id": (report.get("published") or {}).get("buffer_asset_id"),
+                "external_link": (report.get("published") or {}).get("external_link"),
                 "published_title": (report.get("published") or {}).get("title"),
             }
         )
         save_ledger(ledger, LEDGER_PATH)
         if args.git_push:
-            sha = git_commit_and_push(
-                [LEDGER_PATH],
-                f"chore(ledger): update 90m scan cutoff ({report['status']})",
-                branch=args.branch,
+            pushed_paths.append(LEDGER_PATH)
+            commit_msg = (
+                f"chore(publish): archive bento asset and ledger ({report['status']})"
+                if winner is not None
+                else f"chore(ledger): update 90m scan cutoff ({report['status']})"
             )
-            print(f"[GIT] Updated ledger.json pushed to {args.branch} (commit {sha[:10]})")
+            sha = git_commit_and_push(pushed_paths, commit_msg, branch=args.branch)
+            print(f"[GIT] Updated ledger/assets pushed to {args.branch} (commit {sha[:10]})")
 
     with open(REPORT_PATH, "w", encoding="utf-8") as fh:
         json.dump(report, fh, indent=2, ensure_ascii=False)
@@ -1662,9 +1756,9 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     )
     parser.add_argument(
         "--mode",
-        choices=("addToQueue", "shareNow"),
-        default=os.environ.get("PUBLISH_MODE", "addToQueue"),
-        help="Buffer ShareMode (default: addToQueue)",
+        choices=("shareNow", "addToQueue"),
+        default=os.environ.get("PUBLISH_MODE", "shareNow"),
+        help="Buffer ShareMode (default: shareNow)",
     )
     parser.add_argument(
         "--min-score",

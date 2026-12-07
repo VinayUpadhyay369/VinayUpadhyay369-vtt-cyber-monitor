@@ -15,14 +15,14 @@ Automated 24/7 (exact 90-minute cadence) cybersecurity and enterprise technology
     7. **The Hacker News** (RSS)
     8. **SecurityWeek** (RSS)
   - Maintains a **gap-free cutoff** (15-minute overlap window) in `ledger.json`.
-  - Applies the **VTT 100-point executive rubric** (strict `>= 85/100` gate).
-  - Performs **live Buffer duplicate checks** against Org `6a24471ec35a1b9f38b08a7a` / Channel `6adddd022f1f5ed648c718d5` plus `ledger.json`.
-  - Crafts domain-tailored plain-text executive LinkedIn captions (`< 3,000` chars) and accessibility alt text with word-boundary trimming.
-  - Pushes rendered Bento PNGs to `main` and verifies `raw.githubusercontent.com` HTTP 200 before calling Buffer.
+  - Applies the **VTT 100-point executive rubric** (`Evidence 30`, `Operational Impact 25`, `Leadership Relevance 20`, `Recency 15`, `Practical Value 10`; strict `>= 85/100` gate).
+  - Performs **live Buffer duplicate checks** across `draft`, `scheduled`, and `sent` posts on Org `6a24471ec35a1b9f38b08a7a` / Channel `6adddd022f1f5ed648c718d5` plus `ledger.json`.
+  - Crafts domain-tailored plain-text executive LinkedIn captions (`< 3,000` chars, 4 practical defensive actions) and accessibility alt text with word-boundary trimming.
+  - Uploads the `1080x1350` Bento PNG directly to Buffer's TUS endpoint (`https://uploads.buffer.com/uploads`) to obtain a native S3 asset ID (`image.id`), publishes immediately via `shareNow`, polls `wait_for_post_delivery` for live `externalLink`, and archives the asset + `ledger.json` to `main`.
 - **`render_bento.py`**:
   - Generates `1080x1350` mobile-first, large-font Bento PNGs via Playwright Chromium.
   - Composites the unaltered `assets/vtt_logo_unaltered.png` onto the `#071022` bottom-right footer using Pillow.
 - **`buffer_publish.py`**:
-  - Publishes directly to Buffer's live GraphQL API (`https://api.buffer.com/graphql`) using `CreatePostInput` (`assets: [{image: {url, metadata: {altText}}}]`, `channelId: "6adddd022f1f5ed648c718d5"`, `mode: addToQueue | shareNow`, `schedulingType: automatic`).
+  - Direct TUS media upload (`https://uploads.buffer.com/uploads` -> native `image.id`), GraphQL `CreatePostInput` (`mode: shareNow | addToQueue`, `schedulingType: automatic`), full `draft`/`scheduled`/`sent` history lookup, and `wait_for_post_delivery` polling for `status == "sent"`, `sentAt`, and `externalLink`.
 - **`.github/workflows/vtt-cyber-monitor.yml`**:
-  - Exact 90-minute 24/7 cron (`0 */3 * * *` and `30 1,4,7,10,13,16,19,22 * * *`), concurrency lock, `contents: write`, Playwright Chromium setup, and `workflow_dispatch`.
+  - Exact 90-minute 24/7 cron offset from `:00`/`:30` congestion (`7 */3 * * *` and `37 1,4,7,10,13,16,19,22 * * *`), concurrency lock, `contents: write`, Playwright Chromium + font setup, `shareNow` default, and `workflow_dispatch`.

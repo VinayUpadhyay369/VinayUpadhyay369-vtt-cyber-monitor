@@ -2,21 +2,21 @@ name: VTT Technology & Cyber Intelligence 90-Minute Monitor
 
 on:
   schedule:
-    # Exact 90-minute 24/7 cadence:
-    # 00:00, 01:30, 03:00, 04:30, 06:00, 07:30, 09:00, 10:30,
-    # 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00, 22:30 UTC
-    - cron: '0 */3 * * *'
-    - cron: '30 1,4,7,10,13,16,19,22 * * *'
+    # Exact 90-minute 24/7 cadence offset from :00/:30 to avoid GitHub Actions cron drops:
+    # 00:07, 01:37, 03:07, 04:37, 06:07, 07:37, 09:07, 10:37,
+    # 12:07, 13:37, 15:07, 16:37, 18:07, 19:37, 21:07, 22:37 UTC
+    - cron: '7 */3 * * *'
+    - cron: '37 1,4,7,10,13,16,19,22 * * *'
   workflow_dispatch:
     inputs:
       publish_mode:
-        description: 'Buffer ShareMode (addToQueue or shareNow)'
+        description: 'Buffer ShareMode (shareNow recommended for 90m alerts, or addToQueue)'
         required: false
-        default: 'addToQueue'
+        default: 'shareNow'
         type: choice
         options:
-          - addToQueue
           - shareNow
+          - addToQueue
       dry_run:
         description: 'Run scan, rubric, Buffer dedupe, and Bento render without pushing/publishing'
         required: false
@@ -64,8 +64,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Install Playwright Chromium with OS dependencies
-        run: python -m playwright install --with-deps chromium
+      - name: Install Playwright Chromium with OS dependencies & fonts
+        run: |
+          python -m playwright install --with-deps chromium
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-liberation fonts-dejavu-core
 
       - name: Configure Git author for automated asset & ledger commits
         run: |
@@ -79,7 +81,7 @@ jobs:
           BUFFER_CHANNEL_ID: '6adddd022f1f5ed648c718d5'
           GITHUB_REPOSITORY: ${{ github.repository }}
           GITHUB_REF_NAME: 'main'
-          PUBLISH_MODE: ${{ inputs.publish_mode || 'addToQueue' }}
+          PUBLISH_MODE: ${{ inputs.publish_mode || 'shareNow' }}
           DRY_RUN: ${{ inputs.dry_run || false }}
           MIN_SCORE: ${{ inputs.min_score || '85' }}
           INITIAL_LOOKBACK_HOURS: ${{ inputs.initial_lookback_hours || '48' }}
