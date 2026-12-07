@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_successful_scan_utc": "2026-12-07T02:20:26Z",
+  "last_successful_scan_utc": "2026-12-07T03:41:18Z",
   "last_published_at_utc": "2026-12-06T20:50:29Z",
   "lookback_overlap_minutes": 15,
-  "total_runs": 2,
+  "total_runs": 3,
   "published_items": [
     {
       "uid": "qatar_ncsa_b50d22d46cb973e8",
@@ -23,7 +23,7 @@
     }
   ],
   "seen_uids": {
-    "qatar_ncsa_b50d22d46cb973e8": "2026-12-07T02:20:26Z",
+    "qatar_ncsa_b50d22d46cb973e8": "2026-12-07T03:41:18Z",
     "cisa_kev_670909de15648890": "2026-12-06T20:50:29Z",
     "cisa_kev_2242462bee56832b": "2026-12-06T20:50:29Z",
     "cisa_kev_608ca118a6b472b4": "2026-12-06T20:50:29Z",
@@ -81,6 +81,17 @@
       "healthy_sources": 8,
       "fetched": 214,
       "in_window": 3,
+      "qualifying": 1,
+      "published_post_id": null,
+      "published_title": null
+    },
+    {
+      "run_utc": "2026-12-07T03:41:18Z",
+      "cutoff_utc": "2026-12-07T02:05:26Z",
+      "status": "no_qualifying_story",
+      "healthy_sources": 8,
+      "fetched": 214,
+      "in_window": 1,
       "qualifying": 1,
       "published_post_id": null,
       "published_title": null
