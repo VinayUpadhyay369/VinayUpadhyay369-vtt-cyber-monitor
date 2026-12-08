@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_successful_scan_utc": "2026-12-08T10:34:47Z",
-  "last_published_at_utc": "2026-12-06T20:50:29Z",
+  "last_successful_scan_utc": "2026-12-08T12:18:36Z",
+  "last_published_at_utc": "2026-12-08T12:18:36Z",
   "lookback_overlap_minutes": 15,
-  "total_runs": 7,
+  "total_runs": 8,
   "published_items": [
     {
       "uid": "qatar_ncsa_b50d22d46cb973e8",
@@ -20,6 +20,37 @@
       "image_path": "published_assets/2026-12-06/20261206_205029_codesys-control-remote-code-execution.png",
       "image_url": "https://raw.githubusercontent.com/VinayUpadhyay369/VinayUpadhyay369-vtt-cyber-monitor/main/published_assets/2026-12-06/20261206_205029_codesys-control-remote-code-execution.png",
       "published_at_utc": "2026-12-06T20:50:29Z"
+    },
+    {
+      "uid": "qatar_ncsa_03e227070143886d",
+      "source": "Qatar NCSA",
+      "domain": "ics_ot_critical_infra",
+      "title": "Acronis Backup Sensitive Information Disclosure Vulnerability",
+      "url": "https://ncsa.gov.qa/en/media/cybersecurity-advisories/585344",
+      "cves": [
+        "CVE-2026-87887"
+      ],
+      "score": 100,
+      "score_breakdown": {
+        "evidence": 30,
+        "operational_impact": 25,
+        "leadership_relevance": 20,
+        "recency": 15,
+        "practical_value": 10,
+        "penalty": 0
+      },
+      "claimed_utc": "2026-12-08T12:18:36Z",
+      "claimed_ast": "2026-12-08 15:18 AST",
+      "image_path": "published_assets/2026-12-08/20261208_121836_acronis-backup-sensitive-information-disclosure.png",
+      "image_url": "https://raw.githubusercontent.com/VinayUpadhyay369/VinayUpadhyay369-vtt-cyber-monitor/main/published_assets/2026-12-08/20261208_121836_acronis-backup-sensitive-information-disclosure.png",
+      "status": "sent",
+      "buffer_post_id": "6b17f5b203b357dfac9eb2e8",
+      "buffer_asset_id": "6b17f5b146049628c4160788",
+      "buffer_mode": "shareNow",
+      "delivery_status": "sent",
+      "sent_at": "2026-12-08T12:19:19.905Z",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536041722200481793",
+      "published_at_utc": "2026-12-08T12:18:36Z"
     }
   ],
   "seen_uids": {
@@ -66,7 +97,7 @@
     "securityweek_d2e96eb3b010faf5": "2026-12-07T08:48:50Z",
     "the_hacker_news_c392c9f11f9b43a5": "2026-12-07T08:48:50Z",
     "the_hacker_news_d47b27caea1a3b19": "2026-12-07T08:48:50Z",
-    "cisa_kev_65aa2333d798368d": "2026-12-08T10:34:47Z",
+    "cisa_kev_65aa2333d798368d": "2026-12-08T12:18:36Z",
     "the_hacker_news_1dbd5cbf5b3c184a": "2026-12-07T22:41:11Z",
     "the_hacker_news_956efe2eaaeed958": "2026-12-07T22:41:11Z",
     "securityweek_71b117fd7c4c3172": "2026-12-07T22:41:11Z",
@@ -89,14 +120,21 @@
     "securityweek_3def03fd447b4d51": "2026-12-07T22:41:11Z",
     "bleepingcomputer_92e2f38440289096": "2026-12-07T22:41:11Z",
     "the_hacker_news_a3f94e0cc32c671a": "2026-12-08T10:34:47Z",
-    "uk_ncsc_ea16ae8f52366576": "2026-12-08T10:34:47Z",
+    "uk_ncsc_ea16ae8f52366576": "2026-12-08T12:18:36Z",
     "bleepingcomputer_f12598030c648a1a": "2026-12-08T10:34:47Z",
     "the_hacker_news_1f3da3ca51b73fd0": "2026-12-08T10:34:47Z",
     "bleepingcomputer_0cbea96bd669354b": "2026-12-08T10:34:47Z",
     "securityweek_5c3d01c647239b3a": "2026-12-08T10:34:47Z",
     "bleepingcomputer_07d9f1f49c9df5e3": "2026-12-08T10:34:47Z",
     "the_hacker_news_8128310d6fcea23a": "2026-12-08T10:34:47Z",
-    "bleepingcomputer_acd09471586971f6": "2026-12-08T10:34:47Z"
+    "bleepingcomputer_acd09471586971f6": "2026-12-08T10:34:47Z",
+    "qatar_ncsa_03e227070143886d": "2026-12-08T12:18:36Z",
+    "qatar_ncsa_c5232bf22929a264": "2026-12-08T12:18:36Z",
+    "bleepingcomputer_88cef0bc75348d27": "2026-12-08T12:18:36Z",
+    "securityweek_7829ce0df1aff543": "2026-12-08T12:18:36Z",
+    "securityweek_617d054dbecbd491": "2026-12-08T12:18:36Z",
+    "securityweek_fae6c5ecda6bbf6c": "2026-12-08T12:18:36Z",
+    "securityweek_0e85aba09fd4d6fc": "2026-12-08T12:18:36Z"
   },
   "recent_runs": [
     {
@@ -183,6 +221,19 @@
       "published_asset_id": null,
       "external_link": null,
       "published_title": null
+    },
+    {
+      "run_utc": "2026-12-08T12:18:36Z",
+      "cutoff_utc": "2026-12-08T10:19:47Z",
+      "status": "published",
+      "healthy_sources": 8,
+      "fetched": 210,
+      "in_window": 9,
+      "qualifying": 4,
+      "published_post_id": "6b17f5b203b357dfac9eb2e8",
+      "published_asset_id": "6b17f5b146049628c4160788",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536041722200481793",
+      "published_title": "Acronis Backup Sensitive Information Disclosure Vulnerability"
     }
   ]
 }
