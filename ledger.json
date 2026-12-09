@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_successful_scan_utc": "2026-12-09T10:45:39Z",
+  "last_successful_scan_utc": "2026-12-09T13:30:50Z",
   "last_published_at_utc": "2026-12-09T10:45:39Z",
   "lookback_overlap_minutes": 15,
-  "total_runs": 9,
+  "total_runs": 10,
   "published_items": [
     {
       "uid": "qatar_ncsa_b50d22d46cb973e8",
@@ -163,8 +163,8 @@
     "bleepingcomputer_07d9f1f49c9df5e3": "2026-12-08T10:34:47Z",
     "the_hacker_news_8128310d6fcea23a": "2026-12-08T10:34:47Z",
     "bleepingcomputer_acd09471586971f6": "2026-12-08T10:34:47Z",
-    "qatar_ncsa_03e227070143886d": "2026-12-09T10:45:39Z",
-    "qatar_ncsa_c5232bf22929a264": "2026-12-09T10:45:39Z",
+    "qatar_ncsa_03e227070143886d": "2026-12-09T13:30:50Z",
+    "qatar_ncsa_c5232bf22929a264": "2026-12-09T13:30:50Z",
     "bleepingcomputer_88cef0bc75348d27": "2026-12-08T12:18:36Z",
     "securityweek_7829ce0df1aff543": "2026-12-08T12:18:36Z",
     "securityweek_617d054dbecbd491": "2026-12-08T12:18:36Z",
@@ -278,7 +278,18 @@
     "securityweek_e49c3e980b52d33a": "2026-12-09T10:45:39Z",
     "the_hacker_news_04c010d42e912b8c": "2026-12-09T10:45:39Z",
     "securityweek_e27ccdbe29f1d30a": "2026-12-09T10:45:39Z",
-    "bleepingcomputer_8f66a46b40e5b3d3": "2026-12-09T10:45:39Z"
+    "bleepingcomputer_8f66a46b40e5b3d3": "2026-12-09T10:45:39Z",
+    "the_hacker_news_fbefd7ae8e822f3f": "2026-12-09T13:30:50Z",
+    "securityweek_e33ec82c652239f7": "2026-12-09T13:30:50Z",
+    "bleepingcomputer_bdb48af50758ff0c": "2026-12-09T13:30:50Z",
+    "securityweek_a48c18b6ed0cc353": "2026-12-09T13:30:50Z",
+    "the_hacker_news_eeabb4a5cef9720e": "2026-12-09T13:30:50Z",
+    "bleepingcomputer_59b4d525329f23af": "2026-12-09T13:30:50Z",
+    "bleepingcomputer_716775181ffba5e3": "2026-12-09T13:30:50Z",
+    "securityweek_116f15b998eb8e74": "2026-12-09T13:30:50Z",
+    "securityweek_70faef946c1610cd": "2026-12-09T13:30:50Z",
+    "the_hacker_news_e25521ef14b32967": "2026-12-09T13:30:50Z",
+    "the_hacker_news_c39e3c36eee64a84": "2026-12-09T13:30:50Z"
   },
   "recent_runs": [
     {
@@ -391,6 +402,19 @@
       "published_asset_id": "6b193169b8f09b0f36332196",
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536380724007006208",
       "published_title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026"
+    },
+    {
+      "run_utc": "2026-12-09T13:30:50Z",
+      "cutoff_utc": "2026-12-09T10:30:39Z",
+      "status": "no_qualifying_story",
+      "healthy_sources": 8,
+      "fetched": 227,
+      "in_window": 13,
+      "qualifying": 3,
+      "published_post_id": null,
+      "published_asset_id": null,
+      "external_link": null,
+      "published_title": null
     }
   ]
 }
