@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_successful_scan_utc": "2026-12-09T13:30:50Z",
-  "last_published_at_utc": "2026-12-09T10:45:39Z",
+  "last_successful_scan_utc": "2026-12-10T02:45:26Z",
+  "last_published_at_utc": "2026-12-10T02:45:26Z",
   "lookback_overlap_minutes": 15,
-  "total_runs": 10,
+  "total_runs": 11,
   "published_items": [
     {
       "uid": "qatar_ncsa_b50d22d46cb973e8",
@@ -86,6 +86,37 @@
       "sent_at": "2026-12-09T10:46:24.262Z",
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536380724007006208",
       "published_at_utc": "2026-12-09T10:45:39Z"
+    },
+    {
+      "uid": "cisa_kev_dc5de7d82b146591",
+      "source": "CISA KEV",
+      "domain": "network_edge_security",
+      "title": "CISA KEV: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability (CVE-2026-131530)",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "score": 99,
+      "score_breakdown": {
+        "evidence": 30,
+        "operational_impact": 25,
+        "leadership_relevance": 20,
+        "recency": 14,
+        "practical_value": 10,
+        "penalty": 0
+      },
+      "claimed_utc": "2026-12-10T02:45:26Z",
+      "claimed_ast": "2026-12-10 05:45 AST",
+      "image_path": "published_assets/2026-12-10/20261210_024526_cisa-kev-cisco-secure-email-gateway-improper.png",
+      "image_url": "https://raw.githubusercontent.com/VinayUpadhyay369/VinayUpadhyay369-vtt-cyber-monitor/main/published_assets/2026-12-10/20261210_024526_cisa-kev-cisco-secure-email-gateway-improper.png",
+      "status": "sent",
+      "buffer_post_id": "6b1a125e6f8caa98f9073cbe",
+      "buffer_asset_id": "6b1a125d759d4e615c70aef1",
+      "buffer_mode": "shareNow",
+      "delivery_status": "sent",
+      "sent_at": "2026-12-10T02:46:11.628Z",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536622262792241152",
+      "published_at_utc": "2026-12-10T02:45:26Z"
     }
   ],
   "seen_uids": {
@@ -163,8 +194,8 @@
     "bleepingcomputer_07d9f1f49c9df5e3": "2026-12-08T10:34:47Z",
     "the_hacker_news_8128310d6fcea23a": "2026-12-08T10:34:47Z",
     "bleepingcomputer_acd09471586971f6": "2026-12-08T10:34:47Z",
-    "qatar_ncsa_03e227070143886d": "2026-12-09T13:30:50Z",
-    "qatar_ncsa_c5232bf22929a264": "2026-12-09T13:30:50Z",
+    "qatar_ncsa_03e227070143886d": "2026-12-10T02:45:26Z",
+    "qatar_ncsa_c5232bf22929a264": "2026-12-10T02:45:26Z",
     "bleepingcomputer_88cef0bc75348d27": "2026-12-08T12:18:36Z",
     "securityweek_7829ce0df1aff543": "2026-12-08T12:18:36Z",
     "securityweek_617d054dbecbd491": "2026-12-08T12:18:36Z",
@@ -289,7 +320,30 @@
     "securityweek_116f15b998eb8e74": "2026-12-09T13:30:50Z",
     "securityweek_70faef946c1610cd": "2026-12-09T13:30:50Z",
     "the_hacker_news_e25521ef14b32967": "2026-12-09T13:30:50Z",
-    "the_hacker_news_c39e3c36eee64a84": "2026-12-09T13:30:50Z"
+    "the_hacker_news_c39e3c36eee64a84": "2026-12-09T13:30:50Z",
+    "cisa_kev_e825787871b57ffc": "2026-12-10T02:45:26Z",
+    "cisa_kev_5b074965d3545db5": "2026-12-10T02:45:26Z",
+    "cisa_kev_dc5de7d82b146591": "2026-12-10T02:45:26Z",
+    "cisa_kev_2ffaae2a6002c20d": "2026-12-10T02:45:26Z",
+    "cisa_kev_28864087e68bb0b7": "2026-12-10T02:45:26Z",
+    "cisa_kev_7f3be15d9dbe00b3": "2026-12-10T02:45:26Z",
+    "cisco_psirt_ad7354b9de28bde0": "2026-12-10T02:45:26Z",
+    "microsoft_msrc_8db9dc18429e0664": "2026-12-10T02:45:26Z",
+    "microsoft_msrc_58a785cf38b523bf": "2026-12-10T02:45:26Z",
+    "cisco_psirt_a1e4b533f16a0faa": "2026-12-10T02:45:26Z",
+    "microsoft_msrc_6d9df52ed224bb5c": "2026-12-10T02:45:26Z",
+    "bleepingcomputer_e70dd4cdb9150878": "2026-12-10T02:45:26Z",
+    "securityweek_c6ba027bc1075904": "2026-12-10T02:45:26Z",
+    "securityweek_e3dc0409ee397276": "2026-12-10T02:45:26Z",
+    "the_hacker_news_71d3bfb6db844ed9": "2026-12-10T02:45:26Z",
+    "securityweek_ae843ea359ca905a": "2026-12-10T02:45:26Z",
+    "the_hacker_news_1f494a048b1d4084": "2026-12-10T02:45:26Z",
+    "the_hacker_news_8b66f58441221473": "2026-12-10T02:45:26Z",
+    "bleepingcomputer_3882428333a72dc2": "2026-12-10T02:45:26Z",
+    "bleepingcomputer_5d5d1fab30d1bb46": "2026-12-10T02:45:26Z",
+    "bleepingcomputer_6c7d7f0d1468d45e": "2026-12-10T02:45:26Z",
+    "bleepingcomputer_630fde14b66efc8f": "2026-12-10T02:45:26Z",
+    "securityweek_2c713e9c4f57a6d6": "2026-12-10T02:45:26Z"
   },
   "recent_runs": [
     {
@@ -415,6 +469,19 @@
       "published_asset_id": null,
       "external_link": null,
       "published_title": null
+    },
+    {
+      "run_utc": "2026-12-10T02:45:26Z",
+      "cutoff_utc": "2026-12-09T13:15:50Z",
+      "status": "published",
+      "healthy_sources": 8,
+      "fetched": 227,
+      "in_window": 25,
+      "qualifying": 12,
+      "published_post_id": "6b1a125e6f8caa98f9073cbe",
+      "published_asset_id": "6b1a125d759d4e615c70aef1",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536622262792241152",
+      "published_title": "CISA KEV: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability (CVE-2026-131530)"
     }
   ]
 }
