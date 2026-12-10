@@ -1,0 +1,18 @@
+{
+  "edition": 6,
+  "slug": "edition_06_mpls_vs_sdwan_sase",
+  "status": "APPROVED",
+  "automated_pass": true,
+  "visual_moderator_approved": true,
+  "moderator_score": 97,
+  "slide_count": 6,
+  "layout_issues": [],
+  "copy_issues": [],
+  "pdf_path": "/home/antigravity/vtt-command-center/published_assets/newsletter_pdfs/edition_06_mpls_vs_sdwan_sase/edition_06_mpls_vs_sdwan_sase.pdf",
+  "pdf_sha256": "3732be175206877e81d77c352c8614604cb2817f4d58c5d37ffdff7fb937dfe7",
+  "size_kb": 843,
+  "slide_previews": [
+    "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/edition_06_mpls_vs_sdwan_sase_slide01.png",
+    "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/edition_06_mpls_vs_sdwan_sase_slide04.png"
+  ]
+}

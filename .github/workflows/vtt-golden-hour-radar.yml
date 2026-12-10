@@ -1,0 +1,115 @@
+name: VTT Golden Hour Engagement Radar
+
+on:
+  schedule:
+    # Every 2 hours at :20 UTC (off :00/:30 congestion and :07/:37 cyber monitor)
+    - cron: '20 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      window_min:
+        description: 'Golden Hour lookback window in minutes'
+        required: false
+        default: '120'
+        type: string
+      attach_first_comments:
+        description: 'Attach native LinkedIn firstComment to scheduled posts missing one'
+        required: false
+        default: false
+        type: boolean
+      dry_run:
+        description: 'Run without mutating Buffer or pushing state to main'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vtt-golden-hour-radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    name: Detect Newly Sent Posts & Generate Golden Hour Action Pack
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Golden Hour Radar
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          WINDOW_MIN: ${{ inputs.window_min || '120' }}
+          ATTACH_FC: ${{ inputs.attach_first_comments || false }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+        run: |
+          ARGS=(--window-min "${WINDOW_MIN}" --out state/golden_hour_pack.json)
+          if [ "${ATTACH_FC}" = "true" ]; then
+            ARGS+=(--attach-first-comments)
+          fi
+          if [ "${DRY_RUN}" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          python3 -m command_center.golden_hour.golden_hour_radar "${ARGS[@]}"
+
+      - name: Publish Golden Hour Action Pack Summary
+        if: always()
+        run: |
+          python3 - <<'PY' >> "${GITHUB_STEP_SUMMARY}"
+          import json
+          from pathlib import Path
+
+          p = Path("state/golden_hour_pack.json")
+          print("## VTT Golden Hour Engagement Radar Summary\n")
+          if p.is_file():
+              data = json.loads(p.read_text(encoding="utf-8"))
+              sent_posts = data.get("active_posts") or data.get("newly_sent_posts") or data.get("active_golden_hour_posts") or []
+              active_count = data.get("active_post_count", len(sent_posts))
+              targets = data.get("tier1_outbound_targets") or []
+              print(f"- **Generated (AST):** `{data.get('generated_ast') or data.get('generated_utc')}`")
+              print(f"- **Window:** `{data.get('window_min', 120)}` minutes")
+              print(f"- **Active Golden Hour Posts:** `{active_count}`")
+              print(f"- **Tier-1 Outbound Comment Targets:** `{len(targets)}`")
+          PY
+
+      - name: Commit and push Golden Hour Action Pack
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "VTT Command Center Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f state/golden_hour_pack.json ]; then
+            git add state/golden_hour_pack.json
+          fi
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(golden-hour): update Golden Hour engagement action pack"
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then
+                break
+              fi
+              echo "Push attempt ${attempt} failed; rebasing..."
+              git pull --rebase --autostash origin main
+              if [ "${attempt}" -eq 3 ]; then
+                exit 1
+              fi
+            done
+          fi
+
+      - name: Upload Golden Hour Action Pack artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vtt-golden-hour-radar-${{ github.run_number }}
+          path: state/golden_hour_pack.json
+          if-no-files-found: ignore
+          retention-days: 7

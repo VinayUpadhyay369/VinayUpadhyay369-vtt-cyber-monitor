@@ -1,0 +1,17 @@
+Thursday, 6:30 PM in Doha—the night before a long holiday weekend.
+
+A CVSS 9.8 unauthenticated RCE hits default Windows IIS across 14 public Citrix, Exchange & RD Web hosts and 22 internal WSUS servers.
+
+Patch all 36 servers blind tonight, and a broken .NET update triggers a 12-hour holiday outage.
+Wait until Sunday behind WAF rules alone, and parser bypasses plus internal WSUS leave you wide open.
+
+Swipe through Edition #8 of Vinay's Take on Tech (CISO/CTO Crisis War-Game):
+
+🔹 Slide 2: Thursday 6:30 PM Blast Radius & What's Actually Affected
+🔹 Slide 3: Option 1 (Blind Patch) vs Option 2 (WAF Wait) vs Option 3 (18-Hr Canary)
+🔹 Slide 4: 4-Lens Emergency Check (ECAB · ZTNA · NCSA Audit · Drain)
+🔹 Slide 5: The 60-Minute Containment Rule Every CISO Should Pre-Approve
+
+Save this crisis response playbook before the next Friday evening alert hits 👇
+
+#CyberSecurity #CISO #IncidentResponse #ZeroTrust #MicrosoftSecurity #QatarTech #VinaysTakeOnTech

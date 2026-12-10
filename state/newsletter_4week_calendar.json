@@ -1,0 +1,45 @@
+{
+  "newsletter_title": "Vinay's Take on Tech",
+  "newsletter_url": "https://www.linkedin.com/newsletters/vinay-s-take-on-tech-7518596332358475776/",
+  "channel": "Personal Profile (Vinay Upadhyay)",
+  "timezone": "Asia/Qatar (UTC+3)",
+  "locked_on": "2026-12-09",
+  "editions": [
+    {
+      "edition": 6,
+      "target_date_ast": "2026-12-14 08:30 AM AST",
+      "format": "Boardroom Hypothetical War-Game",
+      "title": "Hypothetical: Your MPLS contract renews in 90 days\u2014and the CFO wants SD-WAN + SASE at 40% lower cost. Cut over, run hybrid, or extend MPLS?",
+      "article_md": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/VTT_Newsletter_Edition_06_MPLS_vs_SDWAN_SASE.md",
+      "cover_png": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/VTT_Newsletter_Edition06_Cover_16x9.png",
+      "status": "READY"
+    },
+    {
+      "edition": 7,
+      "target_date_ast": "2026-12-21 08:30 AM AST",
+      "format": "Career & Architecture Decision Essay",
+      "title": "From CCIE to the CTO Room: Why Technically Perfect Network Designs Still Get Rejected",
+      "article_md": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/VTT_Newsletter_Edition_07_CCIE_to_CTO_4Lens.md",
+      "cover_png": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/VTT_Newsletter_Edition07_Cover_16x9.png",
+      "status": "READY"
+    },
+    {
+      "edition": 8,
+      "target_date_ast": "2026-12-28 08:30 AM AST",
+      "format": "Cyber Crisis Boardroom War-Game",
+      "title": "Hypothetical: A CVSS 9.8 flaw hits default Windows IIS across WSUS & Citrix on Thursday evening before a Qatar holiday. Patch blind, shield behind WAF, or pull the edge?",
+      "article_md": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/VTT_Newsletter_Edition_08_CVSS98_IIS_Holiday_WarGame.md",
+      "cover_png": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/VTT_Newsletter_Edition08_Cover_16x9.png",
+      "status": "READY"
+    },
+    {
+      "edition": 9,
+      "target_date_ast": "2027-01-04 08:30 AM AST",
+      "format": "2027 CTO Capital-Allocation Decision Essay",
+      "title": "2027 GCC Infrastructure Decisions: Sovereign Cloud, 800G AI Fabrics & Post-Quantum TLS \u2014 Where to Spend First",
+      "article_md": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/VTT_Newsletter_Edition_09_2027_GCC_Infra_Priorities.md",
+      "cover_png": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/VTT_Newsletter_Edition09_Cover_16x9.png",
+      "status": "READY"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "agent": "14 \u00b7 Executive LinkedIn Brand Strategist & Growth Advisor for TOP 1% in World",
+  "generated_ast": "2026-12-09 03:34 PM AST",
+  "window_days": 7,
+  "buffer_api_ok": true,
+  "buffer_api_error": null,
+  "totals": {
+    "posts_analyzed": 59,
+    "personal_posts": 29,
+    "company_posts": 30,
+    "total_impressions": 4495,
+    "total_likes": 108,
+    "total_comments": 33,
+    "total_shares": 0
+  },
+  "format_performance": [
+    {
+      "format": "FORMAT-4 (3-Vendor OEM Comparison)",
+      "posts": 9,
+      "avg_impressions": 78.8,
+      "avg_weighted_score": 36.15,
+      "total_comments": 13,
+      "total_shares": 0
+    },
+    {
+      "format": "FORMAT-2 (4-Lens Architect-to-CTO PDF)",
+      "posts": 1,
+      "avg_impressions": 23.0,
+      "avg_weighted_score": 21.74,
+      "total_comments": 1,
+      "total_shares": 0
+    },
+    {
+      "format": "FORMAT-I (Cyber / Zero-Day Advisory)",
+      "posts": 17,
+      "avg_impressions": 46.2,
+      "avg_weighted_score": 12.91,
+      "total_comments": 8,
+      "total_shares": 0
+    },
+    {
+      "format": "FORMAT-1 (CCDE / Cyber 10-12p PDF)",
+      "posts": 3,
+      "avg_impressions": 177.3,
+      "avg_weighted_score": 7.07,
+      "total_comments": 6,
+      "total_shares": 0
+    },
+    {
+      "format": "FORMAT-T (16:9 Tech Learning)",
+      "posts": 5,
+      "avg_impressions": 85.0,
+      "avg_weighted_score": 6.66,
+      "total_comments": 2,
+      "total_shares": 0
+    },
+    {
+      "format": "Executive Voice / General",
+      "posts": 23,
+      "avg_impressions": 87.2,
+      "avg_weighted_score": 5.86,
+      "total_comments": 3,
+      "total_shares": 0
+    },
+    {
+      "format": "FORMAT-P (16:9 New Product Release)",
+      "posts": 1,
+      "avg_impressions": 15.0,
+      "avg_weighted_score": 0.0,
+      "total_comments": 0,
+      "total_shares": 0
+    }
+  ],
+  "top_posts": [
+    {
+      "channel": "personal",
+      "channel_name": "Vinay Upadhyay (Personal)",
+      "id": "6b149412cab283c9572e5bd5",
+      "sent_ast": "2026-12-05 07:00 PM AST",
+      "slot_hour_ast": "07:00 PM AST",
+      "format": "Executive Voice / General",
+      "headline": "CCDE Day 9: Overlay and Underlay \u2014 Designing SD-WAN and Fabrics",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533509264297062402",
+      "has_cta": true,
+      "is_zero_day": false,
+      "impressions": 399,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "engagement_rate": 0.0,
+      "weighted_score": 0.5
+    },
+    {
+      "channel": "company",
+      "channel_name": "Vinay's Take on Tech (Company)",
+      "id": "6b1681796a5fe0b3ffaf1fe1",
+      "sent_ast": "2026-12-06 07:18 PM AST",
+      "slot_hour_ast": "07:00 PM AST",
+      "format": "FORMAT-4 (3-Vendor OEM Comparison)",
+      "headline": "\ud83d\udd0c 48-Port Enterprise Switches in 2026: Cisco vs. Juniper vs. Huawei \u2014 Which One Wins Your ",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7535377154113490945",
+      "has_cta": true,
+      "is_zero_day": false,
+      "impressions": 339,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "engagement_rate": 0.0,
+      "weighted_score": 0.59
+    },
+    {
+      "channel": "personal",
+      "channel_name": "Vinay Upadhyay (Personal)",
+      "id": "6b11efdb3d64f2974efc8222",
+      "sent_ast": "2026-12-03 04:31 PM AST",
+      "slot_hour_ast": "04:00 PM AST",
+      "format": "FORMAT-I (Cyber / Zero-Day Advisory)",
+      "headline": "Navigating cybersecurity without The Cyber Leader's Operating Map leads to unaddressed own",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534224690664325120",
+      "has_cta": true,
+      "is_zero_day": false,
+      "impressions": 281,
+      "likes": 1,
+      "comments": 1,
+      "shares": 0,
+      "clicks": 0,
+      "engagement_rate": 0.0,
+      "weighted_score": 1.78
+    },
+    {
+      "channel": "personal",
+      "channel_name": "Vinay Upadhyay (Personal)",
+      "id": "6b1341d3958c9543b2e70834",
+      "sent_ast": "2026-12-04 07:00 PM AST",
+      "slot_hour_ast": "07:00 PM AST",
+      "format": "Executive Voice / General",
+      "headline": "CCDE Day 8: Automation and Orchestration by Design",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533485957363429377",
+      "has_cta": true,
+      "is_zero_day": false,
+      "impressions": 269,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "clicks": 0,
+      "engagement_rate": 0.0,
+      "weighted_score": 0.37
+    },
+    {
+      "channel": "personal",
+      "channel_name": "Vinay Upadhyay (Personal)",
+      "id": "6b16d14061e966098b09fdfd",
+      "sent_ast": "2026-12-07 07:00 PM AST",
+      "slot_hour_ast": "07:00 PM AST",
+      "format": "FORMAT-1 (CCDE / Cyber 10-12p PDF)",
+      "headline": "\ud83c\udf10 Stretching VLANs across a modern campus is a ticking blast radius. Fabrics replace Layer",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535734987082575872",
+      "has_cta": true,
+      "is_zero_day": false,
+      "impressions": 250,
+      "likes": 3,
+      "comments": 2,
+      "shares": 0,
+      "clicks": 0,
+      "engagement_rate": 0.0,
+      "weighted_score": 4.4
+    }
+  ],
+  "top1_weekly_directives": [
+    "ADD 2-3x/week FORMAT-V 16:9 animated traffic-flow MP4s to unlock LinkedIn native video dwell-time boost.",
+    "PUBLISH 1x/week LinkedIn Newsletter ('Vinay's Take on Tech Weekly Briefing') for guaranteed push/email subscriber growth.",
+    "RECORD 1x/week 60-90s founder talking-head CTO opinion clip on Personal 8:30 AM AST (3x profile-visit-to-follow lift).",
+    "EXECUTE Golden Hour (<45m) cross-pollination + 15 daily high-signal comments on Tier-1 OEM & GCC CIO/CISO posts."
+  ]
+}

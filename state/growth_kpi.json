@@ -1,0 +1,548 @@
+{
+  "generated_utc": "2026-12-08T13:18:35Z",
+  "generated_ast": "2026-12-08T16:18:35+03:00",
+  "start_date": "2026-12-08",
+  "current_followers": 0,
+  "baseline_followers": 0,
+  "net_new_followers": 0,
+  "signed_net_delta": 0,
+  "target_followers": 15000,
+  "target_net_followers": 15000,
+  "target_total_followers": 15000,
+  "horizon_days": 60,
+  "day_number": 1,
+  "days_remaining": 59,
+  "current_phase": 1,
+  "current_phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+  "expected_daily_target": 40,
+  "expected_net_followers": 40,
+  "curve_delta": -40,
+  "remaining_followers": 15000,
+  "daily_velocity": 0.0,
+  "required_daily_velocity": 254.24,
+  "pacing_status": "TRACKING",
+  "ssi_total": 0.0,
+  "ssi_target": 85.0,
+  "ssi_top1_ok": false,
+  "ssi_on_track": false,
+  "ssi_pillars": {
+    "brand": 0.0,
+    "people": 0.0,
+    "insights": 0.0,
+    "relationships": 0.0
+  },
+  "ssi_gaps": [
+    {
+      "pillar": "brand",
+      "current": 0.0,
+      "benchmark": 21.25,
+      "gap": 21.25,
+      "action": "Strengthen Professional Brand (>=21.25/25): pin top 12-slide CCDE & CyberSec PDFs to Featured, maintain 100% Light Studio Bento visual quality (>=92/100), and publish weekly Newsletter."
+    },
+    {
+      "pillar": "people",
+      "current": 0.0,
+      "benchmark": 21.25,
+      "gap": 21.25,
+      "action": "Expand Finding the Right People (>=21.25/25): execute daily 15-20 Tier-1 CISO/CTO/Architect outbound technical comments and send 10 personalized ICP connection notes after Golden Hour engagement."
+    },
+    {
+      "pillar": "insights",
+      "current": 0.0,
+      "benchmark": 21.25,
+      "gap": 21.25,
+      "action": "Elevate Engaging with Insights (>=21.25/25): hit 100% 45-minute Golden Hour pin comments, reply to every technical comment with architectural nuance, and run 2x/week Lead-Magnet CTAs."
+    },
+    {
+      "pillar": "relationships",
+      "current": 0.0,
+      "benchmark": 21.25,
+      "gap": 21.25,
+      "action": "Deepen Building Relationships (>=21.25/25): convert repeat commenters and Lead-Magnet requesters into peer DM architecture discussions and co-comment with Top Voice CISOs."
+    }
+  ],
+  "ramped_curve_sum": 15000,
+  "ramped_curve": [
+    {
+      "day": 1,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 40,
+      "cumulative_target": 40
+    },
+    {
+      "day": 2,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 40,
+      "cumulative_target": 80
+    },
+    {
+      "day": 3,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 40,
+      "cumulative_target": 120
+    },
+    {
+      "day": 4,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 40,
+      "cumulative_target": 160
+    },
+    {
+      "day": 5,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 40,
+      "cumulative_target": 200
+    },
+    {
+      "day": 6,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 40,
+      "cumulative_target": 240
+    },
+    {
+      "day": 7,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 40,
+      "cumulative_target": 280
+    },
+    {
+      "day": 8,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 40,
+      "cumulative_target": 320
+    },
+    {
+      "day": 9,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 40,
+      "cumulative_target": 360
+    },
+    {
+      "day": 10,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 40,
+      "cumulative_target": 400
+    },
+    {
+      "day": 11,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 41,
+      "cumulative_target": 441
+    },
+    {
+      "day": 12,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 41,
+      "cumulative_target": 482
+    },
+    {
+      "day": 13,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 41,
+      "cumulative_target": 523
+    },
+    {
+      "day": 14,
+      "phase": 1,
+      "phase_label": "Phase 1 (Weeks 1-2: Foundation & Anti-Cannibalization)",
+      "phase_band": "40-75/day",
+      "daily_target": 41,
+      "cumulative_target": 564
+    },
+    {
+      "day": 15,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 150,
+      "cumulative_target": 714
+    },
+    {
+      "day": 16,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 150,
+      "cumulative_target": 864
+    },
+    {
+      "day": 17,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 150,
+      "cumulative_target": 1014
+    },
+    {
+      "day": 18,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 150,
+      "cumulative_target": 1164
+    },
+    {
+      "day": 19,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 150,
+      "cumulative_target": 1314
+    },
+    {
+      "day": 20,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 150,
+      "cumulative_target": 1464
+    },
+    {
+      "day": 21,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 150,
+      "cumulative_target": 1614
+    },
+    {
+      "day": 22,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 150,
+      "cumulative_target": 1764
+    },
+    {
+      "day": 23,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 151,
+      "cumulative_target": 1915
+    },
+    {
+      "day": 24,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 151,
+      "cumulative_target": 2066
+    },
+    {
+      "day": 25,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 151,
+      "cumulative_target": 2217
+    },
+    {
+      "day": 26,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 151,
+      "cumulative_target": 2368
+    },
+    {
+      "day": 27,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 151,
+      "cumulative_target": 2519
+    },
+    {
+      "day": 28,
+      "phase": 2,
+      "phase_label": "Phase 2 (Weeks 3-4: Lead-Magnet & Newsletter Inflection)",
+      "phase_band": "150-225/day",
+      "daily_target": 151,
+      "cumulative_target": 2670
+    },
+    {
+      "day": 29,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 300,
+      "cumulative_target": 2970
+    },
+    {
+      "day": 30,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 300,
+      "cumulative_target": 3270
+    },
+    {
+      "day": 31,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 300,
+      "cumulative_target": 3570
+    },
+    {
+      "day": 32,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 300,
+      "cumulative_target": 3870
+    },
+    {
+      "day": 33,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 300,
+      "cumulative_target": 4170
+    },
+    {
+      "day": 34,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 300,
+      "cumulative_target": 4470
+    },
+    {
+      "day": 35,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 301,
+      "cumulative_target": 4771
+    },
+    {
+      "day": 36,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 301,
+      "cumulative_target": 5072
+    },
+    {
+      "day": 37,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 301,
+      "cumulative_target": 5373
+    },
+    {
+      "day": 38,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 301,
+      "cumulative_target": 5674
+    },
+    {
+      "day": 39,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 301,
+      "cumulative_target": 5975
+    },
+    {
+      "day": 40,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 301,
+      "cumulative_target": 6276
+    },
+    {
+      "day": 41,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 302,
+      "cumulative_target": 6578
+    },
+    {
+      "day": 42,
+      "phase": 3,
+      "phase_label": "Phase 3 (Weeks 5-6: Viral Carousel & Golden Hour Compounding)",
+      "phase_band": "300-400/day",
+      "daily_target": 302,
+      "cumulative_target": 6880
+    },
+    {
+      "day": 43,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 450,
+      "cumulative_target": 7330
+    },
+    {
+      "day": 44,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 450,
+      "cumulative_target": 7780
+    },
+    {
+      "day": 45,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 450,
+      "cumulative_target": 8230
+    },
+    {
+      "day": 46,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 450,
+      "cumulative_target": 8680
+    },
+    {
+      "day": 47,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 450,
+      "cumulative_target": 9130
+    },
+    {
+      "day": 48,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 450,
+      "cumulative_target": 9580
+    },
+    {
+      "day": 49,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 451,
+      "cumulative_target": 10031
+    },
+    {
+      "day": 50,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 451,
+      "cumulative_target": 10482
+    },
+    {
+      "day": 51,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 451,
+      "cumulative_target": 10933
+    },
+    {
+      "day": 52,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 451,
+      "cumulative_target": 11384
+    },
+    {
+      "day": 53,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 451,
+      "cumulative_target": 11835
+    },
+    {
+      "day": 54,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 451,
+      "cumulative_target": 12286
+    },
+    {
+      "day": 55,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 452,
+      "cumulative_target": 12738
+    },
+    {
+      "day": 56,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 452,
+      "cumulative_target": 13190
+    },
+    {
+      "day": 57,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 452,
+      "cumulative_target": 13642
+    },
+    {
+      "day": 58,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 452,
+      "cumulative_target": 14094
+    },
+    {
+      "day": 59,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 453,
+      "cumulative_target": 14547
+    },
+    {
+      "day": 60,
+      "phase": 4,
+      "phase_label": "Phase 4 (Weeks 7-8+: Top 1% Authority Flywheel)",
+      "phase_band": "450-600+/day",
+      "daily_target": 453,
+      "cumulative_target": 15000
+    }
+  ],
+  "snapshots": []
+}

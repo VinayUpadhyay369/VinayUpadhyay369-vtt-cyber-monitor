@@ -1,0 +1,2577 @@
+{
+  "generated_utc": "2026-12-08T13:18:36Z",
+  "generated_ast": "2026-12-08T16:18:36+03:00",
+  "days": 14,
+  "start_date": "2026-12-09",
+  "end_date": "2026-12-22",
+  "total_entries": 84,
+  "personal_entries": 56,
+  "company_entries": 28,
+  "backlog_source": "/home/antigravity/.gemini/skills/netsec-linkedin-comparator/references/topics_backlog.json",
+  "curricula_checkpoints": {
+    "architect_to_cto_start_day": 4,
+    "cybersecurity_start_day": 8,
+    "ccde_start_day": 16
+  },
+  "directives_applied": true,
+  "directives_summary": {
+    "source": "state/optimization_directives.json",
+    "top_formats": [
+      "text",
+      "pdf",
+      "png",
+      "video"
+    ],
+    "top_pillars": [
+      "daily_tech_learning",
+      "netsec_comparator",
+      "cybersecurity_knowledge",
+      "ccde_architecture",
+      "other",
+      "breaking_intel",
+      "architect_to_cto"
+    ],
+    "top_hooks": [
+      "metric",
+      "contrarian",
+      "framework",
+      "news",
+      "statement",
+      "question"
+    ],
+    "underperforming_slots": [
+      "00:55",
+      "07:03",
+      "08:01",
+      "08:14",
+      "08:25",
+      "08:30",
+      "08:31",
+      "08:32",
+      "08:36",
+      "08:42",
+      "08:43",
+      "08:45",
+      "08:49",
+      "08:57",
+      "09:05",
+      "09:20",
+      "09:25",
+      "09:41",
+      "09:53",
+      "10:01",
+      "10:06",
+      "10:12",
+      "10:17",
+      "10:30",
+      "11:05",
+      "11:37",
+      "12:13",
+      "12:30",
+      "12:31",
+      "12:43",
+      "13:48",
+      "14:00",
+      "14:05",
+      "14:30",
+      "14:33",
+      "14:40",
+      "15:00",
+      "15:04",
+      "15:12",
+      "15:18",
+      "15:35",
+      "16:04",
+      "16:30",
+      "17:01",
+      "17:02",
+      "17:41",
+      "17:50",
+      "18:01",
+      "18:07",
+      "18:18",
+      "18:30",
+      "18:35",
+      "18:52",
+      "19:01",
+      "19:02",
+      "19:05",
+      "19:15",
+      "20:03",
+      "20:12",
+      "20:30",
+      "21:36",
+      "21:48",
+      "21:52",
+      "22:02",
+      "22:03",
+      "22:05",
+      "22:07",
+      "22:20",
+      "23:00",
+      "23:03",
+      "23:20",
+      "23:47"
+    ]
+  },
+  "lead_magnet_campaigns": [
+    {
+      "campaign_id": "LM-2026-12-10-W1A",
+      "date": "2026-12-10",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "pillar": "cybersecurity_knowledge",
+      "topic_title": "Cybersecurity Leader Day 9/30: Incident Response After NIST SP 800-61 Rev. 3",
+      "trigger_keyword": "BLUEPRINT",
+      "asset_offer": "12-Slide Executive Blueprint PDF + Board-Ready Checklist",
+      "cta_template": "Comment BLUEPRINT below and connect with me to receive the full downloadable checklist and KPI template."
+    },
+    {
+      "campaign_id": "LM-2026-12-13-W1B",
+      "date": "2026-12-13",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "pillar": "ccde_architecture",
+      "topic_title": "CCDE Day 20/30: Hybrid Cloud Connectivity — Direct Connect, Cloud OnRamp & multi-cloud WAN",
+      "trigger_keyword": "ARCHITECT",
+      "asset_offer": "CCDE & Zero-Trust Architecture Decision Matrix Pack",
+      "cta_template": "Comment ARCHITECT below to receive the editable design trade-off matrix and reference topology."
+    },
+    {
+      "campaign_id": "LM-2026-12-17-W2A",
+      "date": "2026-12-17",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "pillar": "cybersecurity_knowledge",
+      "topic_title": "Cybersecurity Leader Day 16/30: Continuous Security Control Validation & Breach and Attack Simulation",
+      "trigger_keyword": "CISO",
+      "asset_offer": "2027 CISO Governance & NIST CSF 2.0 Scorecard Kit",
+      "cta_template": "Comment CISO below and I will share the complete NIST CSF 2.0 & SOC KPI executive scorecard."
+    },
+    {
+      "campaign_id": "LM-2026-12-20-W2B",
+      "date": "2026-12-20",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "pillar": "ccde_architecture",
+      "topic_title": "CCDE Day 27/30: Model-Driven Telemetry — APIs, YANG, NETCONF/RESTCONF & gNMI",
+      "trigger_keyword": "FINOPS",
+      "asset_offer": "Architect-to-CTO 3-Gate CFO Funding & Unit Economics Sheet",
+      "cta_template": "Comment FINOPS below to get the CFO Funding Bridge & Cloud Unit Economics decision template."
+    }
+  ],
+  "newsletters": [
+    {
+      "edition_number": 1,
+      "date": "2026-12-15",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "title": "Vinay's Take on Tech Weekly — Edition #1: Architect-to-CTO Boardroom Governance & Modern SOC Resilience",
+      "theme": "Architect-to-CTO Boardroom Governance & Modern SOC Resilience",
+      "included_pillars": [
+        "architect_to_cto",
+        "cybersecurity_knowledge",
+        "ccde_architecture",
+        "netsec_comparator"
+      ],
+      "lead_hook": "Why 68% of enterprise architecture proposals stall at CFO review — and the 3-gate framework that unlocks funding.",
+      "cta": "Subscribe to Vinay's Take on Tech Weekly for weekly 12-slide CCDE, CISO & CTO blueprints."
+    },
+    {
+      "edition_number": 2,
+      "date": "2026-12-22",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "title": "Vinay's Take on Tech Weekly — Edition #2: AI Infrastructure Fabrics, Agentic Security & Zero-Trust Blueprints",
+      "theme": "AI Infrastructure Fabrics, Agentic Security & Zero-Trust Blueprints",
+      "included_pillars": [
+        "ccde_architecture",
+        "daily_tech_learning",
+        "cybersecurity_knowledge",
+        "netsec_comparator"
+      ],
+      "lead_hook": "From 800G lossless RoCEv2 fabrics to OWASP Agentic AI risks: the practitioner digest for Principal Architects & CISOs.",
+      "cta": "Subscribe to Vinay's Take on Tech Weekly for weekly 12-slide CCDE, CISO & CTO blueprints."
+    }
+  ],
+  "entries": [
+    {
+      "date": "2026-12-09",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-09T08:30:00+03:00",
+      "due_at_utc": "2026-12-09T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 4/30: Architecture Review Board (ARB) That Accelerates Delivery Instead of Blocking It",
+      "slug": "cto-day-4-architecture-review-board-arb-that-accelerates-delivery-instea",
+      "curriculum_day": 4,
+      "frameworks": [
+        "TOGAF 10",
+        "COBIT 2019 EDM04"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-09",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-09T10:30:00+03:00",
+      "due_at_utc": "2026-12-09T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "48-Port Enterprise PoE Access Switches: Cisco Catalyst 9300 vs. HPE Juniper EX4400 vs. Huawei CloudEngine S5735-S-V2",
+      "slug": "48-port-enterprise-switches-cisco-juniper-huawei",
+      "domain": "Network",
+      "products": [
+        {
+          "vendor": "Cisco",
+          "product": "Catalyst 9300 (C9300-48P)"
+        },
+        {
+          "vendor": "HPE Juniper Networking",
+          "product": "Juniper EX4400-48P"
+        },
+        {
+          "vendor": "Huawei",
+          "product": "CloudEngine S5735-S48P4XE-V2"
+        }
+      ],
+      "tags_companies": [
+        "Cisco",
+        "Hewlett Packard Enterprise",
+        "Juniper Networks",
+        "Huawei"
+      ],
+      "tags_products": [
+        "Cisco Catalyst",
+        "Juniper Mist",
+        "Huawei CloudEngine"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-09",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-09T12:30:00+03:00",
+      "due_at_utc": "2026-12-09T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 8/30: Governing an MSSP/MDR: Contracting on Outcomes, Not Alerts",
+      "slug": "cyber-day-8-governing-an-mssp-mdr-contracting-on-outcomes-not-alerts",
+      "curriculum_day": 8,
+      "domain": "Dom A",
+      "standards": [
+        "FIRST CSIRT Services Framework v2.1",
+        "NIST SP 800-161 Rev. 1"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-09",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-09T16:30:00+03:00",
+      "due_at_utc": "2026-12-09T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Enterprise AI Gateways Explained: Enforcing Token Quotas, PII Redaction & Prompt Firewalls",
+      "slug": "ai-gateway-guardrails-enterprise",
+      "sub_pillar": "AI Networking, AI Infrastructure & Agentic AI Security",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-09",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-09T18:00:00+03:00",
+      "due_at_utc": "2026-12-09T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Enterprise Next-Gen Firewalls (NGFW): Palo Alto Networks PA-1400 vs. Fortinet FortiGate 200G vs. Check Point Quantum 6600",
+      "slug": "ngfw-palo-alto-fortinet-checkpoint",
+      "domain": "Network Security",
+      "products": [
+        {
+          "vendor": "Palo Alto Networks",
+          "product": "PA-1410 / PA-1420"
+        },
+        {
+          "vendor": "Fortinet",
+          "product": "FortiGate 200G"
+        },
+        {
+          "vendor": "Check Point",
+          "product": "Quantum 6600 / 6700"
+        }
+      ],
+      "tags_companies": [
+        "Palo Alto Networks",
+        "Fortinet",
+        "Check Point Software"
+      ],
+      "tags_products": [
+        "PAN-OS",
+        "FortiOS",
+        "Check Point Quantum"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-09",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-09T20:30:00+03:00",
+      "due_at_utc": "2026-12-09T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 16/30: AI Network Use Cases — Architecting networks for LLMs & distributed training",
+      "slug": "ccde-day-16-ai-network-use-cases-architecting-networks-for-llms-distribu",
+      "curriculum_day": 16,
+      "module": "Mod 3",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-10T08:30:00+03:00",
+      "due_at_utc": "2026-12-10T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 5/30: Risk-Adjusted 5-Year TCO Modeling for Core Network & Security Refresh Programs",
+      "slug": "cto-day-5-risk-adjusted-5-year-tco-modeling-for-core-network-security-re",
+      "curriculum_day": 5,
+      "frameworks": [
+        "PMI EVM",
+        "FinOps",
+        "TOGAF 10"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-10T10:30:00+03:00",
+      "due_at_utc": "2026-12-10T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Enterprise Wi-Fi 7 Access Points: Cisco Catalyst 9176 vs. HPE Networking AP-735 / Mist AP47 vs. Extreme AP5020",
+      "slug": "wifi7-enterprise-ap-cisco-hpe-ubiquiti",
+      "domain": "Network",
+      "products": [
+        {
+          "vendor": "Cisco",
+          "product": "Catalyst 9176 / CW9176"
+        },
+        {
+          "vendor": "HPE Networking",
+          "product": "Juniper Mist AP47 / Aruba 735"
+        },
+        {
+          "vendor": "Extreme Networks",
+          "product": "AP5020"
+        }
+      ],
+      "tags_companies": [
+        "Cisco",
+        "Hewlett Packard Enterprise",
+        "Extreme Networks"
+      ],
+      "tags_products": [
+        "Cisco Wireless",
+        "Juniper Mist AI",
+        "HPE Aruba Networking"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-10T12:30:00+03:00",
+      "due_at_utc": "2026-12-10T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 9/30: Incident Response After NIST SP 800-61 Rev. 3",
+      "slug": "cyber-day-9-incident-response-after-nist-sp-800-61-rev-3",
+      "curriculum_day": 9,
+      "domain": "IR",
+      "standards": [
+        "NIST SP 800-61 Rev. 3"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": {
+        "campaign_id": "LM-2026-12-10-W1A",
+        "date": "2026-12-10",
+        "channel": "personal",
+        "channel_id": "6a244779c687a22dd469cdc4",
+        "slot_ast": "12:30",
+        "pillar": "cybersecurity_knowledge",
+        "topic_title": "Cybersecurity Leader Day 9/30: Incident Response After NIST SP 800-61 Rev. 3",
+        "trigger_keyword": "BLUEPRINT",
+        "asset_offer": "12-Slide Executive Blueprint PDF + Board-Ready Checklist",
+        "cta_template": "Comment BLUEPRINT below and connect with me to receive the full downloadable checklist and KPI template."
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-10T16:30:00+03:00",
+      "due_at_utc": "2026-12-10T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "ZTNA 2.0 Explained: Why Continuous Trust Verification Replaces Legacy VPN Tunnels",
+      "slug": "ztna-2-continuous-trust-verification",
+      "sub_pillar": "Zero Trust, SASE/SSE & Modern Network Security",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-10T18:00:00+03:00",
+      "due_at_utc": "2026-12-10T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Data Center Leaf Switches (25G/100G/400G): Arista 7050X4 vs. Cisco Nexus 9300-FX3 vs. Juniper QFX5130",
+      "slug": "datacenter-leaf-arista-cisco-juniper",
+      "domain": "Network",
+      "products": [
+        {
+          "vendor": "Arista Networks",
+          "product": "Arista 7050X4 / 7280R3"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Nexus 93180YC-FX3"
+        },
+        {
+          "vendor": "HPE Juniper Networking",
+          "product": "Juniper QFX5130"
+        }
+      ],
+      "tags_companies": [
+        "Arista Networks",
+        "Cisco",
+        "Hewlett Packard Enterprise",
+        "Juniper Networks"
+      ],
+      "tags_products": [
+        "Arista EOS",
+        "Cisco Nexus",
+        "Juniper QFX"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-10",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-10T20:30:00+03:00",
+      "due_at_utc": "2026-12-10T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 17/30: Lossless AI Fabrics — RoCEv2, PFC, ECN & Ultra Ethernet congestion management",
+      "slug": "ccde-day-17-lossless-ai-fabrics-rocev2-pfc-ecn-ultra-ethernet-congestion",
+      "curriculum_day": 17,
+      "module": "Mod 3",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-11T08:30:00+03:00",
+      "due_at_utc": "2026-12-11T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 6/30: Build vs. Buy vs. Partner Decision Matrix for AI & Cybersecurity Platforms",
+      "slug": "cto-day-6-build-vs-buy-vs-partner-decision-matrix-for-ai-cybersecurity-p",
+      "curriculum_day": 6,
+      "frameworks": [
+        "TOGAF 10",
+        "COBIT 2019 APO02"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-11T10:30:00+03:00",
+      "due_at_utc": "2026-12-11T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Vulnerability & Exposure Management: Tenable One vs. Qualys VMDR vs. Rapid7 InsightVM",
+      "slug": "vuln-mgmt-tenable-qualys-rapid7",
+      "domain": "Cybersecurity",
+      "products": [
+        {
+          "vendor": "Tenable",
+          "product": "Tenable One"
+        },
+        {
+          "vendor": "Qualys",
+          "product": "Qualys VMDR"
+        },
+        {
+          "vendor": "Rapid7",
+          "product": "Rapid7 InsightVM"
+        }
+      ],
+      "tags_companies": [
+        "Tenable",
+        "Qualys",
+        "Rapid7"
+      ],
+      "tags_products": [
+        "Tenable One",
+        "Qualys VMDR",
+        "InsightVM"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-11T12:30:00+03:00",
+      "due_at_utc": "2026-12-11T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 10/30: Ransomware: The Six Decisions a Security Leader Owns",
+      "slug": "cyber-day-10-ransomware-the-six-decisions-a-security-leader-owns",
+      "curriculum_day": 10,
+      "domain": "IR",
+      "standards": [
+        "CISA #StopRansomware Guide"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-11T16:30:00+03:00",
+      "due_at_utc": "2026-12-11T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "eBPF & Cilium Explained: Kernel-Level Observability & Zero-Sidecar Service Mesh",
+      "slug": "ebpf-cilium-cloud-native-dataplane",
+      "sub_pillar": "Enterprise Networking, Wireless & Cloud/IAM",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-11T18:00:00+03:00",
+      "due_at_utc": "2026-12-11T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Zero Trust Microsegmentation: Illumio Core vs. Akamai Guardicore vs. Cisco Secure Workload",
+      "slug": "microsegmentation-illumio-akamai-cisco",
+      "domain": "Network Security",
+      "products": [
+        {
+          "vendor": "Illumio",
+          "product": "Illumio Zero Trust Segmentation"
+        },
+        {
+          "vendor": "Akamai",
+          "product": "Akamai Guardicore Segmentation"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Cisco Secure Workload"
+        }
+      ],
+      "tags_companies": [
+        "Illumio",
+        "Akamai Technologies",
+        "Cisco"
+      ],
+      "tags_products": [
+        "Illumio ZTS",
+        "Akamai Guardicore",
+        "Cisco Secure Workload"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-11",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-11T20:30:00+03:00",
+      "due_at_utc": "2026-12-11T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 18/30: Dual-Stack Infrastructure — IPv4 & IPv6 coexistence across enterprise designs",
+      "slug": "ccde-day-18-dual-stack-infrastructure-ipv4-ipv6-coexistence-across-enter",
+      "curriculum_day": 18,
+      "module": "Mod 3",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-12T08:30:00+03:00",
+      "due_at_utc": "2026-12-12T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 7/30: Eliminating Shadow IT Without Killing Engineering Velocity (Federated Guardrails)",
+      "slug": "cto-day-7-eliminating-shadow-it-without-killing-engineering-velocity-fed",
+      "curriculum_day": 7,
+      "frameworks": [
+        "COBIT 2019",
+        "NIST CSF 2.0 Govern"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-12T10:30:00+03:00",
+      "due_at_utc": "2026-12-12T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Security Compliance & GRC Automation (ISO 27001 / SOC 2): Vanta vs. Drata vs. OneTrust",
+      "slug": "grc-automation-vanta-drata-onetrust",
+      "domain": "Information Security",
+      "products": [
+        {
+          "vendor": "Vanta",
+          "product": "Vanta Trust Management"
+        },
+        {
+          "vendor": "Drata",
+          "product": "Drata Security & Compliance"
+        },
+        {
+          "vendor": "OneTrust",
+          "product": "OneTrust GRC"
+        }
+      ],
+      "tags_companies": [
+        "Vanta",
+        "Drata",
+        "OneTrust"
+      ],
+      "tags_products": [
+        "Vanta",
+        "Drata",
+        "OneTrust GRC"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-12T12:30:00+03:00",
+      "due_at_utc": "2026-12-12T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 11/30: Digital Forensics & Chain of Custody: Evidence That Stands Up",
+      "slug": "cyber-day-11-digital-forensics-chain-of-custody-evidence-that-stands-up",
+      "curriculum_day": 11,
+      "domain": "IR",
+      "standards": [
+        "NIST SP 800-86",
+        "ISO/IEC 27037:2012"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-12T16:30:00+03:00",
+      "due_at_utc": "2026-12-12T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "800G AI Cluster Networking Explained: Packet Spraying vs. ECMP Flow Hashing",
+      "slug": "packet-spraying-800g-ai-fabrics",
+      "sub_pillar": "AI Networking, AI Infrastructure & Agentic AI Security",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-12T18:00:00+03:00",
+      "due_at_utc": "2026-12-12T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Network Detection & Response (NDR): Darktrace Network vs. Vectra AI vs. ExtraHop RevealX",
+      "slug": "ndr-darktrace-vectra-extrahop",
+      "domain": "Network Security",
+      "products": [
+        {
+          "vendor": "Darktrace",
+          "product": "Darktrace / NETWORK"
+        },
+        {
+          "vendor": "Vectra AI",
+          "product": "Vectra AI Platform"
+        },
+        {
+          "vendor": "ExtraHop",
+          "product": "RevealX 360"
+        }
+      ],
+      "tags_companies": [
+        "Darktrace",
+        "Vectra AI",
+        "ExtraHop"
+      ],
+      "tags_products": [
+        "Darktrace NETWORK",
+        "Vectra AI",
+        "ExtraHop RevealX"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-12",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-12T20:30:00+03:00",
+      "due_at_utc": "2026-12-12T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 19/30: Application Service Placement — Voice, video, backups & DC storage replication",
+      "slug": "ccde-day-19-application-service-placement-voice-video-backups-dc-storage",
+      "curriculum_day": 19,
+      "module": "Mod 4",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-13",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-13T08:30:00+03:00",
+      "due_at_utc": "2026-12-13T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 8/30: AI Infrastructure CapEx vs. OpEx Guardrails: Sizing GPU Fabrics & Inference Spend",
+      "slug": "cto-day-8-ai-infrastructure-capex-vs-opex-guardrails-sizing-gpu-fabrics-",
+      "curriculum_day": 8,
+      "frameworks": [
+        "FinOps",
+        "TOGAF 10",
+        "PMI EVM"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-13",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-13T10:30:00+03:00",
+      "due_at_utc": "2026-12-13T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Enterprise Secrets Management: HashiCorp Vault vs. CyberArk Conjur vs. AWS Secrets Manager",
+      "slug": "secrets-mgmt-hashicorp-vault-cyberark-aws",
+      "domain": "Information Security",
+      "products": [
+        {
+          "vendor": "HashiCorp (IBM)",
+          "product": "HashiCorp Vault"
+        },
+        {
+          "vendor": "CyberArk",
+          "product": "CyberArk Conjur"
+        },
+        {
+          "vendor": "AWS",
+          "product": "AWS Secrets Manager"
+        }
+      ],
+      "tags_companies": [
+        "HashiCorp",
+        "IBM",
+        "CyberArk",
+        "Amazon Web Services"
+      ],
+      "tags_products": [
+        "HashiCorp Vault",
+        "CyberArk Conjur",
+        "AWS Secrets Manager"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-13",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-13T12:30:00+03:00",
+      "due_at_utc": "2026-12-13T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 12/30: Red Team vs Penetration Test vs Vulnerability Scan",
+      "slug": "cyber-day-12-red-team-vs-penetration-test-vs-vulnerability-scan",
+      "curriculum_day": 12,
+      "domain": "Dom B",
+      "standards": [
+        "NIST SP 800-115"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-13",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-13T16:30:00+03:00",
+      "due_at_utc": "2026-12-13T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "TLS 1.3 & QUIC Encrypted Inspection Explained: Balancing Privacy with Threat Visibility",
+      "slug": "encrypted-tls13-inspection-sse",
+      "sub_pillar": "Zero Trust, SASE/SSE & Modern Network Security",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-13",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-13T18:00:00+03:00",
+      "due_at_utc": "2026-12-13T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Network Observability & DEM: Cisco ThousandEyes vs. Kentik vs. SolarWinds Observability",
+      "slug": "network-observability-thousandeyes-kentik-solarwinds",
+      "domain": "Network",
+      "products": [
+        {
+          "vendor": "Cisco",
+          "product": "Cisco ThousandEyes"
+        },
+        {
+          "vendor": "Kentik",
+          "product": "Kentik Network Observability"
+        },
+        {
+          "vendor": "SolarWinds",
+          "product": "SolarWinds Hybrid Cloud Observability"
+        }
+      ],
+      "tags_companies": [
+        "Cisco",
+        "ThousandEyes",
+        "Kentik",
+        "SolarWinds"
+      ],
+      "tags_products": [
+        "ThousandEyes",
+        "Kentik",
+        "SolarWinds Observability"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-13",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-13T20:30:00+03:00",
+      "due_at_utc": "2026-12-13T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 20/30: Hybrid Cloud Connectivity — Direct Connect, Cloud OnRamp & multi-cloud WAN",
+      "slug": "ccde-day-20-hybrid-cloud-connectivity-direct-connect-cloud-onramp-multi-",
+      "curriculum_day": 20,
+      "module": "Mod 4",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": {
+        "campaign_id": "LM-2026-12-13-W1B",
+        "date": "2026-12-13",
+        "channel": "personal",
+        "channel_id": "6a244779c687a22dd469cdc4",
+        "slot_ast": "20:30",
+        "pillar": "ccde_architecture",
+        "topic_title": "CCDE Day 20/30: Hybrid Cloud Connectivity — Direct Connect, Cloud OnRamp & multi-cloud WAN",
+        "trigger_keyword": "ARCHITECT",
+        "asset_offer": "CCDE & Zero-Trust Architecture Decision Matrix Pack",
+        "cta_template": "Comment ARCHITECT below to receive the editable design trade-off matrix and reference topology."
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-14T08:30:00+03:00",
+      "due_at_utc": "2026-12-14T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 9/30: The Executive Technical Debt Ledger: Translating Legacy Risk into Board Currency",
+      "slug": "cto-day-9-the-executive-technical-debt-ledger-translating-legacy-risk-in",
+      "curriculum_day": 9,
+      "frameworks": [
+        "COBIT 2019",
+        "TOGAF 10"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-14T10:30:00+03:00",
+      "due_at_utc": "2026-12-14T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Enterprise DDoS Protection: Cloudflare Magic Transit vs. Akamai Prolexic vs. NETSCOUT Arbor",
+      "slug": "ddos-mitigation-cloudflare-akamai-netscout",
+      "domain": "Network Security",
+      "products": [
+        {
+          "vendor": "Cloudflare",
+          "product": "Magic Transit"
+        },
+        {
+          "vendor": "Akamai",
+          "product": "Prolexic DDoS Protection"
+        },
+        {
+          "vendor": "NETSCOUT",
+          "product": "Arbor Sightline & TMS"
+        }
+      ],
+      "tags_companies": [
+        "Cloudflare",
+        "Akamai Technologies",
+        "NETSCOUT"
+      ],
+      "tags_products": [
+        "Cloudflare Magic Transit",
+        "Akamai Prolexic",
+        "NETSCOUT Arbor"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-14T12:30:00+03:00",
+      "due_at_utc": "2026-12-14T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 13/30: Building a Risk-Based Annual Penetration Testing Programme",
+      "slug": "cyber-day-13-building-a-risk-based-annual-penetration-testing-programme",
+      "curriculum_day": 13,
+      "domain": "Dom B",
+      "standards": [
+        "NIST SP 800-115",
+        "OWASP WSTG"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-14T16:30:00+03:00",
+      "due_at_utc": "2026-12-14T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Kubernetes Gateway API Explained: Role-Oriented Multi-Cluster Traffic Routing",
+      "slug": "kubernetes-gateway-api-ingress-evolution",
+      "sub_pillar": "Enterprise Networking, Wireless & Cloud/IAM",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-14T18:00:00+03:00",
+      "due_at_utc": "2026-12-14T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "SOAR & Hyperautomation for SOCs: Palo Alto Cortex XSOAR vs. Splunk SOAR vs. Torq",
+      "slug": "soar-cortex-xsoar-splunk-soar-torq",
+      "domain": "Cybersecurity",
+      "products": [
+        {
+          "vendor": "Palo Alto Networks",
+          "product": "Cortex XSOAR"
+        },
+        {
+          "vendor": "Cisco / Splunk",
+          "product": "Splunk SOAR"
+        },
+        {
+          "vendor": "Torq",
+          "product": "Torq HyperSOC"
+        }
+      ],
+      "tags_companies": [
+        "Palo Alto Networks",
+        "Splunk",
+        "Cisco",
+        "Torq"
+      ],
+      "tags_products": [
+        "Cortex XSOAR",
+        "Splunk SOAR",
+        "Torq HyperSOC"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-14",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-14T20:30:00+03:00",
+      "due_at_utc": "2026-12-14T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 21/30: Regulatory Data Governance — Compliance, locale enforcement & data sovereignty",
+      "slug": "ccde-day-21-regulatory-data-governance-compliance-locale-enforcement-dat",
+      "curriculum_day": 21,
+      "module": "Mod 4",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-15T08:30:00+03:00",
+      "due_at_utc": "2026-12-15T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 10/30: Sovereign Cloud & Regional Compliance Architecture (Qatar PDPPL, NIA v2.1 & GCC Mandates)",
+      "slug": "cto-day-10-sovereign-cloud-regional-compliance-architecture-qatar-pdppl-",
+      "curriculum_day": 10,
+      "frameworks": [
+        "TOGAF 10",
+        "Qatar PDPPL",
+        "COBIT 2019"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-15T10:30:00+03:00",
+      "due_at_utc": "2026-12-15T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "OT & Industrial (ICS) Cybersecurity: Claroty xDome vs. Nozomi Networks Vantage vs. Dragos Platform",
+      "slug": "ot-ics-security-claroty-nozomi-dragos",
+      "domain": "Network Security",
+      "products": [
+        {
+          "vendor": "Claroty",
+          "product": "Claroty xDome"
+        },
+        {
+          "vendor": "Nozomi Networks",
+          "product": "Nozomi Vantage"
+        },
+        {
+          "vendor": "Dragos",
+          "product": "Dragos Platform"
+        }
+      ],
+      "tags_companies": [
+        "Claroty",
+        "Nozomi Networks",
+        "Dragos"
+      ],
+      "tags_products": [
+        "Claroty xDome",
+        "Nozomi Vantage",
+        "Dragos Platform"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-15T12:30:00+03:00",
+      "due_at_utc": "2026-12-15T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 14/30: Threat-Led Red Teaming: Lessons from TIBER-EU",
+      "slug": "cyber-day-14-threat-led-red-teaming-lessons-from-tiber-eu",
+      "curriculum_day": 14,
+      "domain": "Dom B",
+      "standards": [
+        "TIBER-EU Framework, ECB"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-15T16:30:00+03:00",
+      "due_at_utc": "2026-12-15T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Agentic AI Tool Sandboxing Explained: Isolating Autonomous Code & API Execution",
+      "slug": "agentic-ai-tool-sandboxing-least-privilege",
+      "sub_pillar": "AI Networking, AI Infrastructure & Agentic AI Security",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-15T18:00:00+03:00",
+      "due_at_utc": "2026-12-15T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Data Security Posture Management (DSPM): Cyera vs. Varonis vs. BigID",
+      "slug": "dspm-cyera-varonis-bigid",
+      "domain": "Information Security",
+      "products": [
+        {
+          "vendor": "Cyera",
+          "product": "Cyera AI Data Security Platform"
+        },
+        {
+          "vendor": "Varonis",
+          "product": "Varonis Data Security Platform"
+        },
+        {
+          "vendor": "BigID",
+          "product": "BigID DSPM"
+        }
+      ],
+      "tags_companies": [
+        "Cyera",
+        "Varonis",
+        "BigID"
+      ],
+      "tags_products": [
+        "Cyera DSPM",
+        "Varonis",
+        "BigID"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-15",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-15T20:30:00+03:00",
+      "due_at_utc": "2026-12-15T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 22/30: Zero-Trust & Micro-Segmentation — Perimeterless defense & network segmentation",
+      "slug": "ccde-day-22-zero-trust-micro-segmentation-perimeterless-defense-network-",
+      "curriculum_day": 22,
+      "module": "Mod 4",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-16T08:30:00+03:00",
+      "due_at_utc": "2026-12-16T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 11/30: Engineering Vendor SLAs with Enforceable Penalties, Telemetry Proofs & Step-In Rights",
+      "slug": "cto-day-11-engineering-vendor-slas-with-enforceable-penalties-telemetry-",
+      "curriculum_day": 11,
+      "frameworks": [
+        "COBIT 2019 APO10",
+        "PMP Procurement"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-16T10:30:00+03:00",
+      "due_at_utc": "2026-12-16T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Enterprise Browser Security: Island Enterprise Browser vs. Palo Alto Prisma Access Browser vs. Chrome Enterprise Premium",
+      "slug": "enterprise-browser-island-prisma-browser-chrome",
+      "domain": "Cybersecurity",
+      "products": [
+        {
+          "vendor": "Island",
+          "product": "Island Enterprise Browser"
+        },
+        {
+          "vendor": "Palo Alto Networks",
+          "product": "Prisma Access Browser"
+        },
+        {
+          "vendor": "Google Cloud",
+          "product": "Chrome Enterprise Premium"
+        }
+      ],
+      "tags_companies": [
+        "Island",
+        "Palo Alto Networks",
+        "Google Cloud"
+      ],
+      "tags_products": [
+        "Island Browser",
+        "Prisma Access Browser",
+        "Chrome Enterprise Premium"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-16T12:30:00+03:00",
+      "due_at_utc": "2026-12-16T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 15/30: Purple Teaming with MITRE ATT&CK: Closing Detection Gaps",
+      "slug": "cyber-day-15-purple-teaming-with-mitre-att-ck-closing-detection-gaps",
+      "curriculum_day": 15,
+      "domain": "Dom C",
+      "standards": [
+        "MITRE ATT&CK",
+        "CISA Mapping Best Practices"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-16T16:30:00+03:00",
+      "due_at_utc": "2026-12-16T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Non-Human Identity (NHI) Governance Explained: Rotating Secrets & Machine Credentials at Scale",
+      "slug": "non-human-identity-nhi-governance",
+      "sub_pillar": "Zero Trust, SASE/SSE & Modern Network Security",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-16T18:00:00+03:00",
+      "due_at_utc": "2026-12-16T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Enterprise API Security Platforms: Salt Security vs. Akamai API Security (Noname) vs. Traceable AI",
+      "slug": "api-security-salt-akamai-traceable",
+      "domain": "Network Security",
+      "products": [
+        {
+          "vendor": "Salt Security",
+          "product": "Salt API Protection Platform"
+        },
+        {
+          "vendor": "Akamai",
+          "product": "Akamai API Security"
+        },
+        {
+          "vendor": "Traceable AI",
+          "product": "Traceable API Security"
+        }
+      ],
+      "tags_companies": [
+        "Salt Security",
+        "Akamai Technologies",
+        "Traceable AI"
+      ],
+      "tags_products": [
+        "Salt Security",
+        "Akamai API Security",
+        "Traceable AI"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-16",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-16T20:30:00+03:00",
+      "due_at_utc": "2026-12-16T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 23/30: Network Access Control (NAC) — 802.1X, identity services & policy enforcement",
+      "slug": "ccde-day-23-network-access-control-nac-802-1x-identity-services-policy-e",
+      "curriculum_day": 23,
+      "module": "Mod 4",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-17T08:30:00+03:00",
+      "due_at_utc": "2026-12-17T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 12/30: Board-Level Resilience Metrics: Moving Beyond Uptime to RTO, RPO & Revenue-at-Risk",
+      "slug": "cto-day-12-board-level-resilience-metrics-moving-beyond-uptime-to-rto-rp",
+      "curriculum_day": 12,
+      "frameworks": [
+        "COBIT 2019 DSS04",
+        "ISO 22301"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-17T10:30:00+03:00",
+      "due_at_utc": "2026-12-17T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Identity Threat Detection & Response (ITDR): CrowdStrike Falcon Identity vs. Silverfort vs. Semperis",
+      "slug": "itdr-crowdstrike-silverfort-semperis",
+      "domain": "Cybersecurity",
+      "products": [
+        {
+          "vendor": "CrowdStrike",
+          "product": "Falcon Identity Protection"
+        },
+        {
+          "vendor": "Silverfort",
+          "product": "Silverfort Identity Security"
+        },
+        {
+          "vendor": "Semperis",
+          "product": "Directory Services Protector"
+        }
+      ],
+      "tags_companies": [
+        "CrowdStrike",
+        "Silverfort",
+        "Semperis"
+      ],
+      "tags_products": [
+        "Falcon Identity",
+        "Silverfort",
+        "Semperis DSP"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-17T12:30:00+03:00",
+      "due_at_utc": "2026-12-17T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 16/30: Continuous Security Control Validation & Breach and Attack Simulation",
+      "slug": "cyber-day-16-continuous-security-control-validation-breach-and-attack-si",
+      "curriculum_day": 16,
+      "domain": "Dom C",
+      "standards": [
+        "MITRE ATT&CK",
+        "NIST CSF 2.0 ID.IM"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": {
+        "campaign_id": "LM-2026-12-17-W2A",
+        "date": "2026-12-17",
+        "channel": "personal",
+        "channel_id": "6a244779c687a22dd469cdc4",
+        "slot_ast": "12:30",
+        "pillar": "cybersecurity_knowledge",
+        "topic_title": "Cybersecurity Leader Day 16/30: Continuous Security Control Validation & Breach and Attack Simulation",
+        "trigger_keyword": "CISO",
+        "asset_offer": "2027 CISO Governance & NIST CSF 2.0 Scorecard Kit",
+        "cta_template": "Comment CISO below and I will share the complete NIST CSF 2.0 & SOC KPI executive scorecard."
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-17T16:30:00+03:00",
+      "due_at_utc": "2026-12-17T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "SRv6 (Segment Routing over IPv6) Explained: Simplifying Cloud-Scale Transport Fabrics",
+      "slug": "srv6-segment-routing-ipv6-wan",
+      "sub_pillar": "Enterprise Networking, Wireless & Cloud/IAM",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-17T18:00:00+03:00",
+      "due_at_utc": "2026-12-17T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "AI Data Center 400G/800G Fabrics: NVIDIA Spectrum-X vs. Arista 7060X6 vs. Cisco 8000 (Silicon One)",
+      "slug": "ai-datacenter-fabric-nvidia-arista-cisco",
+      "domain": "Network",
+      "products": [
+        {
+          "vendor": "NVIDIA",
+          "product": "Spectrum-X Ethernet (SN5600)"
+        },
+        {
+          "vendor": "Arista Networks",
+          "product": "Arista 7060X6 AI Leaf/Spine"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Cisco 8000 Series (Silicon One)"
+        }
+      ],
+      "tags_companies": [
+        "NVIDIA",
+        "Arista Networks",
+        "Cisco"
+      ],
+      "tags_products": [
+        "NVIDIA Spectrum-X",
+        "Arista Etherlink",
+        "Cisco Silicon One"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-17",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-17T20:30:00+03:00",
+      "due_at_utc": "2026-12-17T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 24/30: Securing AI Infrastructure — Protecting proprietary IP, training data & LLM pipelines",
+      "slug": "ccde-day-24-securing-ai-infrastructure-protecting-proprietary-ip-trainin",
+      "curriculum_day": 24,
+      "module": "Mod 4",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-18T08:30:00+03:00",
+      "due_at_utc": "2026-12-18T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 13/30: Enterprise Portfolio Prioritization: Scoring 20 Competing Initiatives Under Fixed CapEx",
+      "slug": "cto-day-13-enterprise-portfolio-prioritization-scoring-20-competing-init",
+      "curriculum_day": 13,
+      "frameworks": [
+        "PMI Portfolio",
+        "COBIT 2019 APO05"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-18T10:30:00+03:00",
+      "due_at_utc": "2026-12-18T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Cloud & Virtual NGFW: Palo Alto VM-Series vs. Fortinet FortiGate-VM vs. AWS Network Firewall",
+      "slug": "cloud-firewall-palo-alto-vm-fortigate-vm-aws",
+      "domain": "Network Security",
+      "products": [
+        {
+          "vendor": "Palo Alto Networks",
+          "product": "VM-Series Virtual NGFW"
+        },
+        {
+          "vendor": "Fortinet",
+          "product": "FortiGate-VM"
+        },
+        {
+          "vendor": "AWS",
+          "product": "AWS Network Firewall"
+        }
+      ],
+      "tags_companies": [
+        "Palo Alto Networks",
+        "Fortinet",
+        "Amazon Web Services"
+      ],
+      "tags_products": [
+        "VM-Series",
+        "FortiGate-VM",
+        "AWS Network Firewall"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-18T12:30:00+03:00",
+      "due_at_utc": "2026-12-18T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 17/30: Zero Trust Explained Through NIST SP 800-207",
+      "slug": "cyber-day-17-zero-trust-explained-through-nist-sp-800-207",
+      "curriculum_day": 17,
+      "domain": "Dom D",
+      "standards": [
+        "NIST SP 800-207",
+        "NIST SP 1800-35"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-18T16:30:00+03:00",
+      "due_at_utc": "2026-12-18T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Securing Enterprise RAG Pipelines Explained: Document-Level RBAC & Vector Poisoning Defense",
+      "slug": "rag-pipeline-security-vector-rbac",
+      "sub_pillar": "AI Networking, AI Infrastructure & Agentic AI Security",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-18T18:00:00+03:00",
+      "due_at_utc": "2026-12-18T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "AI & LLM Runtime Security: Palo Alto AI Runtime Security vs. Check Point Lakera vs. HiddenLayer",
+      "slug": "ai-runtime-security-palo-alto-checkpoint-hiddenlayer",
+      "domain": "Cybersecurity",
+      "products": [
+        {
+          "vendor": "Palo Alto Networks",
+          "product": "Prisma AIRS (AI Runtime Security)"
+        },
+        {
+          "vendor": "Check Point",
+          "product": "Check Point GenAI Protect / Lakera"
+        },
+        {
+          "vendor": "HiddenLayer",
+          "product": "HiddenLayer AI Detection & Response"
+        }
+      ],
+      "tags_companies": [
+        "Palo Alto Networks",
+        "Check Point Software",
+        "HiddenLayer"
+      ],
+      "tags_products": [
+        "Prisma AIRS",
+        "Lakera Guard",
+        "HiddenLayer AIDR"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-18",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-18T20:30:00+03:00",
+      "due_at_utc": "2026-12-18T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 25/30: Scenario-Based Analysis — Evaluating complex exhibits, trade-offs & shifting constraints",
+      "slug": "ccde-day-25-scenario-based-analysis-evaluating-complex-exhibits-trade-of",
+      "curriculum_day": 25,
+      "module": "Mod 4",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-19T08:30:00+03:00",
+      "due_at_utc": "2026-12-19T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 14/30: Zero-Downtime Core Cutover Governance: Go/No-Go Gates, Blast Radius & Executive Sign-Off",
+      "slug": "cto-day-14-zero-downtime-core-cutover-governance-go-no-go-gates-blast-ra",
+      "curriculum_day": 14,
+      "frameworks": [
+        "PMP Risk",
+        "TOGAF 10 Migration"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-19T10:30:00+03:00",
+      "due_at_utc": "2026-12-19T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Network Security Policy Management (NSPM): AlgoSec vs. Tufin Orchestration Suite vs. FireMon",
+      "slug": "nspm-firewall-policy-algosec-tufin-firemon",
+      "domain": "Network Security",
+      "products": [
+        {
+          "vendor": "AlgoSec",
+          "product": "AlgoSec Security Management Suite"
+        },
+        {
+          "vendor": "Tufin",
+          "product": "Tufin Orchestration Suite"
+        },
+        {
+          "vendor": "FireMon",
+          "product": "FireMon Security Manager"
+        }
+      ],
+      "tags_companies": [
+        "AlgoSec",
+        "Tufin",
+        "FireMon"
+      ],
+      "tags_products": [
+        "AlgoSec",
+        "Tufin TOS",
+        "FireMon"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-19T12:30:00+03:00",
+      "due_at_utc": "2026-12-19T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 18/30: CISA Zero Trust Maturity Model v2.0: Five Pillars, Four Stages",
+      "slug": "cyber-day-18-cisa-zero-trust-maturity-model-v2-0-five-pillars-four-stage",
+      "curriculum_day": 18,
+      "domain": "Dom D",
+      "standards": [
+        "CISA ZTMM v2.0"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-19T16:30:00+03:00",
+      "due_at_utc": "2026-12-19T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "OT/ICS Zero Trust Explained: Modernizing the Purdue Model with Identity-Aware Conduits",
+      "slug": "ot-ics-purdue-zero-trust-conduits",
+      "sub_pillar": "Zero Trust, SASE/SSE & Modern Network Security",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-19T18:00:00+03:00",
+      "due_at_utc": "2026-12-19T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Enterprise DDI & Protective DNS: Infoblox Universal DDI vs. Cisco Umbrella vs. BlueCat Integrity",
+      "slug": "dns-ddi-security-infoblox-cisco-bluecat",
+      "domain": "Network",
+      "products": [
+        {
+          "vendor": "Infoblox",
+          "product": "Infoblox Universal DDI & Threat Defense"
+        },
+        {
+          "vendor": "Cisco",
+          "product": "Cisco Umbrella DNS Security"
+        },
+        {
+          "vendor": "BlueCat",
+          "product": "BlueCat Integrity & Edge"
+        }
+      ],
+      "tags_companies": [
+        "Infoblox",
+        "Cisco",
+        "BlueCat"
+      ],
+      "tags_products": [
+        "Infoblox BloxOne",
+        "Cisco Umbrella",
+        "BlueCat DDI"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-19",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-19T20:30:00+03:00",
+      "due_at_utc": "2026-12-19T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 26/30: Architectural Justification — Defending design choices & CCDE practical exam mindset",
+      "slug": "ccde-day-26-architectural-justification-defending-design-choices-ccde-pr",
+      "curriculum_day": 26,
+      "module": "Mod 4",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-20T08:30:00+03:00",
+      "due_at_utc": "2026-12-20T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 15/30: M&A Technology & Cyber Due Diligence: The 14-Day Architecture Integration Blueprint",
+      "slug": "cto-day-15-m-a-technology-cyber-due-diligence-the-14-day-architecture-in",
+      "curriculum_day": 15,
+      "frameworks": [
+        "TOGAF 10",
+        "COBIT 2019",
+        "NIST CSF 2.0"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-20T10:30:00+03:00",
+      "due_at_utc": "2026-12-20T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Ransomware Recovery & Cyber Resilience: Rubrik Security Cloud vs. Cohesity Data Cloud vs. Commvault Cloud",
+      "slug": "cyber-resilience-backup-rubrik-cohesity-commvault",
+      "domain": "Cybersecurity",
+      "products": [
+        {
+          "vendor": "Rubrik",
+          "product": "Rubrik Security Cloud"
+        },
+        {
+          "vendor": "Cohesity",
+          "product": "Cohesity Data Cloud"
+        },
+        {
+          "vendor": "Commvault",
+          "product": "Commvault Cloud"
+        }
+      ],
+      "tags_companies": [
+        "Rubrik",
+        "Cohesity",
+        "Commvault"
+      ],
+      "tags_products": [
+        "Rubrik Security Cloud",
+        "Cohesity",
+        "Commvault Cloud"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-20T12:30:00+03:00",
+      "due_at_utc": "2026-12-20T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 19/30: Network Segmentation & Micro-Segmentation: Designing for Blast Radius",
+      "slug": "cyber-day-19-network-segmentation-micro-segmentation-designing-for-blast",
+      "curriculum_day": 19,
+      "domain": "Dom D",
+      "standards": [
+        "NIST SP 800-207",
+        "NIST SP 800-215",
+        "ISO/IEC 27002:2022 8.22"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-20T16:30:00+03:00",
+      "due_at_utc": "2026-12-20T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "gNMI & OpenConfig Explained: Replacing Legacy SNMP Polling with Sub-Second Telemetry",
+      "slug": "gnmi-openconfig-streaming-telemetry",
+      "sub_pillar": "Enterprise Networking, Wireless & Cloud/IAM",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-20T18:00:00+03:00",
+      "due_at_utc": "2026-12-20T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "External Attack Surface Management (EASM): Palo Alto Cortex Xpanse vs. CyCognito vs. Censys ASM",
+      "slug": "easm-cortex-xpanse-cycognito-censys",
+      "domain": "Cybersecurity",
+      "products": [
+        {
+          "vendor": "Palo Alto Networks",
+          "product": "Cortex Xpanse"
+        },
+        {
+          "vendor": "CyCognito",
+          "product": "CyCognito Exposure Management"
+        },
+        {
+          "vendor": "Censys",
+          "product": "Censys Attack Surface Management"
+        }
+      ],
+      "tags_companies": [
+        "Palo Alto Networks",
+        "CyCognito",
+        "Censys"
+      ],
+      "tags_products": [
+        "Cortex Xpanse",
+        "CyCognito",
+        "Censys ASM"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-20",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-20T20:30:00+03:00",
+      "due_at_utc": "2026-12-20T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 27/30: Model-Driven Telemetry — APIs, YANG, NETCONF/RESTCONF & gNMI",
+      "slug": "ccde-day-27-model-driven-telemetry-apis-yang-netconf-restconf-gnmi",
+      "curriculum_day": 27,
+      "module": "Mod 2 Opt",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": {
+        "campaign_id": "LM-2026-12-20-W2B",
+        "date": "2026-12-20",
+        "channel": "personal",
+        "channel_id": "6a244779c687a22dd469cdc4",
+        "slot_ast": "20:30",
+        "pillar": "ccde_architecture",
+        "topic_title": "CCDE Day 27/30: Model-Driven Telemetry — APIs, YANG, NETCONF/RESTCONF & gNMI",
+        "trigger_keyword": "FINOPS",
+        "asset_offer": "Architect-to-CTO 3-Gate CFO Funding & Unit Economics Sheet",
+        "cta_template": "Comment FINOPS below to get the CFO Funding Bridge & Cloud Unit Economics decision template."
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-21T08:30:00+03:00",
+      "due_at_utc": "2026-12-21T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 16/30: Platform Engineering ROI: Proving Golden-Path Productivity Gains to the CFO",
+      "slug": "cto-day-16-platform-engineering-roi-proving-golden-path-productivity-gai",
+      "curriculum_day": 16,
+      "frameworks": [
+        "FinOps",
+        "PMI EVM",
+        "DORA"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-21T10:30:00+03:00",
+      "due_at_utc": "2026-12-21T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Threat Intelligence Platforms (TIP): Recorded Future vs. Google Mandiant Advantage vs. CrowdStrike Falcon Intelligence",
+      "slug": "threat-intel-recorded-future-mandiant-crowdstrike",
+      "domain": "Cybersecurity",
+      "products": [
+        {
+          "vendor": "Recorded Future",
+          "product": "Intelligence Cloud"
+        },
+        {
+          "vendor": "Google Cloud",
+          "product": "Google Threat Intelligence (Mandiant)"
+        },
+        {
+          "vendor": "CrowdStrike",
+          "product": "Falcon Adversary Intelligence"
+        }
+      ],
+      "tags_companies": [
+        "Recorded Future",
+        "Google Cloud Security",
+        "CrowdStrike"
+      ],
+      "tags_products": [
+        "Recorded Future",
+        "Google Threat Intelligence",
+        "Falcon Intelligence"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-21T12:30:00+03:00",
+      "due_at_utc": "2026-12-21T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 20/30: Identity Is the Perimeter: IAM, PAM & NIST SP 800-63-4",
+      "slug": "cyber-day-20-identity-is-the-perimeter-iam-pam-nist-sp-800-63-4",
+      "curriculum_day": 20,
+      "domain": "Dom D",
+      "standards": [
+        "NIST SP 800-63-4"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-21T16:30:00+03:00",
+      "due_at_utc": "2026-12-21T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Scale-Up vs. Scale-Out AI Fabrics Explained: NVLink Domains, CXL & Ethernet Interconnects",
+      "slug": "nvlink-vs-ethernet-scale-up-ai",
+      "sub_pillar": "AI Networking, AI Infrastructure & Agentic AI Security",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-21T18:00:00+03:00",
+      "due_at_utc": "2026-12-21T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Managed Detection & Response (MDR): CrowdStrike Falcon Complete vs. Arctic Wolf vs. Expel",
+      "slug": "mdr-arctic-wolf-expel-crowdstrike",
+      "domain": "Cybersecurity",
+      "products": [
+        {
+          "vendor": "CrowdStrike",
+          "product": "Falcon Complete Next-Gen MDR"
+        },
+        {
+          "vendor": "Arctic Wolf",
+          "product": "Arctic Wolf Managed Detection & Response"
+        },
+        {
+          "vendor": "Expel",
+          "product": "Expel MDR"
+        }
+      ],
+      "tags_companies": [
+        "CrowdStrike",
+        "Arctic Wolf",
+        "Expel"
+      ],
+      "tags_products": [
+        "Falcon Complete",
+        "Arctic Wolf MDR",
+        "Expel MDR"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-21",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-21T20:30:00+03:00",
+      "due_at_utc": "2026-12-21T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 28/30: User & Application Experience — SLA Enforcement, QoS Design & Latency Optimization",
+      "slug": "ccde-day-28-user-application-experience-sla-enforcement-qos-design-laten",
+      "curriculum_day": 28,
+      "module": "Mod 2 Opt",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "08:30",
+      "due_at_ast": "2026-12-22T08:30:00+03:00",
+      "due_at_utc": "2026-12-22T05:30:00Z",
+      "pillar": "architect_to_cto",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Architect-to-CTO Day 17/30: Framing Cybersecurity as Enterprise Risk: Presenting FAIR Loss Exceedance to the Board",
+      "slug": "cto-day-17-framing-cybersecurity-as-enterprise-risk-presenting-fair-loss",
+      "curriculum_day": 17,
+      "frameworks": [
+        "FAIR",
+        "COBIT 2019 EDM03",
+        "NIST CSF 2.0"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 08:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "10:30",
+      "due_at_ast": "2026-12-22T10:30:00+03:00",
+      "due_at_utc": "2026-12-22T07:30:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "Kubernetes & Container Runtime Security: Sysdig Secure vs. Aqua Security vs. Wiz Defend",
+      "slug": "container-k8s-security-sysdig-aqua-wiz",
+      "domain": "Cybersecurity",
+      "products": [
+        {
+          "vendor": "Sysdig",
+          "product": "Sysdig Secure (Falco)"
+        },
+        {
+          "vendor": "Aqua Security",
+          "product": "Aqua Cloud Native Security"
+        },
+        {
+          "vendor": "Wiz",
+          "product": "Wiz Defend Runtime Sensor"
+        }
+      ],
+      "tags_companies": [
+        "Sysdig",
+        "Aqua Security",
+        "Wiz"
+      ],
+      "tags_products": [
+        "Sysdig Secure",
+        "Aqua Security",
+        "Wiz Defend"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 10:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "12:30",
+      "due_at_ast": "2026-12-22T12:30:00+03:00",
+      "due_at_utc": "2026-12-22T09:30:00Z",
+      "pillar": "cybersecurity_knowledge",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "Cybersecurity Leader Day 21/30: Encryption & Post-Quantum Readiness: FIPS 203, 204 & 205",
+      "slug": "cyber-day-21-encryption-post-quantum-readiness-fips-203-204-205",
+      "curriculum_day": 21,
+      "domain": "Dom D",
+      "standards": [
+        "NIST FIPS 203/204/205",
+        "NIST SP 800-57 Pt 1 Rev. 5"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 12:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "16:30",
+      "due_at_ast": "2026-12-22T16:30:00+03:00",
+      "due_at_utc": "2026-12-22T13:30:00Z",
+      "pillar": "daily_tech_learning",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "CAEP & Shared Signals Framework Explained: Real-Time Cross-SaaS Session Revocation",
+      "slug": "caep-shared-signals-session-revocation",
+      "sub_pillar": "Zero Trust, SASE/SSE & Modern Network Security",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); top-ranked pillar 'daily_tech_learning' — cross-pollinate within 45m; slot 16:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "slot_ast": "18:00",
+      "due_at_ast": "2026-12-22T18:00:00+03:00",
+      "due_at_utc": "2026-12-22T15:00:00Z",
+      "pillar": "netsec_comparator",
+      "target_skill": "netsec-linkedin-comparator",
+      "media_type": "image/png",
+      "format": "png",
+      "title": "AppSec & ASPM Platforms: Snyk AppRisk vs. Checkmarx One vs. Veracode",
+      "slug": "aspm-appsec-snyk-checkmarx-veracode",
+      "domain": "Information Security",
+      "products": [
+        {
+          "vendor": "Snyk",
+          "product": "Snyk Developer Security Platform"
+        },
+        {
+          "vendor": "Checkmarx",
+          "product": "Checkmarx One"
+        },
+        {
+          "vendor": "Veracode",
+          "product": "Veracode Software Security"
+        }
+      ],
+      "tags_companies": [
+        "Snyk",
+        "Checkmarx",
+        "Veracode"
+      ],
+      "tags_products": [
+        "Snyk",
+        "Checkmarx One",
+        "Veracode"
+      ],
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100).",
+      "lead_magnet": null
+    },
+    {
+      "date": "2026-12-22",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "slot_ast": "20:30",
+      "due_at_ast": "2026-12-22T20:30:00+03:00",
+      "due_at_utc": "2026-12-22T17:30:00Z",
+      "pillar": "ccde_architecture",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "media_type": "application/pdf",
+      "format": "pdf",
+      "title": "CCDE Day 29/30: CCDE Practical Mock Scenario Lab — End-to-End Multi-Domain Design Synthesis",
+      "slug": "ccde-day-29-ccde-practical-mock-scenario-lab-end-to-end-multi-domain-des",
+      "curriculum_day": 29,
+      "module": "Capstone",
+      "recommended_hook_style": "metric",
+      "optimization_hint": "Prioritize 'metric' hook archetype (>=90/100); slot 20:30 AST flagged underperforming — enforce <=30m Author Pin Comment.",
+      "lead_magnet": null
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+🎬 30 seconds: one stolen login, two architectures.
+
+Flat VPN: the user logs in once, lands on the network, and the attacker with the same credentials walks from HR to Finance to the file server. Blast radius: everything.
+
+Zero Trust: every request is verified per application against identity, device posture and context. Same stolen password, unmanaged device, denied at the broker. Blast radius: zero apps.
+
+Cloudflare One and Zscaler ZPA both implement this pattern. The control that matters is per-app access, not a stronger perimeter.
+
+Illustrative flow, figures indicative. How many apps could one stolen VPN credential reach in your environment?
+
+#ZeroTrust #Cybersecurity #SASE #Cloudflare #Zscaler #CISO #GCC

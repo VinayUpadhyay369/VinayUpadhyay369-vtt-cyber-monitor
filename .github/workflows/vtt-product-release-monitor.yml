@@ -1,0 +1,108 @@
+name: VTT Tech Front Product Release 24/7 Monitor
+
+on:
+  schedule:
+    # Every 2 hours 24/7 at :23 past even UTC hours (00:23, 02:23, ..., 22:23 UTC)
+    # Intentionally staggered away from vtt-cyber-monitor (:07/:37) and PM watchdog
+    # Exact 90-minute cadence, offset from the cyber monitor (:07/:37) to avoid cron drops
+    - cron: '22 */3 * * *'
+    - cron: '52 1,4,7,10,13,16,19,22 * * *'
+  workflow_dispatch:
+    inputs:
+      publish_mode:
+        description: 'Buffer ShareMode (shareNow with automatic DEFER_TO_SLOT fallback, or addToQueue)'
+        required: false
+        default: 'shareNow'
+        type: choice
+        options:
+          - shareNow
+          - addToQueue
+      dry_run:
+        description: 'Run internet scan, rubric, and Light Studio Bento render without publishing'
+        required: false
+        default: false
+        type: boolean
+      min_score:
+        description: 'Minimum VTT Product Release rubric score (floor 90)'
+        required: false
+        default: '90'
+        type: string
+      initial_lookback_hours:
+        description: 'Initial lookback hours when ledger has no previous cutoff'
+        required: false
+        default: '48'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vtt-product-release-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    name: Continuous Tech Front Product Release Scan & Publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Install Playwright Chromium with OS dependencies & fonts
+        run: |
+          python -m playwright install --with-deps chromium
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-liberation fonts-dejavu-core
+
+      - name: Configure Git author for automated ledger & asset commits
+        run: |
+          git config user.name "VTT Product Release Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Run VTT 24/7 Tech Front Product Release Monitor
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_ORG_ID: '6a24471ec35a1b9f38b08a7a'
+          BUFFER_CHANNEL_ID: '6adddd022f1f5ed648c718d5'
+          GITHUB_REF_NAME: 'main'
+          PUBLISH_MODE: ${{ inputs.publish_mode || 'shareNow' }}
+          PUBLISH_LANE: 'product_release'
+          DRY_RUN: ${{ inputs.dry_run || false }}
+          MIN_SCORE: ${{ inputs.min_score || '90' }}
+          INITIAL_LOOKBACK_HOURS: ${{ inputs.initial_lookback_hours || '48' }}
+        run: |
+          ARGS="--mode ${PUBLISH_MODE} --lane ${PUBLISH_LANE} --min-score ${MIN_SCORE} --initial-lookback-hours ${INITIAL_LOOKBACK_HOURS}"
+          if [ "${DRY_RUN}" = "true" ]; then
+            ARGS="${ARGS} --dry-run"
+          else
+            ARGS="${ARGS} --git-push"
+          fi
+          python product_release_monitor.py ${ARGS}
+
+      - name: Upload run report & Bento visual artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vtt-product-release-run-${{ github.run_number }}
+          path: |
+            last_product_release_report.json
+            state/product_release_ledger.json
+            state/publish_mutex.json
+            published_assets/product_releases/**/*.png
+          if-no-files-found: ignore
+          retention-days: 7

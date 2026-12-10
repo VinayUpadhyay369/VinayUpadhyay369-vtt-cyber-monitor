@@ -1,0 +1,139 @@
+{
+  "generated_utc": "2026-12-08T13:46:38Z",
+  "generated_ast": "2026-12-08T16:46:38+03:00",
+  "skills_dir": "/home/antigravity/.gemini/skills",
+  "repo_dir": "/home/antigravity/vtt-command-center",
+  "skills_audit": {
+    "skipped": false,
+    "skills_dir": "/home/antigravity/.gemini/skills"
+  },
+  "checked_live_buffer": true,
+  "strict_first_comment": false,
+  "overall_status": "CLEAN",
+  "drift_issues": [],
+  "findings": [],
+  "warnings": [
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b17ed610c74e2fb784a5c47",
+      "line": null,
+      "message": "Scheduled post 6b17ed610c74e2fb784a5c47 (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b17e9758d4c04cb21f2fbb4",
+      "line": null,
+      "message": "Scheduled post 6b17e9758d4c04cb21f2fbb4 (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b17e9762ad9763be7397ae9",
+      "line": null,
+      "message": "Scheduled post 6b17e9762ad9763be7397ae9 (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b17e9788962363c2506360c",
+      "line": null,
+      "message": "Scheduled post 6b17e9788962363c2506360c (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b17e9798962363c250638a6",
+      "line": null,
+      "message": "Scheduled post 6b17e9798962363c250638a6 (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b17e97b8962363c25063c19",
+      "line": null,
+      "message": "Scheduled post 6b17e97b8962363c25063c19 (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    }
+  ],
+  "checks_passed": 9,
+  "checks_total": 9,
+  "lock_compliance_pct": 100.0,
+  "security_checks": {
+    "secret_leak_scan": "PASS",
+    "files_scanned": 86,
+    "leaks_found": 0
+  },
+  "live_buffer": {
+    "checked": true,
+    "personal_scheduled": 13,
+    "personal_drafts": 0,
+    "company_scheduled": 10,
+    "company_drafts": 0,
+    "missing_first_comment_ids": [
+      "6b17ed610c74e2fb784a5c47",
+      "6b17e9758d4c04cb21f2fbb4",
+      "6b17e9762ad9763be7397ae9",
+      "6b17e9788962363c2506360c",
+      "6b17e9798962363c250638a6",
+      "6b17e97b8962363c25063c19"
+    ],
+    "orphan_draft_ids": [],
+    "slot_drift_ids": [],
+    "markdown_violation_ids": []
+  },
+  "checks": {
+    "min_score_floor": {
+      "status": "PASS",
+      "issues": 0
+    },
+    "legacy_slots": {
+      "status": "PASS",
+      "issues": 0
+    },
+    "benchmark_reference": {
+      "status": "PASS",
+      "checked": 2,
+      "issues": 0
+    },
+    "logo_sha256": {
+      "status": "PASS",
+      "checked": 7,
+      "issues": 0
+    },
+    "publisher_locks": {
+      "status": "PASS",
+      "total_publishers": 11,
+      "locked_publishers": 11,
+      "lock_compliance_pct": 100.0,
+      "unlocked": []
+    },
+    "free_plan_cap": {
+      "status": "PASS",
+      "issues": 0
+    },
+    "repo_workflow_sync": {
+      "status": "PASS",
+      "skipped": false,
+      "workflows_checked": 4,
+      "sync_pairs_checked": 8,
+      "issues": 0
+    },
+    "secret_literals": {
+      "status": "PASS",
+      "files_scanned": 86,
+      "leaks_found": 0
+    },
+    "live_buffer": {
+      "status": "PASS",
+      "issues": 0,
+      "missing_first_comment_count": 6
+    }
+  }
+}

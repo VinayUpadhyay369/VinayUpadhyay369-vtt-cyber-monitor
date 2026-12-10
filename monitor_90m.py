@@ -14,15 +14,17 @@ Scans 8 authoritative technology & cybersecurity intelligence sources:
 Enforces:
   - Gap-free cutoff tracking in ledger.json (15-minute overlap window)
   - VTT 100-point executive rubric: Evidence 30, Operational Impact 25,
-    Leadership Relevance 20, Recency 15, Practical Value 10 (strict >= 85/100)
+    Leadership Relevance 20, Recency 15, Practical Value 10 (strict >= 90/100)
   - Live Buffer duplicate check across draft, scheduled, and sent posts
     (Org 6a24471ec35a1b9f38b08a7a / Channel 6adddd022f1f5ed648c718d5)
+  - Cross-Agent Publish Mutex (state/publish_mutex.json: max 3 shareNow/day,
+    >= 240m cooldown, ±90m Comparator blackout, 72h cross-bucket dedupe)
   - Word-boundary trimming everywhere
   - Domain-tailored executive LinkedIn caption (< 3,000 chars) + accessibility alt text
-  - 1080x1350 mobile-first Bento PNG via render_bento.py with unaltered VTT logo
+  - 2160x2700 (2x Retina) light-canvas mobile-first Bento PNG via render_bento.py with unaltered VTT logo
   - Direct Buffer TUS upload (uploads.buffer.com -> native S3 asset ID), immediate
     shareNow publishing, wait_for_post_delivery polling for live externalLink, and
-    ledger.json + asset archival to GitHub main
+    ledger.json + publish_mutex.json + asset archival to GitHub main
 """
 
 from __future__ import annotations
@@ -47,6 +49,10 @@ from typing import Any
 
 from playwright.sync_api import sync_playwright
 
+_SCRIPT_DIR = str(Path(__file__).resolve().parent)
+if _SCRIPT_DIR not in sys.path:
+    sys.path.insert(0, _SCRIPT_DIR)
+
 import buffer_publish
 from render_bento import render_bento_png, trim_word_boundary
 
@@ -55,6 +61,42 @@ LEDGER_PATH = REPO_ROOT / "ledger.json"
 REPORT_PATH = REPO_ROOT / "last_run_report.json"
 ASSETS_OUT_DIR = REPO_ROOT / "published_assets"
 LOGO_PATH = REPO_ROOT / "assets" / "vtt_logo_unaltered.png"
+if not LOGO_PATH.is_file() and (REPO_ROOT.parent / "assets" / "vtt_logo_unaltered.png").is_file():
+    LOGO_PATH = REPO_ROOT.parent / "assets" / "vtt_logo_unaltered.png"
+MUTEX_STATE_PATH = REPO_ROOT / "state" / "publish_mutex.json"
+
+
+def _load_publish_mutex() -> Any | None:
+    """Import command_center.pm.publish_mutex if present; fallback cleanly standalone."""
+    candidate_roots = [
+        REPO_ROOT,
+        Path("/home/antigravity/vtt-command-center"),
+    ]
+    for root in candidate_roots:
+        if (root / "command_center" / "pm" / "publish_mutex.py").is_file():
+            root_str = str(root)
+            if root_str not in sys.path:
+                sys.path.insert(0, root_str)
+            try:
+                from command_center.pm import publish_mutex as pm_mutex  # type: ignore[import-not-found]
+                return pm_mutex
+            except ImportError:
+                pass
+    # Standalone fallback to synced skill scripts
+    for skill_scripts in (
+        Path("/home/antigravity/.gemini/skills/vtt-program-manager/scripts"),
+        Path("/home/antigravity/.gemini/skills/vtt-compliance-audit-gatekeeper/scripts"),
+    ):
+        if (skill_scripts / "publish_mutex.py").is_file():
+            s_str = str(skill_scripts)
+            if s_str not in sys.path:
+                sys.path.insert(0, s_str)
+            try:
+                import publish_mutex as pm_mutex  # type: ignore[import-not-found]
+                return pm_mutex
+            except ImportError:
+                pass
+    return None
 
 DEFAULT_REPO_SLUG = "VinayUpadhyay369/VinayUpadhyay369-vtt-cyber-monitor"
 DEFAULT_BRANCH = "main"
@@ -813,7 +855,7 @@ def is_within_cutoff(item: IntelItem, cutoff_utc: datetime, seen_uids: dict[str,
 
 
 # ---------------------------------------------------------------------------
-# VTT 100-Point Executive Rubric (Strict >= 85/100)
+# VTT 100-Point Executive Rubric (Strict >= 90/100)
 # Evidence 30 | Operational Impact 25 | Leadership Relevance 20 | Recency 15 | Practical Value 10
 # ---------------------------------------------------------------------------
 
@@ -1029,16 +1071,16 @@ def check_duplicate(
 DOMAIN_PROFILES: dict[str, dict[str, Any]] = {
     "ics_ot_critical_infra": {
         "emoji": "🏭",
-        "badge": "OT / ICS CRITICAL",
+        "badge": "OT / ICS ALERT",
         "risk_title": "OT / ICS EXPOSURE",
         "action_title": "CISO / OT ACTIONS",
-        "takeaway_label": "EXECUTIVE TAKEAWAY · ENERGY, UTILITIES & GCC OT RESILIENCE",
+        "takeaway_label": "VINAY'S TAKE",
         "hook_prefix": "Industrial control environments cannot afford unauthenticated remote code execution.",
         "actions": [
-            "Inventory all exposed industrial runtime controllers and engineering workstations immediately.",
-            "Enforce Purdue-level firewall segmentation restricting online protocol ports to trusted hosts.",
-            "Apply vendor patches under NCSA/CISA risk-based SLAs and verify manual operational fallbacks.",
-            "Monitor OT east-west telemetry and restrict remote vendor access to MFA-enforced jump hosts.",
+            "Inventory all exposed industrial runtime controllers and engineering workstations now.",
+            "Enforce Purdue-level firewall segmentation restricting protocol ports to trusted hosts.",
+            "Apply vendor patches under NCSA/CISA SLAs and verify manual operational fallbacks.",
+            "Monitor OT east-west telemetry and restrict vendor access to MFA-enforced jump hosts.",
         ],
         "question": "How rapidly can your OT security teams isolate vulnerable PLC/ICS runtimes without interrupting plant operations?",
         "hashtags": ["#OTSecurity", "#ICSSecurity", "#CriticalInfrastructure", "#IndustrialCybersecurity", "#QatarTech", "#CISO", "#CyberSecurity", "#VinaysTakeOnTech"],
@@ -1048,13 +1090,13 @@ DOMAIN_PROFILES: dict[str, dict[str, Any]] = {
         "badge": "QATAR NCSA ALERT",
         "risk_title": "ADVISORY FINDINGS",
         "action_title": "IMMEDIATE ACTIONS",
-        "takeaway_label": "EXECUTIVE TAKEAWAY · QATAR & GCC COMPLIANCE POSTURE",
+        "takeaway_label": "VINAY'S TAKE",
         "hook_prefix": "Qatar's National Cyber Security Agency has escalated a priority corporate advisory requiring board-level attention.",
         "actions": [
             "Map affected systems against Qatar NCSA Vulnerability Management Guidelines v1.0 SLAs.",
-            "Deploy official vendor patches or documented compensating firewall controls immediately.",
+            "Deploy official vendor patches or documented compensating firewall controls today.",
             "Restrict internet-facing administrative planes and enforce phishing-resistant MFA.",
-            "Activate SOC threat hunting for exploitation artifacts and prepare incident escalation paths.",
+            "Activate SOC threat hunting for exploitation artifacts and verify incident escalation.",
         ],
         "question": "Are your vulnerability remediation SLAs aligned with Qatar NCSA's risk-based prioritization framework?",
         "hashtags": ["#QatarNCSA", "#QatarTech", "#GCCCyberSecurity", "#CyberResilience", "#CISO", "#CyberSecurity", "#InfoSec", "#VinaysTakeOnTech"],
@@ -1064,13 +1106,13 @@ DOMAIN_PROFILES: dict[str, dict[str, Any]] = {
         "badge": "NETWORK & EDGE",
         "risk_title": "PERIMETER EXPOSURE",
         "action_title": "NETSEC ACTION PLAN",
-        "takeaway_label": "EXECUTIVE TAKEAWAY · ENTERPRISE NETWORK & EDGE DEFENSE",
+        "takeaway_label": "VINAY'S TAKE",
         "hook_prefix": "Internet-facing network and security infrastructure remains the fastest entry point for enterprise intrusion.",
         "actions": [
-            "Audit management interfaces and edge appliances for exposure and affected software releases.",
-            "Apply vendor security updates immediately and isolate admin planes to out-of-band networks.",
-            "Inspect firewall, VPN, and AAA logs for anomalous sessions, rogue accounts, or config drift.",
-            "Enforce strict east-west segmentation so edge compromise cannot reach core internal VLANs.",
+            "Audit management interfaces and edge appliances for exposure and affected releases.",
+            "Apply vendor security updates today and isolate admin planes to out-of-band networks.",
+            "Inspect firewall, VPN, and AAA logs for anomalous sessions or unauthorized config drift.",
+            "Enforce strict east-west segmentation so edge compromise cannot reach core VLANs.",
         ],
         "question": "How quickly can your NetSec team verify exposure and patch internet-facing network appliances across regional sites?",
         "hashtags": ["#NetworkSecurity", "#NetSec", "#ZeroTrust", "#EnterpriseSecurity", "#QatarTech", "#CISO", "#CyberSecurity", "#VinaysTakeOnTech"],
@@ -1080,13 +1122,13 @@ DOMAIN_PROFILES: dict[str, dict[str, Any]] = {
         "badge": "CLOUD & IDENTITY",
         "risk_title": "CONTROL-PLANE RISK",
         "action_title": "IAM & CLOUD ACTIONS",
-        "takeaway_label": "EXECUTIVE TAKEAWAY · CLOUD & IDENTITY BLAST RADIUS",
+        "takeaway_label": "VINAY'S TAKE",
         "hook_prefix": "When cloud control planes or identity platforms are compromised, attackers bypass traditional network perimeters outright.",
         "actions": [
-            "Audit affected cloud gateways, API management instances, and IAM servers for internet exposure.",
-            "Apply vendor mitigations immediately and rotate potentially exposed credentials, keys, and tokens.",
-            "Run forensic triage across admin audit logs to verify zero unauthorized policy or secret access.",
-            "Enforce conditional access, short-lived tokens, and strict API rate limiting on control planes.",
+            "Audit affected cloud gateways, API management, and IAM servers for internet exposure.",
+            "Apply vendor mitigations today and rotate potentially exposed keys, secrets, and tokens.",
+            "Run forensic triage on admin audit logs to confirm zero unauthorized policy access.",
+            "Enforce conditional access, short-lived tokens, and strict control-plane rate limits.",
         ],
         "question": "If an API gateway or identity server is compromised today, how fast can your team rotate secrets and prove zero lateral movement?",
         "hashtags": ["#CloudSecurity", "#IAM", "#IdentitySecurity", "#ZeroTrust", "#QatarTech", "#CISO", "#CyberSecurity", "#VinaysTakeOnTech"],
@@ -1096,13 +1138,13 @@ DOMAIN_PROFILES: dict[str, dict[str, Any]] = {
         "badge": "AI & CRYPTO STRATEGY",
         "risk_title": "STRATEGIC SHIFT",
         "action_title": "CIO / CISO ROADMAP",
-        "takeaway_label": "EXECUTIVE TAKEAWAY · BOARDROOM RISK & ARCHITECTURAL AGILITY",
+        "takeaway_label": "VINAY'S TAKE",
         "hook_prefix": "Autonomous AI attacks and cryptographic trust shifts are compressing enterprise modernization timelines.",
         "actions": [
-            "Build a live inventory of certificates, cryptographic dependencies, and AI-exposed workflows.",
-            "Embed cryptographic agility and automated PKI rotation into 2026–2027 architecture roadmaps.",
-            "Stress-test SOC playbooks against machine-speed reconnaissance and autonomous exploitation.",
-            "Replace static machine credentials with short-lived scoped tokens and human-gated AI ops.",
+            "Build a live inventory of certificates, crypto dependencies, and AI-exposed workflows.",
+            "Embed cryptographic agility and automated PKI rotation into 2026–2027 roadmaps.",
+            "Stress-test SOC playbooks against machine-speed recon and autonomous exploitation.",
+            "Replace static machine credentials with short-lived scoped tokens and gated AI ops.",
         ],
         "question": "Is cryptographic agility and AI-speed defense already funded in your 2027 security architecture roadmap?",
         "hashtags": ["#AISecurity", "#PostQuantum", "#Cryptography", "#CyberStrategy", "#QatarTech", "#CISO", "#CIO", "#VinaysTakeOnTech"],
@@ -1112,13 +1154,13 @@ DOMAIN_PROFILES: dict[str, dict[str, Any]] = {
         "badge": "ENTERPRISE ADVISORY",
         "risk_title": "THREAT & IMPACT",
         "action_title": "CISO / CIO ACTIONS",
-        "takeaway_label": "EXECUTIVE TAKEAWAY · RAPID PATCHING & EXPOSURE REDUCTION",
+        "takeaway_label": "VINAY'S TAKE",
         "hook_prefix": "High-impact vulnerabilities in core enterprise platforms leave minimal window between disclosure and weaponization.",
         "actions": [
-            "Run targeted CMDB and vulnerability scans to identify every internet-facing affected instance.",
+            "Run targeted CMDB and vulnerability scans to locate every exposed affected instance.",
             "Prioritize emergency patching or virtual WAF/IPS shielding for critical business assets.",
-            "Hunt endpoint and server telemetry for indicators of unauthorized execution or persistence.",
-            "Verify backups, isolate suspect hosts, and enforce phishing-resistant MFA on admin accounts.",
+            "Hunt endpoint and server telemetry for indicators of unauthorized execution or access.",
+            "Verify backups, isolate suspect hosts, and enforce phishing-resistant MFA for admins.",
         ],
         "question": "What is your current mean-time-to-remediate when a critical advisory hits core enterprise infrastructure?",
         "hashtags": ["#CyberSecurity", "#ThreatIntelligence", "#VulnerabilityManagement", "#InfoSec", "#QatarTech", "#CISO", "#EnterpriseIT", "#VinaysTakeOnTech"],
@@ -1191,7 +1233,7 @@ def build_bento_payload(item: IntelItem, now_utc: datetime) -> dict[str, Any]:
 
     sev_sub = (
         f"Due {item.raw_meta['due_date']} (BOD 26-04)" if item.raw_meta.get("due_date")
-        else ("Actively Exploited" if item.actively_exploited else f"VTT Score {item.score}/100")
+        else ("Actively Exploited" if item.actively_exploited else "Immediate Patch Review")
     )
 
     source_short_map = {
@@ -1213,7 +1255,7 @@ def build_bento_payload(item: IntelItem, now_utc: datetime) -> dict[str, Any]:
 
     sentences = _extract_key_sentences(item.summary, max_sentences=7)
     subtitle_src = sentences[0] if sentences else item.summary
-    subtitle = trim_word_boundary(subtitle_src, 172)
+    subtitle = trim_word_boundary(subtitle_src, 94)
 
     # Prefer distinct non-redundant sentences for the Bento risk card (skipping sentence 0 already shown in hero)
     candidate_risk_sents = sentences[1:] if len(sentences) >= 4 else sentences
@@ -1221,10 +1263,10 @@ def build_bento_payload(item: IntelItem, now_utc: datetime) -> dict[str, Any]:
     for s in candidate_risk_sents:
         if any(s.lower().startswith(p) for p in ("apply vendor-recommended", "stakeholders are responsible", "where immediate remediation", "vendor workaround")):
             continue
-        if len(s) <= 178:
+        if len(s) <= 106:
             risk_bullets.append(s)
         else:
-            risk_bullets.append(trim_word_boundary(s, 176))
+            risk_bullets.append(trim_word_boundary(s, 104))
         if len(risk_bullets) >= 3:
             break
 
@@ -1232,7 +1274,7 @@ def build_bento_payload(item: IntelItem, now_utc: datetime) -> dict[str, Any]:
         if item.cves and not any(item.cves[0] in b for b in risk_bullets):
             risk_bullets.append(f"Tracked under {', '.join(item.cves[:2])} impacting {item.vendor} environments.")
         if item.actively_exploited and len(risk_bullets) < 3:
-            risk_bullets.append("Active exploitation confirmed; unpatched internet-facing assets face immediate risk.")
+            risk_bullets.append("Active exploitation confirmed; unpatched exposed assets face immediate risk.")
         while len(risk_bullets) < 3:
             risk_bullets.append(f"Verified {item.severity.lower()}-priority advisory published by {item.source}.")
 
@@ -1246,46 +1288,68 @@ def build_bento_payload(item: IntelItem, now_utc: datetime) -> dict[str, Any]:
             f"Remediate or mitigate by {item.raw_meta['due_date']} under CISA BOD 26-04 and run forensic triage."
         )
 
-    bento_actions = [trim_word_boundary(a, 176) for a in full_actions[:3]]
+    bento_actions = [trim_word_boundary(a, 104) for a in full_actions[:3]]
 
     if item.source == "Qatar NCSA":
         takeaway = (
-            f"Qatar NCSA advises immediate remediation aligned with National Vulnerability Management Guidelines v1.0 "
-            f"and strict network segmentation for exposed {item.vendor} assets."
+            f"Qatar NCSA advises immediate patching under National Guidelines v1.0 and strict "
+            f"segmentation for {item.vendor}."
         )
     elif item.source == "CISA KEV":
         takeaway = (
             f"Confirmed active exploitation in {item.vendor} {item.raw_meta.get('product', '')}. "
-            f"Prioritize patching, credential rotation, and forensic triage immediately."
+            f"Patch, rotate keys, and triage now."
         )
     else:
         takeaway = (
-            f"CISOs and CIOs across Qatar & global enterprises should verify {item.vendor} exposure today "
-            f"and accelerate compensating controls before mass exploitation."
+            f"CISOs and CIOs across Qatar & global enterprises should verify {item.vendor} "
+            f"exposure and deploy controls today."
         )
 
-    severity_badge = "CRITICAL · KEV" if item.source == "CISA KEV" else item.severity.upper()
+    severity_badge = "ACTIVELY EXPLOITED" if (item.actively_exploited or item.source == "CISA KEV") else "CYBER ADVISORY"
+    sev_upper = item.severity.upper()
+    if item.actively_exploited or item.source == "CISA KEV":
+        criticality_rating = 9.5
+        criticality_label = "CRITICAL"
+        patch_sla = "PATCH < 24H"
+    elif sev_upper == "CRITICAL":
+        criticality_rating = 9.0
+        criticality_label = "CRITICAL"
+        patch_sla = "PATCH < 24H"
+    else:
+        criticality_rating = 8.5
+        criticality_label = "HIGH"
+        patch_sla = "PATCH < 72H"
+
+    _z_text = f"{item.title} {item.summary}".lower()
+    is_zero_day = bool(re.search(r"\b(?:zero[-\s]?day|0[-\s]?day|publicly disclosed before|exploited in the wild)\b", _z_text))
 
     return {
+        "is_zero_day": is_zero_day,
         "severity": severity_badge,
+        "criticality_label": criticality_label,
+        "criticality_rating": criticality_rating,
+        "patch_sla": patch_sla,
         "domain_badge": profile["badge"],
         "date_label": date_label,
-        "headline": trim_word_boundary(item.title, 104),
+        "source_name": source_short,
+        "primary_cve": str(primary_cve),
+        "headline": trim_word_boundary(item.title, 76),
         "subtitle": subtitle,
         "metrics": [
-            {"label": "SEVERITY / PRIORITY", "value": item.severity.upper(), "sub": trim_word_boundary(sev_sub, 34), "highlight": True},
-            {"label": "PRIMARY SOURCE", "value": source_short, "sub": trim_word_boundary(source_sub, 34), "highlight": False},
-            {"label": "TRACKING / SCOPE", "value": trim_word_boundary(str(primary_cve), 22, suffix=""), "sub": trim_word_boundary(cve_sub, 34), "highlight": False},
+            {"label": "CRITICALITY", "value": f"{criticality_label} · {criticality_rating:g}/10", "sub": trim_word_boundary(sev_sub, 22, suffix=""), "highlight": True},
+            {"label": "PRIMARY SOURCE", "value": source_short, "sub": trim_word_boundary(source_sub, 22, suffix=""), "highlight": False},
+            {"label": "TRACKING / SCOPE", "value": trim_word_boundary(str(primary_cve), 18, suffix=""), "sub": trim_word_boundary(cve_sub, 22, suffix=""), "highlight": False},
         ],
-        "risk_title": profile["risk_title"],
-        "action_title": profile["action_title"],
+        "risk_title": "EXPOSED SURFACE",
+        "action_title": "VERIFIED FIX & DEFENSE",
         "risk_bullets": risk_bullets[:3],
         "action_bullets": bento_actions,
         "full_actions": full_actions[:4],
-        "takeaway_label": profile["takeaway_label"],
-        "takeaway": trim_word_boundary(takeaway, 210),
-        "footer_kicker": "VINAY'S TAKE ON TECH · 90-MIN CYBER MONITOR",
-        "footer_meta": f"Source: {item.source} · VTT Rubric {item.score}/100 · {date_label}",
+        "takeaway_label": "VINAY'S TAKE",
+        "takeaway": trim_word_boundary(takeaway, 130),
+        "ciso_mitigation": trim_word_boundary(full_actions[0], 110),
+        "footer_meta": f"Source: {item.source} · {date_label}",
     }
 
 
@@ -1356,15 +1420,16 @@ def build_linkedin_caption_and_alt(
     mentions = _collect_mentions(item)
     hashtags = " ".join(profile["hashtags"])
 
+    _opening = f"🚨 ZERO-DAY ALERT: {item.title}" if bento_payload.get("is_zero_day") else f"{emoji} {item.title}"
     sections = [
-        f"{emoji} {item.title}",
+        _opening,
         f"{profile['hook_prefix']} {exploit_note} {cve_line}".strip(),
         "(Full severity metrics, threat breakdown, and CISO action plan are in the Bento brief below 👇)",
         "Here is what CIOs, CTOs, CISOs, and network architects need to know right now:",
         f"🎯 What's Verified ({item.source} · {ts_label}): {what_changed}",
         f"⚡ Operational & GCC Impact: {gcc_risk}",
         f"🛡️ Practical Defensive Actions: {actions_joined}",
-        f"💡 Executive Takeaway from Vinay's Take on Tech: {bento_payload['takeaway']}",
+        f"🧭 Vinay's Take: {bento_payload['takeaway']}",
         f"💬 Question for CISOs & Tech Leaders: {profile['question']}",
         f"Primary Source ({item.source}): {item.url}",
         hashtags,
@@ -1385,10 +1450,34 @@ def build_linkedin_caption_and_alt(
         alt_parts.append(f"CVEs: {', '.join(item.cves[:4])}.")
     alt_parts.append("Key findings: " + " ".join(bento_payload["risk_bullets"]))
     alt_parts.append("Recommended CISO actions: " + " ".join(bento_payload["action_bullets"]))
-    alt_parts.append(f"Executive takeaway: {bento_payload['takeaway']}")
+    alt_parts.append(f"Vinay's Take: {bento_payload['takeaway']}")
     alt_text = trim_word_boundary(" ".join(alt_parts), 950)
 
     return caption, alt_text
+
+
+def build_linkedin_first_comment(
+    item: IntelItem,
+    bento_payload: dict[str, Any],
+) -> str:
+    """Build a concise (<400 char, zero raw Markdown) native LinkedIn firstComment."""
+    profile = DOMAIN_PROFILES.get(item.domain) or DOMAIN_PROFILES.get("endpoint_enterprise_app") or {}
+    question = str(profile.get("question") or "How is your security team prioritizing remediation?").strip()
+    cve_prefix = f"{item.cves[0]}: " if item.cves else ""
+    source_line = f"Primary advisory ({item.source}): {item.url}" if item.url else f"Source: {item.source}"
+    raw_fc = f"{cve_prefix}{question} {source_line}".strip()
+    # Strip any accidental Markdown tokens and enforce strict < 400 char ceiling
+    cleaned = re.sub(r"\*\*|```", "", raw_fc)
+    cleaned = re.sub(r"^#{1,6}\s+", "", cleaned, flags=re.MULTILINE)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip()
+    if len(cleaned) >= 390:
+        # Preserve primary source URL while trimming question cleanly
+        budget = max(80, 385 - len(source_line) - 1)
+        head = trim_word_boundary(f"{cve_prefix}{question}", budget)
+        cleaned = f"{head} {source_line}".strip()
+    if len(cleaned) >= 395:
+        cleaned = trim_word_boundary(cleaned, 390)
+    return cleaned
 
 
 # ---------------------------------------------------------------------------
@@ -1460,6 +1549,10 @@ def write_step_summary(report: dict[str, Any]) -> None:
             lines.append(f"- **Archival Bento PNG:** {winner.get('image_url')}")
         if winner.get("buffer_asset_id"):
             lines.append(f"- **Buffer Native S3 Asset ID:** `{winner.get('buffer_asset_id')}`")
+        if winner.get("lane"):
+            lines.append(f"- **Smart Lane:** `{winner.get('lane')}` | **Deferred to Slot:** `{winner.get('deferred_to_slot', False)}`")
+        if winner.get("recommended_slot_ast"):
+            lines.append(f"- **Scheduled Slot (AST):** `{winner.get('recommended_slot_ast')}`")
         if winner.get("buffer_post_id"):
             lines.append(f"- **Buffer Post ID:** `{winner.get('buffer_post_id')}` (`{winner.get('buffer_mode')}` / `{winner.get('delivery_status') or winner.get('buffer_status')}`)")
         if winner.get("external_link"):
@@ -1478,12 +1571,21 @@ def write_step_summary(report: dict[str, Any]) -> None:
 # ---------------------------------------------------------------------------
 
 def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
-    now_utc = datetime.now(timezone.utc)
+    raw_now = getattr(args, "now_utc", None)
+    if raw_now:
+        now_utc = datetime.fromisoformat(str(raw_now).replace("Z", "+00:00"))
+        if now_utc.tzinfo is None:
+            now_utc = now_utc.replace(tzinfo=timezone.utc)
+        else:
+            now_utc = now_utc.astimezone(timezone.utc)
+    else:
+        now_utc = datetime.now(timezone.utc)
     now_ast = now_utc.astimezone(AST_TZ)
+    publish_lane = getattr(args, "lane", None) or os.environ.get("PUBLISH_LANE", "cyber_intel")
     ledger = load_ledger(LEDGER_PATH)
     cutoff_utc = compute_gap_free_cutoff(ledger, now_utc, initial_lookback_hours=args.initial_lookback_hours)
 
-    print(f"[INIT] Scan started UTC: {now_utc.isoformat()} (AST: {now_ast.strftime('%Y-%m-%d %H:%M AST')})")
+    print(f"[INIT] Scan started UTC: {now_utc.isoformat()} (AST: {now_ast.strftime('%Y-%m-%d %H:%M AST')}) | lane={publish_lane}")
     print(f"[INIT] Gap-free cutoff UTC: {cutoff_utc.isoformat()} (overlap={ledger.get('lookback_overlap_minutes', 15)}m)")
 
     # 1. Scan all 8 sources
@@ -1552,8 +1654,19 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
     elif not args.dry_run:
         raise RuntimeError("BUFFER_API_KEY is required when not running in --dry-run mode.")
 
-    # 4. Pick highest-scoring non-duplicate candidate >= min_score
+    # 4. Pick highest-scoring non-duplicate, mutex-allowed (or auto-deferred) candidate >= min_score
+    pm_mutex = _load_publish_mutex()
+    mutex_blocked: list[dict[str, Any]] = []
+    channel_mutex_blocked = False
+    if pm_mutex is None:
+        print("[MUTEX] command_center.pm.publish_mutex not found; using built-in Buffer dedupe only.")
+
     winner: IntelItem | None = None
+    effective_mode = args.mode
+    effective_due_at: str | None = None
+    effective_lane = publish_lane
+    deferred_to_slot = False
+    defer_info: dict[str, Any] | None = None
     skipped_dupes: list[dict[str, str]] = []
     for cand in qualifying:
         is_dup, reason = check_duplicate(cand, ledger, buffer_posts)
@@ -1561,7 +1674,84 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
             skipped_dupes.append({"title": cand.title, "source": cand.source, "reason": reason})
             print(f"[DEDUPE] Skipping [{cand.score}] {cand.title[:65]} -> {reason}")
             continue
+        cand_effective_lane = publish_lane
+        if pm_mutex is not None:
+            mutex_res = pm_mutex.check_publish_allowed(
+                channel_id=args.channel_id,
+                topic=cand.title,
+                url=cand.url,
+                extra_text=f"{' '.join(cand.cves)} {cand.summary[:220]}",
+                mode=args.mode,
+                now_utc=now_utc,
+                state_path=MUTEX_STATE_PATH,
+                buffer_posts=buffer_posts,
+                use_live_buffer=False,
+                lane=publish_lane,
+                allow_defer=True,
+            )
+            resolved_from_mutex = mutex_res.get("lane") if isinstance(mutex_res, dict) else None
+            cand_effective_lane = (
+                resolved_from_mutex
+                if resolved_from_mutex in ("cyber_intel", "product_release", "netsec_comparator")
+                else publish_lane
+            )
+            if not mutex_res.get("allowed"):
+                rec_slot_utc = mutex_res.get("recommended_slot_utc")
+                if (
+                    mutex_res.get("status") == "DEFER_TO_SLOT"
+                    and args.mode == "shareNow"
+                    and isinstance(rec_slot_utc, str)
+                    and rec_slot_utc.strip()
+                ):
+                    winner = cand
+                    effective_mode = "customScheduled"
+                    effective_due_at = rec_slot_utc.strip()
+                    effective_lane = cand_effective_lane
+                    deferred_to_slot = True
+                    defer_info = {
+                        "recommended_slot_utc": effective_due_at,
+                        "recommended_slot_ast": mutex_res.get("recommended_slot_ast"),
+                        "spacing_minutes": mutex_res.get("spacing_minutes"),
+                        "reasons": list(mutex_res.get("reasons") or []),
+                        "lane": effective_lane,
+                    }
+                    print(
+                        f"[MUTEX] DEFER_TO_SLOT [{cand.score}] {cand.title[:65]} -> "
+                        f"customScheduled at {defer_info['recommended_slot_ast']}"
+                    )
+                    break
+
+                summary = str(mutex_res.get("summary") or "BLOCKED")
+                reasons = list(mutex_res.get("reasons") or [])
+                block_category = mutex_res.get("block_category")
+                mutex_blocked.append(
+                    {
+                        "title": cand.title,
+                        "source": cand.source,
+                        "score": cand.score,
+                        "status": mutex_res.get("status"),
+                        "block_category": block_category,
+                        "recommended_slot_utc": mutex_res.get("recommended_slot_utc"),
+                        "recommended_slot_ast": mutex_res.get("recommended_slot_ast"),
+                        "reasons": reasons,
+                        "summary": summary,
+                    }
+                )
+                print(f"[MUTEX] Blocked [{cand.score}] {cand.title[:65]} -> {summary}")
+                if block_category == "DUPLICATE":
+                    continue
+                if block_category == "DAILY_CAP" or any(
+                    any(k in r.lower() for k in ("daily cap", "total cap", "cooldown", "blackout"))
+                    for r in reasons
+                ):
+                    channel_mutex_blocked = True
+                    break
+                continue
         winner = cand
+        effective_mode = args.mode
+        effective_due_at = None
+        effective_lane = cand_effective_lane
+        deferred_to_slot = False
         break
 
     report: dict[str, Any] = {
@@ -1569,11 +1759,13 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
         "scan_started_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "cutoff_utc": cutoff_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "min_score": args.min_score,
+        "lane": effective_lane,
         "total_fetched": len(all_items),
         "in_window_count": len(in_window),
         "qualifying_count": len(qualifying),
         "buffer_dedupe": buffer_check_status,
         "skipped_duplicates": skipped_dupes,
+        "mutex_blocked": mutex_blocked,
         "source_telemetry": telemetry,
         "top_candidates": [
             {
@@ -1591,11 +1783,16 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
 
     pushed_paths: list[Path] = []
     if winner is None:
-        print(f"[RESULT] No new non-duplicate advisory met VTT rubric >= {args.min_score}/100.")
+        if channel_mutex_blocked:
+            report["status"] = "mutex_blocked"
+            print("[RESULT] Publish deferred by Cross-Agent Publish Mutex (cutoff preserved for next cycle).")
+        else:
+            print(f"[RESULT] No new non-duplicate advisory met VTT rubric >= {args.min_score}/100.")
     else:
         print(f"[WINNER] [{winner.score}/100] ({winner.source} / {winner.domain}) {winner.title}")
         bento_payload = build_bento_payload(winner, now_utc)
         caption, alt_text = build_linkedin_caption_and_alt(winner, bento_payload)
+        first_comment = build_linkedin_first_comment(winner, bento_payload)
 
         date_folder = now_utc.strftime("%Y-%m-%d")
         file_slug = f"{now_utc.strftime('%Y%m%d_%H%M%S')}_{slugify(winner.title)}"
@@ -1605,8 +1802,8 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
         rel_png = png_path.resolve().relative_to(REPO_ROOT.resolve()).as_posix()
         image_url = f"https://raw.githubusercontent.com/{args.repo}/{args.branch}/{rel_png}"
 
-        print(f"[BENTO] Rendered 1080x1350 PNG: {rel_png}")
-        print(f"[COPY] Caption length: {len(caption)} chars (< 3000) | Alt text length: {len(alt_text)} chars")
+        print(f"[BENTO] Rendered 2160x2700 PNG: {rel_png}")
+        print(f"[COPY] Caption length: {len(caption)} chars (< 3000) | Alt text length: {len(alt_text)} chars | First comment: {len(first_comment)} chars")
 
         selected_summary: dict[str, Any] = {
             "uid": winner.uid,
@@ -1618,12 +1815,21 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
             "cves": winner.cves,
             "score": winner.score,
             "score_breakdown": winner.score_breakdown,
+            "lane": effective_lane,
+            "effective_mode": effective_mode,
+            "due_at": effective_due_at,
+            "deferred_to_slot": deferred_to_slot,
+            "recommended_slot_ast": (defer_info or {}).get("recommended_slot_ast"),
+            "first_comment": first_comment,
+            "first_comment_attached": bool(first_comment),
             "image_path": rel_png,
             "image_url": image_url,
             "caption_length": len(caption),
             "caption": caption,
             "alt_text": alt_text,
         }
+        if defer_info:
+            selected_summary["defer_info"] = defer_info
         report["selected_candidate"] = selected_summary
 
         if args.dry_run:
@@ -1640,6 +1846,10 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
                 "cves": winner.cves,
                 "score": winner.score,
                 "score_breakdown": winner.score_breakdown,
+                "lane": effective_lane,
+                "deferred_to_slot": deferred_to_slot,
+                "due_at": effective_due_at,
+                "recommended_slot_ast": (defer_info or {}).get("recommended_slot_ast"),
                 "claimed_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "claimed_ast": now_ast.strftime("%Y-%m-%d %H:%M AST"),
                 "image_path": rel_png,
@@ -1649,7 +1859,7 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
             ledger["published_items"].append(claim_entry)
             save_ledger(ledger, LEDGER_PATH)
 
-            # 6. Upload PNG directly via Buffer TUS -> native S3 asset ID + publish via shareNow
+            # 6. Upload PNG directly via Buffer TUS -> native S3 asset ID + publish or schedule
             pub_res = buffer_publish.create_post(
                 api_key,
                 text=caption,
@@ -1657,17 +1867,19 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
                 alt_text=alt_text,
                 organization_id=args.org_id,
                 channel_id=args.channel_id,
-                mode=args.mode,
+                mode=effective_mode,
                 scheduling_type="automatic",
                 needs_approval=False,
+                due_at=effective_due_at,
+                first_comment=first_comment,
             )
             print(
                 f"[BUFFER] Created post_id={pub_res['post_id']} asset_id={pub_res.get('asset_id')} "
-                f"status={pub_res['status']} mode={pub_res['share_mode']}"
+                f"status={pub_res['status']} mode={pub_res['share_mode']} due_at={pub_res.get('due_at') or effective_due_at}"
             )
 
             delivery: dict[str, Any] = {}
-            if args.mode == "shareNow" and pub_res.get("post_id"):
+            if effective_mode == "shareNow" and pub_res.get("post_id"):
                 delivery = buffer_publish.wait_for_post_delivery(
                     api_key,
                     str(pub_res["post_id"]),
@@ -1687,34 +1899,65 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
             selected_summary["buffer_asset_id"] = pub_res.get("asset_id")
             selected_summary["buffer_status"] = pub_res["status"]
             selected_summary["delivery_status"] = delivery_status
-            selected_summary["buffer_mode"] = pub_res["share_mode"]
+            selected_summary["buffer_mode"] = pub_res.get("share_mode") or effective_mode
+            selected_summary["due_at"] = pub_res.get("due_at") or effective_due_at
             selected_summary["sent_at"] = sent_at
             selected_summary["external_link"] = external_link
+            selected_summary["first_comment_attached"] = bool(pub_res.get("first_comment_attached", bool(first_comment)))
             selected_summary["published_at_utc"] = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
             report["published"] = selected_summary
-            report["status"] = "published"
+            report["status"] = "scheduled_deferred" if deferred_to_slot else "published"
 
             claim_entry.update(
                 {
-                    "status": delivery_status or "submitted",
+                    "status": delivery_status or ("scheduled" if deferred_to_slot else "submitted"),
                     "buffer_post_id": pub_res["post_id"],
                     "buffer_asset_id": pub_res.get("asset_id"),
-                    "buffer_mode": pub_res["share_mode"],
+                    "buffer_mode": pub_res.get("share_mode") or effective_mode,
+                    "due_at": pub_res.get("due_at") or effective_due_at,
                     "delivery_status": delivery_status,
                     "sent_at": sent_at,
                     "external_link": external_link,
+                    "first_comment_attached": bool(pub_res.get("first_comment_attached", bool(first_comment))),
                     "published_at_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
                 }
             )
             ledger["last_published_at_utc"] = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
             pushed_paths.append(png_path)
+            if pm_mutex is not None and pub_res.get("post_id"):
+                record_dt = now_utc
+                if effective_mode == "customScheduled" and effective_due_at:
+                    parsed_due = datetime.fromisoformat(effective_due_at.replace("Z", "+00:00"))
+                    record_dt = (
+                        parsed_due.replace(tzinfo=timezone.utc)
+                        if parsed_due.tzinfo is None
+                        else parsed_due.astimezone(timezone.utc)
+                    )
+                pm_mutex.record_publish(
+                    channel_id=args.channel_id,
+                    topic=winner.title,
+                    url=winner.url,
+                    post_id=str(pub_res["post_id"]),
+                    mode=effective_mode,
+                    published_at_utc=record_dt,
+                    state_path=MUTEX_STATE_PATH,
+                    extra_text=caption,
+                    lane=effective_lane,
+                )
+                if MUTEX_STATE_PATH.is_file():
+                    pushed_paths.append(MUTEX_STATE_PATH)
+                print(
+                    f"[MUTEX] Recorded post_id={pub_res['post_id']} mode={effective_mode} "
+                    f"lane={effective_lane} in state/publish_mutex.json"
+                )
 
     # 7. Advance gap-free cutoff only when scan was healthy (and not dry-run)
     if not args.dry_run and healthy_sources >= 4:
         now_iso = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
-        for it in in_window:
-            ledger["seen_uids"][it.uid] = now_iso
-        ledger["last_successful_scan_utc"] = now_iso
+        if not channel_mutex_blocked:
+            for it in in_window:
+                ledger["seen_uids"][it.uid] = now_iso
+            ledger["last_successful_scan_utc"] = now_iso
         ledger["total_runs"] = int(ledger.get("total_runs") or 0) + 1
         ledger["recent_runs"].append(
             {
@@ -1763,8 +2006,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--min-score",
         type=int,
-        default=int(os.environ.get("MIN_SCORE", "85")),
-        help="Minimum VTT rubric score out of 100 (default: 85)",
+        default=int(os.environ.get("MIN_SCORE", "90")),
+        help="Minimum VTT rubric score out of 100 (default: 90)",
     )
     parser.add_argument(
         "--initial-lookback-hours",
@@ -1791,6 +2034,17 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--branch",
         default=os.environ.get("GITHUB_REF_NAME", DEFAULT_BRANCH),
         help="Target Git branch (default: main)",
+    )
+    parser.add_argument(
+        "--lane",
+        choices=("cyber_intel", "product_release", "netsec_comparator", "auto"),
+        default=os.environ.get("PUBLISH_LANE", "cyber_intel"),
+        help="Smart Company Page lane for publish_mutex quotas & DEFER_TO_SLOT fallback (default: cyber_intel)",
+    )
+    parser.add_argument(
+        "--now-utc",
+        default=None,
+        help="Optional ISO-8601 UTC timestamp override for deterministic scheduling/testing",
     )
     parser.add_argument(
         "--git-push",

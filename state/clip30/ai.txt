@@ -1,0 +1,11 @@
+🎬 30 seconds: why one hot spine can stall a whole GPU cluster.
+
+ECMP hashes a few huge RoCEv2 flows onto the same spine. That link runs hot, tail latency jumps, and every GPU waits for the slowest flow.
+
+Per-packet spraying (adaptive routing on NVIDIA Spectrum-X and Arista AI spines) spreads each flow across all four spines, with the SuperNIC reordering at the edge. When a spine link dies, traffic respreads and the training job keeps running.
+
+For AI fabrics, the metric is job completion time, not average link utilization.
+
+Illustrative flow, figures indicative. Are you measuring tail latency or just averages?
+
+#AIInfrastructure #RoCEv2 #Networking #NVIDIA #Arista #DataCenter #CCDE

@@ -16,6 +16,7 @@ import argparse
 import base64
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -30,6 +31,36 @@ DEFAULT_CHANNEL_ID = "6adddd022f1f5ed648c718d5"
 VALID_MODES = ("shareNow", "addToQueue", "shareNext", "customScheduled")
 VALID_SCHEDULING_TYPES = ("automatic", "notification")
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
+
+_URL_STRIP_RE = re.compile(r"https?://\S+")
+_DOUBLE_UNDERSCORE_RE = re.compile(r"(?<!\w)__[^_\n]+__(?!\w)")
+
+
+def _graphql_url() -> str:
+    return os.environ.get("BUFFER_GRAPHQL_URL", BUFFER_GRAPHQL_URL)
+
+
+def _upload_url() -> str:
+    return os.environ.get("BUFFER_TUS_URL", BUFFER_UPLOAD_URL)
+
+
+def _validate_first_comment(first_comment: str | None) -> str | None:
+    """Validate optional LinkedIn native firstComment (<400 chars, zero raw Markdown)."""
+    if first_comment is None or not first_comment.strip():
+        return None
+    fc = first_comment.strip()
+    fc_no_urls = _URL_STRIP_RE.sub("", fc)
+    if (
+        len(fc) >= 400
+        or "**" in fc
+        or "```" in fc
+        or re.search(r"^#{1,6}\s+", fc, re.MULTILINE)
+        or _DOUBLE_UNDERSCORE_RE.search(fc_no_urls)
+    ):
+        raise ValueError(
+            "first_comment must be plain text < 400 chars with zero raw Markdown."
+        )
+    return fc
 
 
 class BufferAPIError(RuntimeError):
@@ -48,7 +79,7 @@ def _graphql_request(
 
     payload = json.dumps({"query": query, "variables": variables or {}}).encode("utf-8")
     req = urllib.request.Request(
-        BUFFER_GRAPHQL_URL,
+        _graphql_url(),
         data=payload,
         headers={
             "Authorization": f"Bearer {api_key.strip()}",
@@ -108,7 +139,7 @@ def upload_image_tus(
     org_b64 = base64.b64encode(organization_id.encode("utf-8")).decode("ascii")
 
     req = urllib.request.Request(
-        BUFFER_UPLOAD_URL,
+        _upload_url(),
         data=raw,
         headers={
             "Authorization": f"Bearer {api_key.strip()}",
@@ -276,6 +307,7 @@ def create_post(
     scheduling_type: str = "automatic",
     needs_approval: bool = False,
     due_at: str | None = None,
+    first_comment: str | None = None,
     save_to_draft: bool = False,
     verify_image: bool = True,
 ) -> dict[str, Any]:
@@ -292,6 +324,8 @@ def create_post(
         raise ValueError("Post text cannot be empty.")
     if len(cleaned_text) >= 3000:
         raise ValueError(f"Post text must be < 3000 characters (got {len(cleaned_text)}).")
+
+    cleaned_fc = _validate_first_comment(first_comment)
 
     cleaned_alt = (alt_text or "Vinay's Take on Tech cyber intelligence brief infographic").strip()
     if len(cleaned_alt) > 1000:
@@ -388,6 +422,29 @@ def create_post(
         post_input["saveToDraft"] = True
     if due_at:
         post_input["dueAt"] = due_at
+    if cleaned_fc:
+        post_input["metadata"] = {"linkedin": {"firstComment": cleaned_fc}}
+
+    # Rule 21: Unified Cross-Channel Master Publish Ledger check BEFORE createPost
+    for _p in (
+        "/home/antigravity/vtt-command-center/scripts",
+        "/home/antigravity/.gemini/skills/vtt-compliance-audit-gatekeeper/scripts",
+        "/home/antigravity/.gemini/skills/vtt-program-manager/scripts",
+    ):
+        if _p not in sys.path and Path(_p).exists():
+            sys.path.insert(0, _p)
+    try:
+        import master_ledger as _ml
+    except ImportError:
+        _ml = None
+    if _ml is not None:
+        _ml.enforce_master_ledger(
+            channel_id=channel_id,
+            text=cleaned_text,
+            due_at_utc=due_at,
+            agent="vtt-cyber-intel-90m",
+            first_comment=cleaned_fc or "",
+        )
 
     data = _graphql_request(api_key, mutation, {"input": post_input})
     payload = data.get("createPost") or {}
@@ -397,6 +454,17 @@ def create_post(
         raise BufferAPIError(f"Buffer createPost failed ({typename}): {err_msg}")
 
     post = payload.get("post") or {}
+    if _ml is not None and post.get("id"):
+        _ml.record_master_ledger(
+            post_id=str(post["id"]),
+            channel_id=channel_id,
+            text=cleaned_text,
+            due_at_utc=post.get("dueAt") or post.get("sentAt") or due_at,
+            agent="vtt-cyber-intel-90m",
+            status=str(post.get("status") or ("sent" if mode == "shareNow" else "scheduled")),
+            media_type="image/png",
+            first_comment=cleaned_fc or "",
+        )
     result: dict[str, Any] = {
         "ok": True,
         "post_id": post.get("id"),
@@ -409,6 +477,7 @@ def create_post(
         "created_at": post.get("createdAt"),
         "channel_id": post.get("channelId"),
         "asset_id": resolved_asset_id,
+        "first_comment_attached": bool(cleaned_fc),
     }
     if uploaded_asset:
         result["uploaded_asset"] = {
@@ -497,6 +566,11 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Buffer SchedulingType",
     )
     parser.add_argument("--due-at", default=None, help="ISO-8601 timestamp for customScheduled")
+    parser.add_argument(
+        "--first-comment",
+        default=None,
+        help="Optional native LinkedIn firstComment (plain text, <400 chars, zero raw Markdown)",
+    )
     parser.add_argument("--save-to-draft", action="store_true", help="Save as Buffer draft")
     parser.add_argument(
         "--wait-delivery",
@@ -564,6 +638,7 @@ def main(argv: list[str] | None = None) -> int:
         mode=args.mode,
         scheduling_type=args.scheduling_type,
         due_at=args.due_at,
+        first_comment=args.first_comment,
         save_to_draft=args.save_to_draft,
         verify_image=not args.skip_image_verify,
     )

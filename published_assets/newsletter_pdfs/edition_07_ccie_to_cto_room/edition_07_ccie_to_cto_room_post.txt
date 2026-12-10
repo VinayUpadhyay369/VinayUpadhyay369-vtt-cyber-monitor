@@ -1,0 +1,16 @@
+Early in my career as a CCIE, I thought the cleanest BGP/EVPN diagram won the room.
+
+Then I watched technically flawless $2M+ designs get parked with "let's revisit next quarter."
+
+They didn't fail on engineering. They failed because a routing diagram answers only 25% of what a CTO is accountable for signing.
+
+Swipe through Edition #7 of Vinay's Take on Tech (Executive Career & Architecture Deck):
+
+🔹 Slide 2: Why CCIE Elegance Alone Stalls in the Boardroom
+🔹 Slide 3: The 4 Blind Spots That Kill $2M+ Proposals
+🔹 Slide 4: The 4-Lens Pre-CTO Standard (CCIE · CISM · COBIT · TOGAF)
+🔹 Slide 5: How to Turn Complexity Into a 10-Minute Executive Decision
+
+Save this 6-slide playbook before your next CTO steering committee 👇
+
+#CCIE #CCDE #CTO #EnterpriseArchitecture #TOGAF #COBIT #CISM #VinaysTakeOnTech

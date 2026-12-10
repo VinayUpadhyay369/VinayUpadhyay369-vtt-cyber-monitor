@@ -1,0 +1,15 @@
+Your $1.45M/year MPLS contract renews in 90 days—and the CFO wants a 40% cost cut immediately.
+
+Cut over all 18 sites blindly in 90 days, and a single rushed failover or silent SASE inspection bypass wipes out a full year of savings.
+Renew MPLS for 36 months, and you lock your GCC cloud architecture into backhaul hairpinning until 2029.
+
+Swipe through Edition #6 of Vinay's Take on Tech (Executive Briefing Deck):
+
+🔹 Slide 2: The 18-Site GCC War-Game & Contract Math
+🔹 Slide 3: Option 1 vs Option 2 vs Option 3 (What Actually Breaks)
+🔹 Slide 4: The 4-Lens Pre-CTO Sign-Off Gate (CCIE · CISM · COBIT · TOGAF)
+🔹 Slide 5: The Executive Bargain to Put on the CFO's Desk Tomorrow
+
+Save this 6-slide briefing before your next WAN renewal negotiation 👇
+
+#SDWAN #SASE #ZeroTrust #CCDE #NetworkArchitecture #CTO #QatarTech #VinaysTakeOnTech

@@ -1,0 +1,256 @@
+{
+  "generated_utc": "2026-12-08T13:18:31Z",
+  "generated_ast": "2026-12-08T16:18:31+03:00",
+  "sla_floor_hours": 48,
+  "sla_target_hours": 72,
+  "org_scheduled_limit": 5000,
+  "overall_status": "WARNING",
+  "channels": {
+    "personal": {
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "scheduled_count": 14,
+      "draft_count": 0,
+      "error_count": 0,
+      "runway_hours": 76.1,
+      "max_scheduled_horizon_hours": 76.2,
+      "sla_48h_ok": true,
+      "sla_72h_ok": true,
+      "missing_slots_48h": [],
+      "missing_slots_72h": [],
+      "slot_drifts": [],
+      "missing_first_comment_ids": [
+        "6b17ed610c74e2fb784a5c47",
+        "6b17e9758d4c04cb21f2fbb4",
+        "6b17e9762ad9763be7397ae9",
+        "6b17e9788962363c2506360c",
+        "6b17e9798962363c250638a6",
+        "6b17e97b8962363c25063c19"
+      ],
+      "orphan_drafts": [],
+      "channel_health": {
+        "name": "vinayupadhyay",
+        "timezone": "Asia/Qatar",
+        "isDisconnected": false,
+        "isLocked": false,
+        "isQueuePaused": false
+      }
+    },
+    "company": {
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "scheduled_count": 10,
+      "draft_count": 0,
+      "error_count": 0,
+      "runway_hours": 73.6,
+      "max_scheduled_horizon_hours": 73.2,
+      "sla_48h_ok": true,
+      "sla_72h_ok": true,
+      "missing_slots_48h": [],
+      "missing_slots_72h": [],
+      "slot_drifts": [
+        {
+          "post_id": "6b15b34ad2f760b733992148",
+          "due_at_ast": "2026-12-08T17:30:00+03:00",
+          "expected_slot_ast": "2026-12-08T18:00:00+03:00",
+          "delta_minutes": -30,
+          "legacy_match": "off_slot_drift",
+          "pillar": "netsec_comparator",
+          "reason": "Scheduled 30m off nominal slot 18:00 AST"
+        },
+        {
+          "post_id": "6b15bb271c3199c0f2c894b0",
+          "due_at_ast": "2026-12-08T23:30:00+03:00",
+          "expected_slot_ast": "2026-12-08T18:00:00+03:00",
+          "delta_minutes": 330,
+          "legacy_match": "off_slot_drift",
+          "pillar": "netsec_comparator",
+          "reason": "Scheduled 330m off nominal slot 18:00 AST"
+        },
+        {
+          "post_id": "6b15bb290b3f568c37d66c19",
+          "due_at_ast": "2026-12-09T09:30:00+03:00",
+          "expected_slot_ast": "2026-12-09T10:30:00+03:00",
+          "delta_minutes": -60,
+          "legacy_match": "off_slot_drift",
+          "pillar": "netsec_comparator",
+          "reason": "Scheduled 60m off nominal slot 10:30 AST"
+        },
+        {
+          "post_id": "6b15bb2bd2f760b7339d4408",
+          "due_at_ast": "2026-12-09T17:30:00+03:00",
+          "expected_slot_ast": "2026-12-09T18:00:00+03:00",
+          "delta_minutes": -30,
+          "legacy_match": "off_slot_drift",
+          "pillar": "netsec_comparator",
+          "reason": "Scheduled 30m off nominal slot 18:00 AST"
+        },
+        {
+          "post_id": "6b15bb2c1c3199c0f2c89621",
+          "due_at_ast": "2026-12-09T23:30:00+03:00",
+          "expected_slot_ast": "2026-12-09T18:00:00+03:00",
+          "delta_minutes": 330,
+          "legacy_match": "off_slot_drift",
+          "pillar": "netsec_comparator",
+          "reason": "Scheduled 330m off nominal slot 18:00 AST"
+        },
+        {
+          "post_id": "6b1674d172c41cb275c868ee",
+          "due_at_ast": "2026-12-10T09:30:00+03:00",
+          "expected_slot_ast": "2026-12-10T10:30:00+03:00",
+          "delta_minutes": -60,
+          "legacy_match": "off_slot_drift",
+          "pillar": "netsec_comparator",
+          "reason": "Scheduled 60m off nominal slot 10:30 AST"
+        },
+        {
+          "post_id": "6b1674d39fd0bff1fc84e546",
+          "due_at_ast": "2026-12-10T17:30:00+03:00",
+          "expected_slot_ast": "2026-12-10T18:00:00+03:00",
+          "delta_minutes": -30,
+          "legacy_match": "off_slot_drift",
+          "pillar": "netsec_comparator",
+          "reason": "Scheduled 30m off nominal slot 18:00 AST"
+        },
+        {
+          "post_id": "6b17d6604f35e057210bc139",
+          "due_at_ast": "2026-12-10T23:30:00+03:00",
+          "expected_slot_ast": "2026-12-10T18:00:00+03:00",
+          "delta_minutes": 330,
+          "legacy_match": "off_slot_drift",
+          "pillar": "netsec_comparator",
+          "reason": "Scheduled 330m off nominal slot 18:00 AST"
+        },
+        {
+          "post_id": "6b17d6624f35e057210bc2eb",
+          "due_at_ast": "2026-12-11T09:30:00+03:00",
+          "expected_slot_ast": "2026-12-11T10:30:00+03:00",
+          "delta_minutes": -60,
+          "legacy_match": "off_slot_drift",
+          "pillar": "netsec_comparator",
+          "reason": "Scheduled 60m off nominal slot 10:30 AST"
+        },
+        {
+          "post_id": "6b17d663bd0c3ba47c0f11b6",
+          "due_at_ast": "2026-12-11T17:30:00+03:00",
+          "expected_slot_ast": "2026-12-11T18:00:00+03:00",
+          "delta_minutes": -30,
+          "legacy_match": "off_slot_drift",
+          "pillar": "netsec_comparator",
+          "reason": "Scheduled 30m off nominal slot 18:00 AST"
+        }
+      ],
+      "missing_first_comment_ids": [],
+      "orphan_drafts": [],
+      "channel_health": {
+        "name": "vinaytakeontech",
+        "timezone": "Asia/Qatar",
+        "isDisconnected": false,
+        "isLocked": false,
+        "isQueuePaused": false
+      },
+      "share_now_today_count": 3,
+      "last_share_now_utc": "2026-12-08T12:19:19Z",
+      "share_now_cooldown_ok": false
+    }
+  },
+  "dispatch_orders": [
+    {
+      "priority": "P2",
+      "action": "attach_first_comment",
+      "target_skill": "vtt-linkedin-golden-hour-agent",
+      "channel": "personal",
+      "slot_ast": "2026-12-08T16:18:31+03:00",
+      "pillar": "first_comment_enrichment",
+      "reason": "6 scheduled personal post(s) missing native LinkedIn firstComment"
+    },
+    {
+      "priority": "P2",
+      "action": "reschedule_drift",
+      "target_skill": "vtt-program-manager",
+      "channel": "company",
+      "slot_ast": "2026-12-08T18:00:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Reschedule post 6b15b34ad2f760b733992148 from 2026-12-08T17:30:00+03:00 to 2026-12-08T18:00:00+03:00 (off_slot_drift)"
+    },
+    {
+      "priority": "P2",
+      "action": "reschedule_drift",
+      "target_skill": "vtt-program-manager",
+      "channel": "company",
+      "slot_ast": "2026-12-08T18:00:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Reschedule post 6b15bb271c3199c0f2c894b0 from 2026-12-08T23:30:00+03:00 to 2026-12-08T18:00:00+03:00 (off_slot_drift)"
+    },
+    {
+      "priority": "P2",
+      "action": "reschedule_drift",
+      "target_skill": "vtt-program-manager",
+      "channel": "company",
+      "slot_ast": "2026-12-09T10:30:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Reschedule post 6b15bb290b3f568c37d66c19 from 2026-12-09T09:30:00+03:00 to 2026-12-09T10:30:00+03:00 (off_slot_drift)"
+    },
+    {
+      "priority": "P2",
+      "action": "reschedule_drift",
+      "target_skill": "vtt-program-manager",
+      "channel": "company",
+      "slot_ast": "2026-12-09T18:00:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Reschedule post 6b15bb2bd2f760b7339d4408 from 2026-12-09T17:30:00+03:00 to 2026-12-09T18:00:00+03:00 (off_slot_drift)"
+    },
+    {
+      "priority": "P2",
+      "action": "reschedule_drift",
+      "target_skill": "vtt-program-manager",
+      "channel": "company",
+      "slot_ast": "2026-12-09T18:00:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Reschedule post 6b15bb2c1c3199c0f2c89621 from 2026-12-09T23:30:00+03:00 to 2026-12-09T18:00:00+03:00 (off_slot_drift)"
+    },
+    {
+      "priority": "P2",
+      "action": "reschedule_drift",
+      "target_skill": "vtt-program-manager",
+      "channel": "company",
+      "slot_ast": "2026-12-10T10:30:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Reschedule post 6b1674d172c41cb275c868ee from 2026-12-10T09:30:00+03:00 to 2026-12-10T10:30:00+03:00 (off_slot_drift)"
+    },
+    {
+      "priority": "P2",
+      "action": "reschedule_drift",
+      "target_skill": "vtt-program-manager",
+      "channel": "company",
+      "slot_ast": "2026-12-10T18:00:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Reschedule post 6b1674d39fd0bff1fc84e546 from 2026-12-10T17:30:00+03:00 to 2026-12-10T18:00:00+03:00 (off_slot_drift)"
+    },
+    {
+      "priority": "P2",
+      "action": "reschedule_drift",
+      "target_skill": "vtt-program-manager",
+      "channel": "company",
+      "slot_ast": "2026-12-10T18:00:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Reschedule post 6b17d6604f35e057210bc139 from 2026-12-10T23:30:00+03:00 to 2026-12-10T18:00:00+03:00 (off_slot_drift)"
+    },
+    {
+      "priority": "P2",
+      "action": "reschedule_drift",
+      "target_skill": "vtt-program-manager",
+      "channel": "company",
+      "slot_ast": "2026-12-11T10:30:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Reschedule post 6b17d6624f35e057210bc2eb from 2026-12-11T09:30:00+03:00 to 2026-12-11T10:30:00+03:00 (off_slot_drift)"
+    },
+    {
+      "priority": "P2",
+      "action": "reschedule_drift",
+      "target_skill": "vtt-program-manager",
+      "channel": "company",
+      "slot_ast": "2026-12-11T18:00:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Reschedule post 6b17d663bd0c3ba47c0f11b6 from 2026-12-11T17:30:00+03:00 to 2026-12-11T18:00:00+03:00 (off_slot_drift)"
+    }
+  ]
+}

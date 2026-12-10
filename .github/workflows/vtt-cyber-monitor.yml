@@ -25,7 +25,7 @@ on:
       min_score:
         description: 'Minimum VTT rubric score threshold (0-100)'
         required: false
-        default: '85'
+        default: '90'
         type: string
       initial_lookback_hours:
         description: 'Lookback hours if ledger.json has no previous cutoff yet'
@@ -82,11 +82,12 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
           GITHUB_REF_NAME: 'main'
           PUBLISH_MODE: ${{ inputs.publish_mode || 'shareNow' }}
+          PUBLISH_LANE: 'cyber_intel'
           DRY_RUN: ${{ inputs.dry_run || false }}
-          MIN_SCORE: ${{ inputs.min_score || '85' }}
+          MIN_SCORE: ${{ inputs.min_score || '90' }}
           INITIAL_LOOKBACK_HOURS: ${{ inputs.initial_lookback_hours || '48' }}
         run: |
-          ARGS="--mode ${PUBLISH_MODE} --min-score ${MIN_SCORE} --initial-lookback-hours ${INITIAL_LOOKBACK_HOURS}"
+          ARGS="--mode ${PUBLISH_MODE} --lane ${PUBLISH_LANE} --min-score ${MIN_SCORE} --initial-lookback-hours ${INITIAL_LOOKBACK_HOURS}"
           if [ "${DRY_RUN}" = "true" ]; then
             ARGS="${ARGS} --dry-run"
           else
@@ -101,6 +102,7 @@ jobs:
           name: vtt-cyber-monitor-run-${{ github.run_number }}
           path: |
             last_run_report.json
+            state/publish_mutex.json
             published_assets/**/*.png
           if-no-files-found: ignore
           retention-days: 7

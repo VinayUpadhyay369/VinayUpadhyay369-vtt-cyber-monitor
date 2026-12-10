@@ -1,0 +1,141 @@
+name: VTT Program Manager 48h+ Runway Watchdog
+
+on:
+  schedule:
+    # Every 4 hours at :15 UTC (off :00/:30 congestion and :07/:37 cyber monitor)
+    - cron: '15 */4 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run read-only watchdog, promoter dry-run, auditor & dashboard without git push'
+        required: false
+        default: false
+        type: boolean
+      promote_staging:
+        description: 'Promote eligible SHA-256 sealed bundles from staging_vault to Buffer'
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vtt-pm-watchdog
+  cancel-in-progress: false
+
+jobs:
+  watchdog:
+    name: 48h+ Runway Audit, Staging Promoter & Executive Dashboard
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run 48h+/72h+ Buffer Runway Watchdog
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          python3 -m command_center.pm.runway_watchdog --out state/runway_status.json
+
+      - name: Run SHA-256 Sealed Staging Vault Promoter
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
+          PROMOTE_STAGING: ${{ github.event_name == 'schedule' || inputs.promote_staging == true }}
+        run: |
+          if [ "${DRY_RUN}" = "true" ] || [ "${PROMOTE_STAGING}" != "true" ]; then
+            python3 -m command_center.pm.staging_promoter \
+              --vault-dir staging_vault \
+              --mutex-state state/publish_mutex.json \
+              --dry-run
+          else
+            python3 -m command_center.pm.staging_promoter \
+              --vault-dir staging_vault \
+              --mutex-state state/publish_mutex.json
+          fi
+
+      - name: Run Repo & Live Buffer Compliance Audit
+        id: compliance_audit
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          set +e
+          python3 -m command_center.compliance.ecosystem_auditor \
+            --repo-dir . \
+            --out state/audit_report.json \
+            --check-live-buffer
+          ec=$?
+          echo "exit_code=${ec}" >> "${GITHUB_OUTPUT}"
+          if [ "${ec}" -ne 0 ]; then
+            echo "::warning::Ecosystem compliance auditor exited with code ${ec}; refreshing dashboard and persisting state before enforcing exit gate."
+          fi
+          exit 0
+
+      - name: Generate Executive Command Center Dashboard
+        run: |
+          python3 -m command_center.pm.program_dashboard \
+            --state-dir state \
+            --vault-dir staging_vault \
+            --out-md state/EXECUTIVE_DASHBOARD.md \
+            --out-json state/executive_dashboard.json
+
+      - name: Publish GitHub Step Summary
+        if: always()
+        run: |
+          if [ -f state/EXECUTIVE_DASHBOARD.md ]; then
+            cat state/EXECUTIVE_DASHBOARD.md >> "${GITHUB_STEP_SUMMARY}"
+          fi
+
+      - name: Commit and push updated PM state
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "VTT Command Center Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in state/runway_status.json state/publish_mutex.json state/audit_report.json state/EXECUTIVE_DASHBOARD.md state/executive_dashboard.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          git add staging_vault 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(pm): update runway watchdog, audit & executive dashboard"
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then
+                break
+              fi
+              echo "Push attempt ${attempt} failed; rebasing..."
+              git pull --rebase --autostash origin main
+              if [ "${attempt}" -eq 3 ]; then
+                exit 1
+              fi
+            done
+          fi
+
+      - name: Upload PM Watchdog artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vtt-pm-watchdog-${{ github.run_number }}
+          path: |
+            state/runway_status.json
+            state/publish_mutex.json
+            state/audit_report.json
+            state/EXECUTIVE_DASHBOARD.md
+            state/executive_dashboard.json
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Enforce Compliance Audit Exit Gate
+        if: steps.compliance_audit.outputs.exit_code != '0'
+        run: |
+          echo "::error::Ecosystem compliance auditor failed with exit code ${{ steps.compliance_audit.outputs.exit_code }}."
+          exit "${{ steps.compliance_audit.outputs.exit_code }}"

@@ -1,0 +1,166 @@
+name: VTT Daily Growth Analytics & 15K/Top-1% Sync
+
+on:
+  schedule:
+    # Daily at 02:25 UTC (05:25 AST — fresh daily KPIs & calendar before morning slots)
+    - cron: '25 2 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run analytics harvest & pacing without committing state to main'
+        required: false
+        default: false
+        type: boolean
+      followers:
+        description: 'Optional current LinkedIn follower count snapshot (integer)'
+        required: false
+        default: ''
+        type: string
+      ssi_brand:
+        description: 'Optional LinkedIn SSI Professional Brand score (0-25)'
+        required: false
+        default: ''
+        type: string
+      ssi_people:
+        description: 'Optional LinkedIn SSI Find Right People score (0-25)'
+        required: false
+        default: ''
+        type: string
+      ssi_insights:
+        description: 'Optional LinkedIn SSI Engage with Insights score (0-25)'
+        required: false
+        default: ''
+        type: string
+      ssi_relationships:
+        description: 'Optional LinkedIn SSI Build Relationships score (0-25)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vtt-analytics-sync
+  cancel-in-progress: false
+
+jobs:
+  analytics:
+    name: Harvest Buffer Metrics, 15K Trajectory & Content Optimizer
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Harvest live Buffer post.metrics & aggregatedPostMetrics
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          python3 -m command_center.analytics.harvest_metrics \
+            --out state/metrics_ledger.json \
+            --live
+
+      - name: Update 60-day 15K follower & SSI Top 1% growth tracker
+        env:
+          FOLLOWERS: ${{ inputs.followers || '' }}
+          SSI_BRAND: ${{ inputs.ssi_brand || '' }}
+          SSI_PEOPLE: ${{ inputs.ssi_people || '' }}
+          SSI_INSIGHTS: ${{ inputs.ssi_insights || '' }}
+          SSI_RELATIONSHIPS: ${{ inputs.ssi_relationships || '' }}
+        run: |
+          ARGS=(--state state/growth_kpi.json)
+          [ -n "${FOLLOWERS}" ] && ARGS+=(--followers "${FOLLOWERS}")
+          [ -n "${SSI_BRAND}" ] && ARGS+=(--ssi-brand "${SSI_BRAND}")
+          [ -n "${SSI_PEOPLE}" ] && ARGS+=(--ssi-people "${SSI_PEOPLE}")
+          [ -n "${SSI_INSIGHTS}" ] && ARGS+=(--ssi-insights "${SSI_INSIGHTS}")
+          [ -n "${SSI_RELATIONSHIPS}" ] && ARGS+=(--ssi-relationships "${SSI_RELATIONSHIPS}")
+          python3 -m command_center.analytics.growth_tracker status "${ARGS[@]}"
+
+      - name: Compute format/pillar/slot attribution optimization directives
+        run: |
+          python3 -m command_center.analytics.content_optimizer \
+            --ledger state/metrics_ledger.json \
+            --out state/optimization_directives.json
+
+      - name: Refresh 14-day Master Editorial Calendar with optimization directives
+        run: |
+          python3 -m command_center.editorial.editorial_calendar \
+            --days 14 \
+            --directives state/optimization_directives.json \
+            --out state/editorial_calendar.json
+
+      - name: Refresh Executive Dashboard with latest analytics
+        run: |
+          python3 -m command_center.pm.program_dashboard \
+            --state-dir state \
+            --vault-dir staging_vault \
+            --out-md state/EXECUTIVE_DASHBOARD.md \
+            --out-json state/executive_dashboard.json
+
+      - name: Publish Analytics & KPI GitHub Step Summary
+        if: always()
+        run: |
+          python3 - <<'PY' >> "${GITHUB_STEP_SUMMARY}"
+          import json
+          from pathlib import Path
+
+          print("## VTT Daily Growth Analytics & 15K/Top-1% Sync Summary\n")
+          for label, fname in (
+              ("Metrics Ledger", "state/metrics_ledger.json"),
+              ("Growth KPI", "state/growth_kpi.json"),
+              ("Optimization Directives", "state/optimization_directives.json"),
+              ("Editorial Calendar", "state/editorial_calendar.json"),
+          ):
+              p = Path(fname)
+              if p.is_file():
+                  data = json.loads(p.read_text(encoding="utf-8"))
+                  gen = data.get("generated_ast") or data.get("generated_utc") or data.get("updated_utc") or "ok"
+                  print(f"- **{label}** (`{fname}`): updated `{gen}`")
+          PY
+
+      - name: Commit and push updated analytics state
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "VTT Command Center Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in state/metrics_ledger.json state/optimization_directives.json state/growth_kpi.json state/editorial_calendar.json state/EXECUTIVE_DASHBOARD.md state/executive_dashboard.json; do
+            [ -f "$f" ] && git add "$f"
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(analytics): sync Buffer metrics, 15K KPIs & editorial calendar"
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then
+                break
+              fi
+              echo "Push attempt ${attempt} failed; rebasing..."
+              git pull --rebase --autostash origin main
+              if [ "${attempt}" -eq 3 ]; then
+                exit 1
+              fi
+            done
+          fi
+
+      - name: Upload Analytics artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vtt-analytics-sync-${{ github.run_number }}
+          path: |
+            state/metrics_ledger.json
+            state/optimization_directives.json
+            state/growth_kpi.json
+            state/editorial_calendar.json
+            state/EXECUTIVE_DASHBOARD.md
+            state/executive_dashboard.json
+          if-no-files-found: ignore
+          retention-days: 7

@@ -1,0 +1,11 @@
+🎬 30 seconds: what really happens when a spine dies in a BGP EVPN-VXLAN fabric.
+
+Healthy: two spines, two equal-cost paths, traffic balanced.
+Failure: BFD detects the dead spine in a fraction of a second, and packets on that path are lost until it does.
+Recovery: BGP withdraws the routes and every flow reconverges onto the surviving spine.
+
+The design lesson from my CCDE prep: resilience is not "we have two spines". It is fast failure detection, clean route withdrawal, and enough capacity that one spine can carry 100% of the load.
+
+Illustrative flow, figures indicative. Could your fabric run at full load on half its spines?
+
+#CCDE #BGP #EVPN #VXLAN #DataCenter #Networking #Cisco #Arista

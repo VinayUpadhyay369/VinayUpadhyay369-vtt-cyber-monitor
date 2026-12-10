@@ -5,3 +5,5 @@ venv/
 *.raw.png
 last_run_report.json
 .DS_Store
+.pytest_cache/
+*.tmp

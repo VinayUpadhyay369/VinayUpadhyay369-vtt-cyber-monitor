@@ -1,0 +1,98 @@
+{
+  "run_utc": "2026-12-10T06:43:58Z",
+  "run_ast": "2026-12-10 09:43 AM Qatar Time",
+  "cutoff_utc": "2026-12-08T06:43:58Z",
+  "lane": "product_release",
+  "min_score": 90,
+  "healthy_sources": 35,
+  "total_sources": 35,
+  "feed_errors": [],
+  "fetched_count": 570,
+  "in_window_count": 127,
+  "qualifying_count": 21,
+  "status": "scheduled_deferred",
+  "published": {
+    "uid": "84720e7c822bc36c040a",
+    "title": "AWS Direct Connect announces 100G expansion near Paris, France",
+    "vendor": "Amazon Web Services (AWS)",
+    "domain": "Cloud & Sovereign Infrastructure",
+    "source_name": "AWS What's New",
+    "release_stage": "GA LAUNCH",
+    "decision_verdict": "ADOPT NOW",
+    "decision_rationale": "Production-ready GA milestone — fast-track into active refresh cycles after standard security sign-off.",
+    "vinays_take": "Vinay's Take: Cloud architecture in 2026 is won on latency, local data residency, and unit economics. Amazon Web Services (AWS)'s expansion reinforces sovereign-grade regional resilience for global and GCC enterprises.",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
+    "score": 97,
+    "score_breakdown": {
+      "relevance": 20,
+      "impact": 20,
+      "newness": 18,
+      "evidence": 19,
+      "reader_value": 20
+    },
+    "lane": "product_release",
+    "effective_mode": "customScheduled",
+    "deferred_to_slot": true,
+    "due_at_utc": "2026-12-11T15:30:00.000Z",
+    "png_path": "/home/antigravity/vtt-command-center/published_assets/product_releases/2026-12-10/20261210_064358_1_aws-direct-connect-announces-100g-expansion-near-par.png",
+    "caption_chars": 2252,
+    "first_comment_chars": 257,
+    "displaced": [
+      {
+        "id": "6b17d663bd0c3ba47c0f11b6",
+        "from": "2026-12-11T15:30:00+00:00",
+        "to": "2026-12-14T19:30:00+00:00",
+        "result": "PostActionSuccess"
+      }
+    ],
+    "buffer_post_id": "6b1a4a3dc0e3979f17cde536",
+    "buffer_asset_id": "6b1a4a3b558bd55a6592d94d",
+    "buffer_status": "scheduled",
+    "external_link": null,
+    "first_comment_attached": true,
+    "published_at_utc": "2026-12-10T06:43:58Z"
+  },
+  "published_batch": [
+    {
+      "uid": "84720e7c822bc36c040a",
+      "title": "AWS Direct Connect announces 100G expansion near Paris, France",
+      "vendor": "Amazon Web Services (AWS)",
+      "domain": "Cloud & Sovereign Infrastructure",
+      "source_name": "AWS What's New",
+      "release_stage": "GA LAUNCH",
+      "decision_verdict": "ADOPT NOW",
+      "decision_rationale": "Production-ready GA milestone — fast-track into active refresh cycles after standard security sign-off.",
+      "vinays_take": "Vinay's Take: Cloud architecture in 2026 is won on latency, local data residency, and unit economics. Amazon Web Services (AWS)'s expansion reinforces sovereign-grade regional resilience for global and GCC enterprises.",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
+      "score": 97,
+      "score_breakdown": {
+        "relevance": 20,
+        "impact": 20,
+        "newness": 18,
+        "evidence": 19,
+        "reader_value": 20
+      },
+      "lane": "product_release",
+      "effective_mode": "customScheduled",
+      "deferred_to_slot": true,
+      "due_at_utc": "2026-12-11T15:30:00.000Z",
+      "png_path": "/home/antigravity/vtt-command-center/published_assets/product_releases/2026-12-10/20261210_064358_1_aws-direct-connect-announces-100g-expansion-near-par.png",
+      "caption_chars": 2252,
+      "first_comment_chars": 257,
+      "displaced": [
+        {
+          "id": "6b17d663bd0c3ba47c0f11b6",
+          "from": "2026-12-11T15:30:00+00:00",
+          "to": "2026-12-14T19:30:00+00:00",
+          "result": "PostActionSuccess"
+        }
+      ],
+      "buffer_post_id": "6b1a4a3dc0e3979f17cde536",
+      "buffer_asset_id": "6b1a4a3b558bd55a6592d94d",
+      "buffer_status": "scheduled",
+      "external_link": null,
+      "first_comment_attached": true,
+      "published_at_utc": "2026-12-10T06:43:58Z"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "edition": 9,
+  "slug": "edition_09_2027_gcc_infra_priorities",
+  "status": "APPROVED",
+  "automated_pass": true,
+  "visual_moderator_approved": true,
+  "moderator_score": 97,
+  "slide_count": 6,
+  "layout_issues": [],
+  "copy_issues": [],
+  "pdf_path": "/home/antigravity/vtt-command-center/published_assets/newsletter_pdfs/edition_09_2027_gcc_infra_priorities/edition_09_2027_gcc_infra_priorities.pdf",
+  "pdf_sha256": "e5f8286f989524b0d5522434360cb3933f14318a41ebb13e8992b5b99b6122e3",
+  "size_kb": 841,
+  "slide_previews": [
+    "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/edition_09_2027_gcc_infra_priorities_slide01.png",
+    "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/edition_09_2027_gcc_infra_priorities_slide04.png"
+  ]
+}

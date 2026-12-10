@@ -1,0 +1,35 @@
+{
+  "newsletter_name": "Vinay's Take on Tech",
+  "newsletter_url": "https://www.linkedin.com/newsletters/vinay-s-take-on-tech-7518596332358475776/",
+  "timezone": "Asia/Qatar (UTC+3)",
+  "editions": [
+    {
+      "edition": 6,
+      "schedule_qatar_time": "2026-12-14 08:30 AM AST",
+      "title": "Hypothetical: Your MPLS contract renews in 90 days\u2014and the CFO wants SD-WAN + SASE at 40% lower cost. Cut over, run hybrid, or extend MPLS?",
+      "markdown_file": "edition_06_mpls_sdwan_sase.md",
+      "cover_image": "edition_06_cover_16x9.png"
+    },
+    {
+      "edition": 7,
+      "schedule_qatar_time": "2026-12-21 08:30 AM AST",
+      "title": "From CCIE to the CTO Room: Why Technically Perfect Network Designs Still Get Rejected",
+      "markdown_file": "edition_07_ccie_to_cto_4lens.md",
+      "cover_image": "edition_07_cover_16x9.png"
+    },
+    {
+      "edition": 8,
+      "schedule_qatar_time": "2026-12-28 08:30 AM AST",
+      "title": "Hypothetical: A CVSS 9.8 flaw hits default Windows IIS across WSUS & Citrix on Thursday evening before a Qatar holiday. Patch blind, shield behind WAF, or pull the edge?",
+      "markdown_file": "edition_08_cvss98_iis_holiday.md",
+      "cover_image": "edition_08_cover_16x9.png"
+    },
+    {
+      "edition": 9,
+      "schedule_qatar_time": "2027-01-04 08:30 AM AST",
+      "title": "2027 GCC Infrastructure Decisions: Sovereign Cloud, 800G AI Fabrics & Post-Quantum TLS \u2014 Where to Spend First",
+      "markdown_file": "edition_09_2027_gcc_infra.md",
+      "cover_image": "edition_09_cover_16x9.png"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "edition": 7,
+  "slug": "edition_07_ccie_to_cto_room",
+  "status": "APPROVED",
+  "automated_pass": true,
+  "visual_moderator_approved": true,
+  "moderator_score": 97,
+  "slide_count": 6,
+  "layout_issues": [],
+  "copy_issues": [],
+  "pdf_path": "/home/antigravity/vtt-command-center/published_assets/newsletter_pdfs/edition_07_ccie_to_cto_room/edition_07_ccie_to_cto_room.pdf",
+  "pdf_sha256": "5a4189756a962a5de16d1f8ae2e07c2b27417081416c4c3f367afaa1d6668887",
+  "size_kb": 841,
+  "slide_previews": [
+    "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/edition_07_ccie_to_cto_room_slide01.png",
+    "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/94e191de-2570-4ea7-9308-c1d50349edd8/edition_07_ccie_to_cto_room_slide04.png"
+  ]
+}

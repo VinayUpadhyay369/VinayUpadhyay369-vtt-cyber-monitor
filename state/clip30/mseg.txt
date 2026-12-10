@@ -1,0 +1,11 @@
+🎬 30 seconds: how one compromised web server becomes a full outage, and how it doesn't.
+
+Flat network: ransomware moves east-west and nothing says no. App tier, database, then the backup vault. Four systems hit.
+
+Microsegmentation: policy per workload, default deny. Only the one flow the application needs is allowed. The lateral move to the database and vault is dropped. One system hit.
+
+Akamai Guardicore and VMware NSX both enforce this pattern. The question for your next audit is whether your backup vault can be reached from a web server at all.
+
+Illustrative flow, figures indicative.
+
+#Microsegmentation #Ransomware #ZeroTrust #Cybersecurity #CISO #Akamai #VMware

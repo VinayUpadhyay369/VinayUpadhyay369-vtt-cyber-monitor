@@ -1,0 +1,11 @@
+🎬 30 seconds: what actually happens to a Teams call at a branch.
+
+Before: every packet hairpins from the branch, over MPLS, into the HQ data center, then out to Microsoft 365. 78 ms of avoidable latency and you pay MPLS rates for the privilege.
+
+After: Cisco SD-WAN steers by application, sends Teams straight to the nearest SASE PoP (Palo Alto Prisma Access) for inspection, and moves the session to 5G the moment broadband browns out.
+
+The design question is not "SD-WAN or SASE". It is where inspection happens, and how fast the path changes when a link degrades.
+
+Illustrative flow, figures indicative. What does your branch Teams path look like today?
+
+#SDWAN #SASE #Networking #CCDE #Cisco #PaloAlto #GCC

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "updated_utc": "2026-12-10T06:44:13Z",
+  "entries": [
+    {
+      "post_id": "6b192322d0d0d7b611653617",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "mode": "shareNow",
+      "lane": "product_release",
+      "topic": "🚀 Most enterprises spend $1M+ on GPU clusters yet run LLM inference completely blind.",
+      "url": "https://redhat.com/en/blog/full-inference-stack-observability-now-ga-red-hat-ai-36-monitor-llm-inference-latency-and-gpu-utilization-production",
+      "urls": [
+        "https://redhat.com/en/blog/full-inference-stack-observability-now-ga-red-hat-ai-36-monitor-llm-inference-latency-and-gpu-utilization-production"
+      ],
+      "cves": [],
+      "published_at_utc": "2026-12-09T09:45:03Z",
+      "published_at_ast": "2026-12-09T12:45:03+03:00",
+      "recorded_utc": "2026-12-09T09:45:16Z"
+    },
+    {
+      "post_id": "6b19349f9ed241940f4c41fa",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "mode": "customScheduled",
+      "lane": "product_release",
+      "topic": "🚀 Most cloud breaches don't break IAM — they hijack federated OIDC roles with loose 12-hour session limits.",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls",
+      "urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls"
+      ],
+      "cves": [],
+      "published_at_utc": "2026-12-12T07:30:00Z",
+      "published_at_ast": "2026-12-12T10:30:00+03:00",
+      "recorded_utc": "2026-12-09T10:59:43Z"
+    },
+    {
+      "post_id": "6b1934a19ed241940f4c42d1",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "mode": "customScheduled",
+      "lane": "netsec_comparator",
+      "topic": "⚡ Spending $10M on GPUs only to starve them on a congested 400G network wastes up to 35% of training time.",
+      "url": "https://nvidia.com/en-us/networking/spectrumx",
+      "urls": [
+        "https://nvidia.com/en-us/networking/spectrumx"
+      ],
+      "cves": [],
+      "published_at_utc": "2026-12-12T15:00:00Z",
+      "published_at_ast": "2026-12-12T18:00:00+03:00",
+      "recorded_utc": "2026-12-09T10:59:45Z"
+    },
+    {
+      "post_id": "6b19b6670fc1e806a4768765",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "mode": "customScheduled",
+      "lane": "product_release",
+      "topic": "Accurate, trustworthy agents via OKF concepts and Apache Ossie models",
+      "url": "https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics",
+      "urls": [
+        "https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics"
+      ],
+      "cves": [],
+      "published_at_utc": "2026-12-10T07:30:00Z",
+      "published_at_ast": "2026-12-10T10:30:00+03:00",
+      "recorded_utc": "2026-12-09T20:13:28Z"
+    },
+    {
+      "post_id": "6b1a4a3dc0e3979f17cde536",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "mode": "customScheduled",
+      "lane": "product_release",
+      "topic": "AWS Direct Connect announces 100G expansion near Paris, France",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris",
+      "urls": [
+        "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-digitalrealty-paris"
+      ],
+      "cves": [],
+      "published_at_utc": "2026-12-11T15:30:00Z",
+      "published_at_ast": "2026-12-11T18:30:00+03:00",
+      "recorded_utc": "2026-12-10T06:44:13Z"
+    }
+  ]
+}
