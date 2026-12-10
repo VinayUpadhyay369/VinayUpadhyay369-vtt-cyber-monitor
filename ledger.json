@@ -3,7 +3,7 @@
   "last_successful_scan_utc": "2026-12-10T04:29:06Z",
   "last_published_at_utc": "2026-12-10T04:29:06Z",
   "lookback_overlap_minutes": 15,
-  "total_runs": 12,
+  "total_runs": 13,
   "published_items": [
     {
       "uid": "qatar_ncsa_b50d22d46cb973e8",
@@ -526,6 +526,19 @@
       "published_asset_id": "6b1a2aa7558bd55a6592c6e4",
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536648341674217472",
       "published_title": "CISA KEV: Meta Platforms WhatsApp Improper Input Validation Vulnerability (CVE-2026-23871)"
+    },
+    {
+      "run_utc": "2026-12-10T17:56:18Z",
+      "cutoff_utc": "2026-12-10T04:14:06Z",
+      "status": "mutex_blocked",
+      "healthy_sources": 8,
+      "fetched": 227,
+      "in_window": 40,
+      "qualifying": 16,
+      "published_post_id": null,
+      "published_asset_id": null,
+      "external_link": null,
+      "published_title": null
     }
   ]
 }
