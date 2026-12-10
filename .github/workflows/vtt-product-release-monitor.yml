@@ -77,6 +77,7 @@ jobs:
       - name: Run VTT 24/7 Tech Front Product Release Monitor
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           BUFFER_ORG_ID: '6a24471ec35a1b9f38b08a7a'
           BUFFER_CHANNEL_ID: '6adddd022f1f5ed648c718d5'
           GITHUB_REF_NAME: 'main'

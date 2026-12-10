@@ -889,6 +889,42 @@ def build_linkedin_copy(cand: ReleaseCandidate, now_ast: datetime) -> tuple[str,
     return caption, alt_text, first_comment
 
 
+
+def _gemini_release_copy(cand: ReleaseCandidate, oem: str, verdict: str) -> tuple[str, str] | None:
+    """Optional Gemini Flash call for release-specific WHAT VALUE IT ADDS + VINAY'S TAKE. Returns None on any error."""
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        return None
+    prompt = (
+        f"You are Vinay Upadhyay, a Principal Network/Security Architect. Write two crisp lines for an executive LinkedIn infographic.\n"
+        f"OEM: {oem} | Domain: {cand.domain} | Verdict: {verdict}\n"
+        f"Release: {cand.title}\nSummary: {cand.summary[:400]}\n"
+        f"Return ONLY valid JSON with two keys:\n"
+        f"1. \"value\": max 76 chars, concrete architectural/operational value this release adds (no hype, no emojis).\n"
+        f"2. \"take\": max 95 chars, Vinay's sharp architectural take starting with '{oem}: ' (no emojis)."
+    )
+    body = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.3, "maxOutputTokens": 180, "responseMimeType": "application/json"},
+    }).encode("utf-8")
+    url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent"
+    req = urllib.request.Request(url, data=body, method="POST", headers={
+        "Content-Type": "application/json",
+        "x-goog-api-key": key,
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=12) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        txt = data["candidates"][0]["content"]["parts"][0]["text"]
+        obj = json.loads(txt)
+        val = clean_text(str(obj.get("value") or ""))[:78]
+        take = clean_text(str(obj.get("take") or ""))[:98]
+        if len(val) >= 20 and len(take) >= 20:
+            return val, take
+    except Exception:
+        return None
+    return None
+
 def _what_text(cand: ReleaseCandidate) -> str:
     """Factual one-liner: summary minus 'Today, X announced' boilerplate; title if summary is rhetorical."""
     t = clean_text(cand.summary)
@@ -927,6 +963,9 @@ def build_formatp_payload(cand: ReleaseCandidate, now_ast: datetime, short: bool
            "MIGRATE NOW": ("Plan the migration now: legacy path is on the clock.", "migrate now - the legacy path is on the clock."),
            }.get(verdict, ("Track it: benchmark before any commitment.", "worth watching - benchmark before you commit."))
     take = f"{oem}: {act[1]}"
+    gem = _gemini_release_copy(cand, oem, verdict)
+    if gem:
+        value, take = gem
     return {
         "headline": head,
         "subtitle": trim_word_boundary(cand.domain.replace(",", " ·"), 40, suffix=""),
