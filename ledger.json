@@ -3,7 +3,7 @@
   "last_successful_scan_utc": "2026-12-10T04:29:06Z",
   "last_published_at_utc": "2026-12-10T04:29:06Z",
   "lookback_overlap_minutes": 15,
-  "total_runs": 13,
+  "total_runs": 14,
   "published_items": [
     {
       "uid": "qatar_ncsa_b50d22d46cb973e8",
@@ -535,6 +535,19 @@
       "fetched": 227,
       "in_window": 40,
       "qualifying": 16,
+      "published_post_id": null,
+      "published_asset_id": null,
+      "external_link": null,
+      "published_title": null
+    },
+    {
+      "run_utc": "2026-12-10T20:03:49Z",
+      "cutoff_utc": "2026-12-10T04:14:06Z",
+      "status": "mutex_blocked",
+      "healthy_sources": 8,
+      "fetched": 227,
+      "in_window": 62,
+      "qualifying": 22,
       "published_post_id": null,
       "published_asset_id": null,
       "external_link": null,
