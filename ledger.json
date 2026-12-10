@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_successful_scan_utc": "2026-12-10T02:45:26Z",
-  "last_published_at_utc": "2026-12-10T02:45:26Z",
+  "last_successful_scan_utc": "2026-12-10T04:29:06Z",
+  "last_published_at_utc": "2026-12-10T04:29:06Z",
   "lookback_overlap_minutes": 15,
-  "total_runs": 11,
+  "total_runs": 12,
   "published_items": [
     {
       "uid": "qatar_ncsa_b50d22d46cb973e8",
@@ -117,6 +117,37 @@
       "sent_at": "2026-12-10T02:46:11.628Z",
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536622262792241152",
       "published_at_utc": "2026-12-10T02:45:26Z"
+    },
+    {
+      "uid": "cisa_kev_2ffaae2a6002c20d",
+      "source": "CISA KEV",
+      "domain": "endpoint_enterprise_app",
+      "title": "CISA KEV: Meta Platforms WhatsApp Improper Input Validation Vulnerability (CVE-2026-23871)",
+      "url": "https://www.whatsapp.com/security/advisories/2026",
+      "cves": [
+        "CVE-2026-23871"
+      ],
+      "score": 98,
+      "score_breakdown": {
+        "evidence": 30,
+        "operational_impact": 24,
+        "leadership_relevance": 20,
+        "recency": 14,
+        "practical_value": 10,
+        "penalty": 0
+      },
+      "claimed_utc": "2026-12-10T04:29:06Z",
+      "claimed_ast": "2026-12-10 07:29 AST",
+      "image_path": "published_assets/2026-12-10/20261210_042906_cisa-kev-meta-platforms-whatsapp-improper-input.png",
+      "image_url": "https://raw.githubusercontent.com/VinayUpadhyay369/VinayUpadhyay369-vtt-cyber-monitor/main/published_assets/2026-12-10/20261210_042906_cisa-kev-meta-platforms-whatsapp-improper-input.png",
+      "status": "sent",
+      "buffer_post_id": "6b1a2aa7daef79825d7a7e14",
+      "buffer_asset_id": "6b1a2aa7558bd55a6592c6e4",
+      "buffer_mode": "shareNow",
+      "delivery_status": "sent",
+      "sent_at": "2026-12-10T04:29:49.360Z",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536648341674217472",
+      "published_at_utc": "2026-12-10T04:29:06Z"
     }
   ],
   "seen_uids": {
@@ -321,12 +352,12 @@
     "securityweek_70faef946c1610cd": "2026-12-09T13:30:50Z",
     "the_hacker_news_e25521ef14b32967": "2026-12-09T13:30:50Z",
     "the_hacker_news_c39e3c36eee64a84": "2026-12-09T13:30:50Z",
-    "cisa_kev_e825787871b57ffc": "2026-12-10T02:45:26Z",
-    "cisa_kev_5b074965d3545db5": "2026-12-10T02:45:26Z",
-    "cisa_kev_dc5de7d82b146591": "2026-12-10T02:45:26Z",
-    "cisa_kev_2ffaae2a6002c20d": "2026-12-10T02:45:26Z",
-    "cisa_kev_28864087e68bb0b7": "2026-12-10T02:45:26Z",
-    "cisa_kev_7f3be15d9dbe00b3": "2026-12-10T02:45:26Z",
+    "cisa_kev_e825787871b57ffc": "2026-12-10T04:29:06Z",
+    "cisa_kev_5b074965d3545db5": "2026-12-10T04:29:06Z",
+    "cisa_kev_dc5de7d82b146591": "2026-12-10T04:29:06Z",
+    "cisa_kev_2ffaae2a6002c20d": "2026-12-10T04:29:06Z",
+    "cisa_kev_28864087e68bb0b7": "2026-12-10T04:29:06Z",
+    "cisa_kev_7f3be15d9dbe00b3": "2026-12-10T04:29:06Z",
     "cisco_psirt_ad7354b9de28bde0": "2026-12-10T02:45:26Z",
     "microsoft_msrc_8db9dc18429e0664": "2026-12-10T02:45:26Z",
     "microsoft_msrc_58a785cf38b523bf": "2026-12-10T02:45:26Z",
@@ -482,6 +513,19 @@
       "published_asset_id": "6b1a125d759d4e615c70aef1",
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536622262792241152",
       "published_title": "CISA KEV: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability (CVE-2026-131530)"
+    },
+    {
+      "run_utc": "2026-12-10T04:29:06Z",
+      "cutoff_utc": "2026-12-10T02:30:26Z",
+      "status": "published",
+      "healthy_sources": 8,
+      "fetched": 227,
+      "in_window": 6,
+      "qualifying": 6,
+      "published_post_id": "6b1a2aa7daef79825d7a7e14",
+      "published_asset_id": "6b1a2aa7558bd55a6592c6e4",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536648341674217472",
+      "published_title": "CISA KEV: Meta Platforms WhatsApp Improper Input Validation Vulnerability (CVE-2026-23871)"
     }
   ]
 }
