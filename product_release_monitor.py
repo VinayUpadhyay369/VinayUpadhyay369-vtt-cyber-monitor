@@ -1178,7 +1178,12 @@ def run_monitor(args: argparse.Namespace) -> dict[str, Any]:
         deferred_to_slot = False
 
         planned_moves = []
-        if use_slots:
+        if cand.score >= 95 and args.mode == 'shareNow':
+            effective_mode = 'shareNow'
+            effective_due_at = None
+            deferred_to_slot = False
+            print(f'[ON-THE-SPOT] [{cand.score}/100 >=95] Publishing immediately (shareNow): {cand.title[:55]}')
+        elif use_slots:
             plan = release_slots.plan_release_slot(now_utc, sched_live)
             if plan["slot"] is None:
                 print(f"[SLOTS] No free slot within horizon for {cand.title[:50]}; retry next cycle")
