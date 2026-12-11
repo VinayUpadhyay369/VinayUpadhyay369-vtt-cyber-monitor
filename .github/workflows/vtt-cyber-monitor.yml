@@ -25,7 +25,7 @@ on:
       min_score:
         description: 'Minimum VTT rubric score threshold (0-100)'
         required: false
-        default: '90'
+        default: '95'
         type: string
       initial_lookback_hours:
         description: 'Lookback hours if ledger.json has no previous cutoff yet'
@@ -84,7 +84,7 @@ jobs:
           PUBLISH_MODE: ${{ inputs.publish_mode || 'shareNow' }}
           PUBLISH_LANE: 'cyber_intel'
           DRY_RUN: ${{ inputs.dry_run || false }}
-          MIN_SCORE: ${{ inputs.min_score || '90' }}
+          MIN_SCORE: ${{ inputs.min_score || '95' }}
           INITIAL_LOOKBACK_HOURS: ${{ inputs.initial_lookback_hours || '48' }}
         run: |
           ARGS="--mode ${PUBLISH_MODE} --lane ${PUBLISH_LANE} --min-score ${MIN_SCORE} --initial-lookback-hours ${INITIAL_LOOKBACK_HOURS}"

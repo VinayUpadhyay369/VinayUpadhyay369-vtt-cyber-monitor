@@ -87,7 +87,7 @@ STORED_LANES = frozenset(
     }
 )
 COMPANY_LANE_DAILY_CAPS: dict[str, int] = {
-    LANE_CYBER_INTEL: 2,
+    LANE_CYBER_INTEL: 4,
     LANE_PRODUCT_RELEASE: 2,
     LANE_NETSEC_COMPARATOR: 2,
 }
