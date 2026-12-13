@@ -2,7 +2,7 @@
   "schema_version": 2,
   "last_successful_scan_utc": null,
   "last_published_at_utc": "2026-12-10T06:43:58Z",
-  "total_runs": 11,
+  "total_runs": 12,
   "seen_uids": {
     "d1ba1c5d0f556b4cfd84": "2026-12-10T06:43:58Z",
     "907e98426107f32f674e": "2026-12-10T06:43:58Z",
@@ -245,17 +245,17 @@
     "bc3cda815a1794aecd9d": "2026-12-13T19:34:43Z",
     "9a18899c96e65e58c5ae": "2026-12-13T04:32:57Z",
     "d0630d82547725d8f950": "2026-12-13T04:32:57Z",
-    "4649befc5ab64ae3498f": "2026-12-13T19:34:43Z",
+    "4649befc5ab64ae3498f": "2026-12-13T21:45:25Z",
     "12b2dda35683bc703868": "2026-12-13T19:34:43Z",
-    "d95bc4bc3fd133ecc76d": "2026-12-13T19:34:43Z",
+    "d95bc4bc3fd133ecc76d": "2026-12-13T21:45:25Z",
     "bfdc5eb0e4e8a0d16616": "2026-12-13T19:34:43Z",
     "8f8b600ffadd2f38ee67": "2026-12-13T02:24:24Z",
     "7ea8210bc8496128d5e2": "2026-12-12T11:12:01Z",
     "efd12b5674d2faf9e718": "2026-12-13T04:32:57Z",
-    "e42fed6f56839bee51ed": "2026-12-13T19:34:43Z",
-    "96b59dd16b965004d018": "2026-12-13T19:34:43Z",
+    "e42fed6f56839bee51ed": "2026-12-13T21:45:25Z",
+    "96b59dd16b965004d018": "2026-12-13T21:45:25Z",
     "6aca7118e23965e46ee8": "2026-12-13T04:32:57Z",
-    "c353b209480a43220801": "2026-12-13T19:34:43Z"
+    "c353b209480a43220801": "2026-12-13T21:45:25Z"
   },
   "published_items": [
     {
@@ -439,6 +439,15 @@
     {
       "run_utc": "2026-12-13T19:34:43Z",
       "run_ast": "2026-12-13 10:34 PM AST",
+      "status": "all_duplicates",
+      "healthy_sources": 35,
+      "qualifying": 1,
+      "released_count": 0,
+      "published_titles": []
+    },
+    {
+      "run_utc": "2026-12-13T21:45:25Z",
+      "run_ast": "2026-12-14 12:45 AM AST",
       "status": "all_duplicates",
       "healthy_sources": 35,
       "qualifying": 1,
