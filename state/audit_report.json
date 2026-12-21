@@ -1,90 +1,183 @@
 {
-  "generated_utc": "2026-12-08T13:46:38Z",
-  "generated_ast": "2026-12-08T16:46:38+03:00",
-  "skills_dir": "/home/antigravity/.gemini/skills",
-  "repo_dir": "/home/antigravity/vtt-command-center",
+  "generated_utc": "2026-12-21T17:52:39Z",
+  "generated_ast": "2026-12-21T20:52:39+03:00",
+  "skills_dir": null,
+  "repo_dir": ".",
   "skills_audit": {
-    "skipped": false,
-    "skills_dir": "/home/antigravity/.gemini/skills"
+    "skipped": true,
+    "reason": "--skills-dir not provided or absent"
   },
   "checked_live_buffer": true,
   "strict_first_comment": false,
-  "overall_status": "CLEAN",
-  "drift_issues": [],
-  "findings": [],
-  "warnings": [
+  "overall_status": "VIOLATIONS_FOUND",
+  "drift_issues": [
     {
-      "check": "live_buffer",
-      "severity": "WARNING",
-      "target": "buffer:personal:6b17ed610c74e2fb784a5c47",
-      "line": null,
-      "message": "Scheduled post 6b17ed610c74e2fb784a5c47 (personal) is missing native metadata.linkedin.firstComment.",
-      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+      "id": "F12-001",
+      "check": "legacy_slots",
+      "severity": "CRITICAL",
+      "target": "release_slots.py",
+      "line": 3,
+      "message": "Active legacy Personal slot reference '14:30' detected (Option B requires 08:30/12:30/16:30/20:30 AST).",
+      "remediation": "Migrate legacy 14:30 -> 16:30 AST and 19:00 -> 20:30 AST."
     },
     {
-      "check": "live_buffer",
-      "severity": "WARNING",
-      "target": "buffer:personal:6b17e9758d4c04cb21f2fbb4",
+      "id": "F12-002",
+      "check": "publisher_locks",
+      "severity": "CRITICAL",
+      "target": "command_center/compliance/master_ledger.py",
       "line": null,
-      "message": "Scheduled post 6b17e9758d4c04cb21f2fbb4 (personal) is missing native metadata.linkedin.firstComment.",
-      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+      "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+      "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
     },
     {
-      "check": "live_buffer",
-      "severity": "WARNING",
-      "target": "buffer:personal:6b17e9762ad9763be7397ae9",
+      "id": "F12-003",
+      "check": "publisher_locks",
+      "severity": "CRITICAL",
+      "target": "scripts/master_ledger.py",
       "line": null,
-      "message": "Scheduled post 6b17e9762ad9763be7397ae9 (personal) is missing native metadata.linkedin.firstComment.",
-      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+      "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+      "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
     },
     {
-      "check": "live_buffer",
-      "severity": "WARNING",
-      "target": "buffer:personal:6b17e9788962363c2506360c",
+      "id": "F12-004",
+      "check": "publisher_locks",
+      "severity": "CRITICAL",
+      "target": "scripts/publish_video_post.py",
       "line": null,
-      "message": "Scheduled post 6b17e9788962363c2506360c (personal) is missing native metadata.linkedin.firstComment.",
-      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+      "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+      "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
     },
     {
-      "check": "live_buffer",
-      "severity": "WARNING",
-      "target": "buffer:personal:6b17e9798962363c250638a6",
+      "id": "F12-005",
+      "check": "publisher_locks",
+      "severity": "CRITICAL",
+      "target": "scripts/run_netsec_comparator.py",
       "line": null,
-      "message": "Scheduled post 6b17e9798962363c250638a6 (personal) is missing native metadata.linkedin.firstComment.",
-      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+      "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+      "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
     },
     {
-      "check": "live_buffer",
-      "severity": "WARNING",
-      "target": "buffer:personal:6b17e97b8962363c25063c19",
+      "id": "F12-006",
+      "check": "publisher_locks",
+      "severity": "CRITICAL",
+      "target": "scripts/run_tech_learning_0230.py",
       "line": null,
-      "message": "Scheduled post 6b17e97b8962363c25063c19 (personal) is missing native metadata.linkedin.firstComment.",
-      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+      "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+      "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
+    },
+    {
+      "id": "F12-007",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:company:6b296610bed1ad5fc9f6ef8f",
+      "line": null,
+      "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
+      "remediation": "Review and either promote via locked publisher or delete orphan draft."
+    },
+    {
+      "id": "F12-008",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:company:6b29660aa56bea5a802ddb15",
+      "line": null,
+      "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
+      "remediation": "Review and either promote via locked publisher or delete orphan draft."
     }
   ],
-  "checks_passed": 9,
+  "findings": [
+    {
+      "id": "F12-001",
+      "check": "legacy_slots",
+      "severity": "CRITICAL",
+      "target": "release_slots.py",
+      "line": 3,
+      "message": "Active legacy Personal slot reference '14:30' detected (Option B requires 08:30/12:30/16:30/20:30 AST).",
+      "remediation": "Migrate legacy 14:30 -> 16:30 AST and 19:00 -> 20:30 AST."
+    },
+    {
+      "id": "F12-002",
+      "check": "publisher_locks",
+      "severity": "CRITICAL",
+      "target": "command_center/compliance/master_ledger.py",
+      "line": null,
+      "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+      "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
+    },
+    {
+      "id": "F12-003",
+      "check": "publisher_locks",
+      "severity": "CRITICAL",
+      "target": "scripts/master_ledger.py",
+      "line": null,
+      "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+      "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
+    },
+    {
+      "id": "F12-004",
+      "check": "publisher_locks",
+      "severity": "CRITICAL",
+      "target": "scripts/publish_video_post.py",
+      "line": null,
+      "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+      "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
+    },
+    {
+      "id": "F12-005",
+      "check": "publisher_locks",
+      "severity": "CRITICAL",
+      "target": "scripts/run_netsec_comparator.py",
+      "line": null,
+      "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+      "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
+    },
+    {
+      "id": "F12-006",
+      "check": "publisher_locks",
+      "severity": "CRITICAL",
+      "target": "scripts/run_tech_learning_0230.py",
+      "line": null,
+      "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+      "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
+    },
+    {
+      "id": "F12-007",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:company:6b296610bed1ad5fc9f6ef8f",
+      "line": null,
+      "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
+      "remediation": "Review and either promote via locked publisher or delete orphan draft."
+    },
+    {
+      "id": "F12-008",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:company:6b29660aa56bea5a802ddb15",
+      "line": null,
+      "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
+      "remediation": "Review and either promote via locked publisher or delete orphan draft."
+    }
+  ],
+  "warnings": [],
+  "checks_passed": 6,
   "checks_total": 9,
-  "lock_compliance_pct": 100.0,
+  "lock_compliance_pct": 44.4,
   "security_checks": {
     "secret_leak_scan": "PASS",
-    "files_scanned": 86,
+    "files_scanned": 57,
     "leaks_found": 0
   },
   "live_buffer": {
     "checked": true,
-    "personal_scheduled": 13,
+    "personal_scheduled": 10,
     "personal_drafts": 0,
-    "company_scheduled": 10,
-    "company_drafts": 0,
-    "missing_first_comment_ids": [
-      "6b17ed610c74e2fb784a5c47",
-      "6b17e9758d4c04cb21f2fbb4",
-      "6b17e9762ad9763be7397ae9",
-      "6b17e9788962363c2506360c",
-      "6b17e9798962363c250638a6",
-      "6b17e97b8962363c25063c19"
+    "company_scheduled": 1,
+    "company_drafts": 2,
+    "missing_first_comment_ids": [],
+    "orphan_draft_ids": [
+      "6b296610bed1ad5fc9f6ef8f",
+      "6b29660aa56bea5a802ddb15"
     ],
-    "orphan_draft_ids": [],
     "slot_drift_ids": [],
     "markdown_violation_ids": []
   },
@@ -94,25 +187,31 @@
       "issues": 0
     },
     "legacy_slots": {
-      "status": "PASS",
-      "issues": 0
+      "status": "FAIL",
+      "issues": 1
     },
     "benchmark_reference": {
       "status": "PASS",
-      "checked": 2,
+      "checked": 0,
       "issues": 0
     },
     "logo_sha256": {
       "status": "PASS",
-      "checked": 7,
+      "checked": 1,
       "issues": 0
     },
     "publisher_locks": {
-      "status": "PASS",
-      "total_publishers": 11,
-      "locked_publishers": 11,
-      "lock_compliance_pct": 100.0,
-      "unlocked": []
+      "status": "FAIL",
+      "total_publishers": 9,
+      "locked_publishers": 4,
+      "lock_compliance_pct": 44.4,
+      "unlocked": [
+        "command_center/compliance/master_ledger.py",
+        "scripts/master_ledger.py",
+        "scripts/publish_video_post.py",
+        "scripts/run_netsec_comparator.py",
+        "scripts/run_tech_learning_0230.py"
+      ]
     },
     "free_plan_cap": {
       "status": "PASS",
@@ -122,18 +221,18 @@
       "status": "PASS",
       "skipped": false,
       "workflows_checked": 4,
-      "sync_pairs_checked": 8,
+      "sync_pairs_checked": 0,
       "issues": 0
     },
     "secret_literals": {
       "status": "PASS",
-      "files_scanned": 86,
+      "files_scanned": 57,
       "leaks_found": 0
     },
     "live_buffer": {
-      "status": "PASS",
-      "issues": 0,
-      "missing_first_comment_count": 6
+      "status": "FAIL",
+      "issues": 2,
+      "missing_first_comment_count": 0
     }
   }
 }

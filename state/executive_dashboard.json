@@ -1,35 +1,45 @@
 {
-  "generated_utc": "2026-12-08T13:46:43Z",
-  "generated_ast": "2026-12-08T16:46:43+03:00",
-  "overall_status": "WARNING",
+  "generated_utc": "2026-12-21T17:52:40Z",
+  "generated_ast": "2026-12-21T20:52:40+03:00",
+  "overall_status": "CRITICAL",
   "runway": {
-    "generated_utc": "2026-12-08T13:18:31Z",
-    "generated_ast": "2026-12-08T16:18:31+03:00",
+    "generated_utc": "2026-12-21T17:52:37Z",
+    "generated_ast": "2026-12-21T20:52:37+03:00",
     "sla_floor_hours": 48,
     "sla_target_hours": 72,
     "org_scheduled_limit": 5000,
-    "overall_status": "WARNING",
+    "overall_status": "CRITICAL",
     "channels": {
       "personal": {
         "channel_id": "6a244779c687a22dd469cdc4",
-        "scheduled_count": 14,
+        "scheduled_count": 10,
         "draft_count": 0,
         "error_count": 0,
-        "runway_hours": 76.1,
-        "max_scheduled_horizon_hours": 76.2,
-        "sla_48h_ok": true,
-        "sla_72h_ok": true,
-        "missing_slots_48h": [],
-        "missing_slots_72h": [],
-        "slot_drifts": [],
-        "missing_first_comment_ids": [
-          "6b17ed610c74e2fb784a5c47",
-          "6b17e9758d4c04cb21f2fbb4",
-          "6b17e9762ad9763be7397ae9",
-          "6b17e9788962363c2506360c",
-          "6b17e9798962363c250638a6",
-          "6b17e97b8962363c25063c19"
+        "runway_hours": 11.6,
+        "max_scheduled_horizon_hours": 227.6,
+        "sla_48h_ok": false,
+        "sla_72h_ok": false,
+        "missing_slots_48h": [
+          "2026-12-22T12:30:00+03:00",
+          "2026-12-22T16:30:00+03:00",
+          "2026-12-22T20:30:00+03:00",
+          "2026-12-23T12:30:00+03:00",
+          "2026-12-23T16:30:00+03:00",
+          "2026-12-23T20:30:00+03:00"
         ],
+        "missing_slots_72h": [
+          "2026-12-22T12:30:00+03:00",
+          "2026-12-22T16:30:00+03:00",
+          "2026-12-22T20:30:00+03:00",
+          "2026-12-23T12:30:00+03:00",
+          "2026-12-23T16:30:00+03:00",
+          "2026-12-23T20:30:00+03:00",
+          "2026-12-24T12:30:00+03:00",
+          "2026-12-24T16:30:00+03:00",
+          "2026-12-24T20:30:00+03:00"
+        ],
+        "slot_drifts": [],
+        "missing_first_comment_ids": [],
         "orphan_drafts": [],
         "channel_health": {
           "name": "vinayupadhyay",
@@ -41,109 +51,47 @@
       },
       "company": {
         "channel_id": "6adddd022f1f5ed648c718d5",
-        "scheduled_count": 10,
-        "draft_count": 0,
+        "scheduled_count": 1,
+        "draft_count": 2,
         "error_count": 0,
-        "runway_hours": 73.6,
-        "max_scheduled_horizon_hours": 73.2,
-        "sla_48h_ok": true,
-        "sla_72h_ok": true,
-        "missing_slots_48h": [],
-        "missing_slots_72h": [],
-        "slot_drifts": [
+        "runway_hours": 13.6,
+        "max_scheduled_horizon_hours": 13.6,
+        "sla_48h_ok": false,
+        "sla_72h_ok": false,
+        "missing_slots_48h": [
+          "2026-12-22T18:00:00+03:00",
+          "2026-12-23T10:30:00+03:00",
+          "2026-12-23T18:00:00+03:00"
+        ],
+        "missing_slots_72h": [
+          "2026-12-22T18:00:00+03:00",
+          "2026-12-23T10:30:00+03:00",
+          "2026-12-23T18:00:00+03:00",
+          "2026-12-24T10:30:00+03:00",
+          "2026-12-24T18:00:00+03:00"
+        ],
+        "slot_drifts": [],
+        "missing_first_comment_ids": [],
+        "orphan_drafts": [
           {
-            "post_id": "6b15b34ad2f760b733992148",
-            "due_at_ast": "2026-12-08T17:30:00+03:00",
-            "expected_slot_ast": "2026-12-08T18:00:00+03:00",
-            "delta_minutes": -30,
-            "legacy_match": "off_slot_drift",
-            "pillar": "netsec_comparator",
-            "reason": "Scheduled 30m off nominal slot 18:00 AST"
+            "post_id": "6b296610bed1ad5fc9f6ef8f",
+            "created_at": "2026-12-21T17:46:56.661Z",
+            "due_at": null,
+            "asset_count": 1,
+            "char_count": 1218,
+            "headline": "⚠️ 𝗪𝗲𝗹𝗹𝗦𝗸𝘆 𝗼𝗻𝗹𝗶𝗻𝗲: business recovery unconfirmed.",
+            "reason": "Unscheduled draft sitting in Buffer"
           },
           {
-            "post_id": "6b15bb271c3199c0f2c894b0",
-            "due_at_ast": "2026-12-08T23:30:00+03:00",
-            "expected_slot_ast": "2026-12-08T18:00:00+03:00",
-            "delta_minutes": 330,
-            "legacy_match": "off_slot_drift",
-            "pillar": "netsec_comparator",
-            "reason": "Scheduled 330m off nominal slot 18:00 AST"
-          },
-          {
-            "post_id": "6b15bb290b3f568c37d66c19",
-            "due_at_ast": "2026-12-09T09:30:00+03:00",
-            "expected_slot_ast": "2026-12-09T10:30:00+03:00",
-            "delta_minutes": -60,
-            "legacy_match": "off_slot_drift",
-            "pillar": "netsec_comparator",
-            "reason": "Scheduled 60m off nominal slot 10:30 AST"
-          },
-          {
-            "post_id": "6b15bb2bd2f760b7339d4408",
-            "due_at_ast": "2026-12-09T17:30:00+03:00",
-            "expected_slot_ast": "2026-12-09T18:00:00+03:00",
-            "delta_minutes": -30,
-            "legacy_match": "off_slot_drift",
-            "pillar": "netsec_comparator",
-            "reason": "Scheduled 30m off nominal slot 18:00 AST"
-          },
-          {
-            "post_id": "6b15bb2c1c3199c0f2c89621",
-            "due_at_ast": "2026-12-09T23:30:00+03:00",
-            "expected_slot_ast": "2026-12-09T18:00:00+03:00",
-            "delta_minutes": 330,
-            "legacy_match": "off_slot_drift",
-            "pillar": "netsec_comparator",
-            "reason": "Scheduled 330m off nominal slot 18:00 AST"
-          },
-          {
-            "post_id": "6b1674d172c41cb275c868ee",
-            "due_at_ast": "2026-12-10T09:30:00+03:00",
-            "expected_slot_ast": "2026-12-10T10:30:00+03:00",
-            "delta_minutes": -60,
-            "legacy_match": "off_slot_drift",
-            "pillar": "netsec_comparator",
-            "reason": "Scheduled 60m off nominal slot 10:30 AST"
-          },
-          {
-            "post_id": "6b1674d39fd0bff1fc84e546",
-            "due_at_ast": "2026-12-10T17:30:00+03:00",
-            "expected_slot_ast": "2026-12-10T18:00:00+03:00",
-            "delta_minutes": -30,
-            "legacy_match": "off_slot_drift",
-            "pillar": "netsec_comparator",
-            "reason": "Scheduled 30m off nominal slot 18:00 AST"
-          },
-          {
-            "post_id": "6b17d6604f35e057210bc139",
-            "due_at_ast": "2026-12-10T23:30:00+03:00",
-            "expected_slot_ast": "2026-12-10T18:00:00+03:00",
-            "delta_minutes": 330,
-            "legacy_match": "off_slot_drift",
-            "pillar": "netsec_comparator",
-            "reason": "Scheduled 330m off nominal slot 18:00 AST"
-          },
-          {
-            "post_id": "6b17d6624f35e057210bc2eb",
-            "due_at_ast": "2026-12-11T09:30:00+03:00",
-            "expected_slot_ast": "2026-12-11T10:30:00+03:00",
-            "delta_minutes": -60,
-            "legacy_match": "off_slot_drift",
-            "pillar": "netsec_comparator",
-            "reason": "Scheduled 60m off nominal slot 10:30 AST"
-          },
-          {
-            "post_id": "6b17d663bd0c3ba47c0f11b6",
-            "due_at_ast": "2026-12-11T17:30:00+03:00",
-            "expected_slot_ast": "2026-12-11T18:00:00+03:00",
-            "delta_minutes": -30,
-            "legacy_match": "off_slot_drift",
-            "pillar": "netsec_comparator",
-            "reason": "Scheduled 30m off nominal slot 18:00 AST"
+            "post_id": "6b29660aa56bea5a802ddb15",
+            "created_at": "2026-12-21T17:46:50.529Z",
+            "due_at": null,
+            "asset_count": 1,
+            "char_count": 1226,
+            "headline": "⚠️ 𝗚𝗶𝗳𝘁 𝗰𝗮𝗿𝗱𝘀: plan past New Year.",
+            "reason": "Unscheduled draft sitting in Buffer"
           }
         ],
-        "missing_first_comment_ids": [],
-        "orphan_drafts": [],
         "channel_health": {
           "name": "vinaytakeontech",
           "timezone": "Asia/Qatar",
@@ -151,212 +99,303 @@
           "isLocked": false,
           "isQueuePaused": false
         },
-        "share_now_today_count": 3,
-        "last_share_now_utc": "2026-12-08T12:19:19Z",
-        "share_now_cooldown_ok": false
+        "share_now_today_count": 0,
+        "last_share_now_utc": null,
+        "share_now_cooldown_ok": true,
+        "comparator_blackout_active": false
       }
     },
     "dispatch_orders": [
       {
-        "priority": "P2",
-        "action": "attach_first_comment",
-        "target_skill": "vtt-linkedin-golden-hour-agent",
+        "priority": "P0",
+        "action": "produce_and_schedule",
+        "target_skill": "vtt-personal-ccde-cyber-decks",
         "channel": "personal",
-        "slot_ast": "2026-12-08T16:18:31+03:00",
-        "pillar": "first_comment_enrichment",
-        "reason": "6 scheduled personal post(s) missing native LinkedIn firstComment"
+        "slot_ast": "2026-12-22T12:30:00+03:00",
+        "pillar": "cybersecurity_knowledge",
+        "reason": "Missing personal slot inside 48h SLA floor"
+      },
+      {
+        "priority": "P0",
+        "action": "produce_and_schedule",
+        "target_skill": "vtt-personal-daily-tech-learning",
+        "channel": "personal",
+        "slot_ast": "2026-12-22T16:30:00+03:00",
+        "pillar": "daily_tech_learning",
+        "reason": "Missing personal slot inside 48h SLA floor"
+      },
+      {
+        "priority": "P0",
+        "action": "produce_and_schedule",
+        "target_skill": "netsec-linkedin-comparator",
+        "channel": "company",
+        "slot_ast": "2026-12-22T18:00:00+03:00",
+        "pillar": "netsec_comparator",
+        "reason": "Missing company slot inside 48h SLA floor"
+      },
+      {
+        "priority": "P0",
+        "action": "produce_and_schedule",
+        "target_skill": "vtt-personal-ccde-cyber-decks",
+        "channel": "personal",
+        "slot_ast": "2026-12-22T20:30:00+03:00",
+        "pillar": "ccde_architecture",
+        "reason": "Missing personal slot inside 48h SLA floor"
+      },
+      {
+        "priority": "P0",
+        "action": "produce_and_schedule",
+        "target_skill": "netsec-linkedin-comparator",
+        "channel": "company",
+        "slot_ast": "2026-12-23T10:30:00+03:00",
+        "pillar": "netsec_comparator",
+        "reason": "Missing company slot inside 48h SLA floor"
+      },
+      {
+        "priority": "P0",
+        "action": "produce_and_schedule",
+        "target_skill": "vtt-personal-ccde-cyber-decks",
+        "channel": "personal",
+        "slot_ast": "2026-12-23T12:30:00+03:00",
+        "pillar": "cybersecurity_knowledge",
+        "reason": "Missing personal slot inside 48h SLA floor"
+      },
+      {
+        "priority": "P0",
+        "action": "produce_and_schedule",
+        "target_skill": "vtt-personal-daily-tech-learning",
+        "channel": "personal",
+        "slot_ast": "2026-12-23T16:30:00+03:00",
+        "pillar": "daily_tech_learning",
+        "reason": "Missing personal slot inside 48h SLA floor"
+      },
+      {
+        "priority": "P0",
+        "action": "produce_and_schedule",
+        "target_skill": "netsec-linkedin-comparator",
+        "channel": "company",
+        "slot_ast": "2026-12-23T18:00:00+03:00",
+        "pillar": "netsec_comparator",
+        "reason": "Missing company slot inside 48h SLA floor"
+      },
+      {
+        "priority": "P0",
+        "action": "produce_and_schedule",
+        "target_skill": "vtt-personal-ccde-cyber-decks",
+        "channel": "personal",
+        "slot_ast": "2026-12-23T20:30:00+03:00",
+        "pillar": "ccde_architecture",
+        "reason": "Missing personal slot inside 48h SLA floor"
+      },
+      {
+        "priority": "P1",
+        "action": "produce_and_schedule",
+        "target_skill": "netsec-linkedin-comparator",
+        "channel": "company",
+        "slot_ast": "2026-12-24T10:30:00+03:00",
+        "pillar": "netsec_comparator",
+        "reason": "Missing company slot inside 72h target horizon"
+      },
+      {
+        "priority": "P1",
+        "action": "produce_and_schedule",
+        "target_skill": "vtt-personal-ccde-cyber-decks",
+        "channel": "personal",
+        "slot_ast": "2026-12-24T12:30:00+03:00",
+        "pillar": "cybersecurity_knowledge",
+        "reason": "Missing personal slot inside 72h target horizon"
+      },
+      {
+        "priority": "P1",
+        "action": "produce_and_schedule",
+        "target_skill": "vtt-personal-daily-tech-learning",
+        "channel": "personal",
+        "slot_ast": "2026-12-24T16:30:00+03:00",
+        "pillar": "daily_tech_learning",
+        "reason": "Missing personal slot inside 72h target horizon"
+      },
+      {
+        "priority": "P1",
+        "action": "produce_and_schedule",
+        "target_skill": "netsec-linkedin-comparator",
+        "channel": "company",
+        "slot_ast": "2026-12-24T18:00:00+03:00",
+        "pillar": "netsec_comparator",
+        "reason": "Missing company slot inside 72h target horizon"
+      },
+      {
+        "priority": "P1",
+        "action": "produce_and_schedule",
+        "target_skill": "vtt-personal-ccde-cyber-decks",
+        "channel": "personal",
+        "slot_ast": "2026-12-24T20:30:00+03:00",
+        "pillar": "ccde_architecture",
+        "reason": "Missing personal slot inside 72h target horizon"
       },
       {
         "priority": "P2",
-        "action": "reschedule_drift",
+        "action": "cleanup_orphan_draft",
         "target_skill": "vtt-program-manager",
         "channel": "company",
-        "slot_ast": "2026-12-08T18:00:00+03:00",
-        "pillar": "netsec_comparator",
-        "reason": "Reschedule post 6b15b34ad2f760b733992148 from 2026-12-08T17:30:00+03:00 to 2026-12-08T18:00:00+03:00 (off_slot_drift)"
+        "slot_ast": "2026-12-21T20:52:37+03:00",
+        "pillar": "queue_hygiene",
+        "reason": "Remove or resolve orphan draft 6b296610bed1ad5fc9f6ef8f: Unscheduled draft sitting in Buffer"
       },
       {
         "priority": "P2",
-        "action": "reschedule_drift",
+        "action": "cleanup_orphan_draft",
         "target_skill": "vtt-program-manager",
         "channel": "company",
-        "slot_ast": "2026-12-08T18:00:00+03:00",
-        "pillar": "netsec_comparator",
-        "reason": "Reschedule post 6b15bb271c3199c0f2c894b0 from 2026-12-08T23:30:00+03:00 to 2026-12-08T18:00:00+03:00 (off_slot_drift)"
-      },
-      {
-        "priority": "P2",
-        "action": "reschedule_drift",
-        "target_skill": "vtt-program-manager",
-        "channel": "company",
-        "slot_ast": "2026-12-09T10:30:00+03:00",
-        "pillar": "netsec_comparator",
-        "reason": "Reschedule post 6b15bb290b3f568c37d66c19 from 2026-12-09T09:30:00+03:00 to 2026-12-09T10:30:00+03:00 (off_slot_drift)"
-      },
-      {
-        "priority": "P2",
-        "action": "reschedule_drift",
-        "target_skill": "vtt-program-manager",
-        "channel": "company",
-        "slot_ast": "2026-12-09T18:00:00+03:00",
-        "pillar": "netsec_comparator",
-        "reason": "Reschedule post 6b15bb2bd2f760b7339d4408 from 2026-12-09T17:30:00+03:00 to 2026-12-09T18:00:00+03:00 (off_slot_drift)"
-      },
-      {
-        "priority": "P2",
-        "action": "reschedule_drift",
-        "target_skill": "vtt-program-manager",
-        "channel": "company",
-        "slot_ast": "2026-12-09T18:00:00+03:00",
-        "pillar": "netsec_comparator",
-        "reason": "Reschedule post 6b15bb2c1c3199c0f2c89621 from 2026-12-09T23:30:00+03:00 to 2026-12-09T18:00:00+03:00 (off_slot_drift)"
-      },
-      {
-        "priority": "P2",
-        "action": "reschedule_drift",
-        "target_skill": "vtt-program-manager",
-        "channel": "company",
-        "slot_ast": "2026-12-10T10:30:00+03:00",
-        "pillar": "netsec_comparator",
-        "reason": "Reschedule post 6b1674d172c41cb275c868ee from 2026-12-10T09:30:00+03:00 to 2026-12-10T10:30:00+03:00 (off_slot_drift)"
-      },
-      {
-        "priority": "P2",
-        "action": "reschedule_drift",
-        "target_skill": "vtt-program-manager",
-        "channel": "company",
-        "slot_ast": "2026-12-10T18:00:00+03:00",
-        "pillar": "netsec_comparator",
-        "reason": "Reschedule post 6b1674d39fd0bff1fc84e546 from 2026-12-10T17:30:00+03:00 to 2026-12-10T18:00:00+03:00 (off_slot_drift)"
-      },
-      {
-        "priority": "P2",
-        "action": "reschedule_drift",
-        "target_skill": "vtt-program-manager",
-        "channel": "company",
-        "slot_ast": "2026-12-10T18:00:00+03:00",
-        "pillar": "netsec_comparator",
-        "reason": "Reschedule post 6b17d6604f35e057210bc139 from 2026-12-10T23:30:00+03:00 to 2026-12-10T18:00:00+03:00 (off_slot_drift)"
-      },
-      {
-        "priority": "P2",
-        "action": "reschedule_drift",
-        "target_skill": "vtt-program-manager",
-        "channel": "company",
-        "slot_ast": "2026-12-11T10:30:00+03:00",
-        "pillar": "netsec_comparator",
-        "reason": "Reschedule post 6b17d6624f35e057210bc2eb from 2026-12-11T09:30:00+03:00 to 2026-12-11T10:30:00+03:00 (off_slot_drift)"
-      },
-      {
-        "priority": "P2",
-        "action": "reschedule_drift",
-        "target_skill": "vtt-program-manager",
-        "channel": "company",
-        "slot_ast": "2026-12-11T18:00:00+03:00",
-        "pillar": "netsec_comparator",
-        "reason": "Reschedule post 6b17d663bd0c3ba47c0f11b6 from 2026-12-11T17:30:00+03:00 to 2026-12-11T18:00:00+03:00 (off_slot_drift)"
+        "slot_ast": "2026-12-21T20:52:37+03:00",
+        "pillar": "queue_hygiene",
+        "reason": "Remove or resolve orphan draft 6b29660aa56bea5a802ddb15: Unscheduled draft sitting in Buffer"
       }
     ]
   },
   "dispatch_orders": [
     {
-      "priority": "P2",
-      "action": "attach_first_comment",
-      "target_skill": "vtt-linkedin-golden-hour-agent",
+      "priority": "P0",
+      "action": "produce_and_schedule",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
       "channel": "personal",
-      "slot_ast": "2026-12-08T16:18:31+03:00",
-      "pillar": "first_comment_enrichment",
-      "reason": "6 scheduled personal post(s) missing native LinkedIn firstComment"
+      "slot_ast": "2026-12-22T12:30:00+03:00",
+      "pillar": "cybersecurity_knowledge",
+      "reason": "Missing personal slot inside 48h SLA floor"
+    },
+    {
+      "priority": "P0",
+      "action": "produce_and_schedule",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "channel": "personal",
+      "slot_ast": "2026-12-22T16:30:00+03:00",
+      "pillar": "daily_tech_learning",
+      "reason": "Missing personal slot inside 48h SLA floor"
+    },
+    {
+      "priority": "P0",
+      "action": "produce_and_schedule",
+      "target_skill": "netsec-linkedin-comparator",
+      "channel": "company",
+      "slot_ast": "2026-12-22T18:00:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Missing company slot inside 48h SLA floor"
+    },
+    {
+      "priority": "P0",
+      "action": "produce_and_schedule",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "channel": "personal",
+      "slot_ast": "2026-12-22T20:30:00+03:00",
+      "pillar": "ccde_architecture",
+      "reason": "Missing personal slot inside 48h SLA floor"
+    },
+    {
+      "priority": "P0",
+      "action": "produce_and_schedule",
+      "target_skill": "netsec-linkedin-comparator",
+      "channel": "company",
+      "slot_ast": "2026-12-23T10:30:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Missing company slot inside 48h SLA floor"
+    },
+    {
+      "priority": "P0",
+      "action": "produce_and_schedule",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "channel": "personal",
+      "slot_ast": "2026-12-23T12:30:00+03:00",
+      "pillar": "cybersecurity_knowledge",
+      "reason": "Missing personal slot inside 48h SLA floor"
+    },
+    {
+      "priority": "P0",
+      "action": "produce_and_schedule",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "channel": "personal",
+      "slot_ast": "2026-12-23T16:30:00+03:00",
+      "pillar": "daily_tech_learning",
+      "reason": "Missing personal slot inside 48h SLA floor"
+    },
+    {
+      "priority": "P0",
+      "action": "produce_and_schedule",
+      "target_skill": "netsec-linkedin-comparator",
+      "channel": "company",
+      "slot_ast": "2026-12-23T18:00:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Missing company slot inside 48h SLA floor"
+    },
+    {
+      "priority": "P0",
+      "action": "produce_and_schedule",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "channel": "personal",
+      "slot_ast": "2026-12-23T20:30:00+03:00",
+      "pillar": "ccde_architecture",
+      "reason": "Missing personal slot inside 48h SLA floor"
+    },
+    {
+      "priority": "P1",
+      "action": "produce_and_schedule",
+      "target_skill": "netsec-linkedin-comparator",
+      "channel": "company",
+      "slot_ast": "2026-12-24T10:30:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Missing company slot inside 72h target horizon"
+    },
+    {
+      "priority": "P1",
+      "action": "produce_and_schedule",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "channel": "personal",
+      "slot_ast": "2026-12-24T12:30:00+03:00",
+      "pillar": "cybersecurity_knowledge",
+      "reason": "Missing personal slot inside 72h target horizon"
+    },
+    {
+      "priority": "P1",
+      "action": "produce_and_schedule",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "channel": "personal",
+      "slot_ast": "2026-12-24T16:30:00+03:00",
+      "pillar": "daily_tech_learning",
+      "reason": "Missing personal slot inside 72h target horizon"
+    },
+    {
+      "priority": "P1",
+      "action": "produce_and_schedule",
+      "target_skill": "netsec-linkedin-comparator",
+      "channel": "company",
+      "slot_ast": "2026-12-24T18:00:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Missing company slot inside 72h target horizon"
+    },
+    {
+      "priority": "P1",
+      "action": "produce_and_schedule",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "channel": "personal",
+      "slot_ast": "2026-12-24T20:30:00+03:00",
+      "pillar": "ccde_architecture",
+      "reason": "Missing personal slot inside 72h target horizon"
     },
     {
       "priority": "P2",
-      "action": "reschedule_drift",
+      "action": "cleanup_orphan_draft",
       "target_skill": "vtt-program-manager",
       "channel": "company",
-      "slot_ast": "2026-12-08T18:00:00+03:00",
-      "pillar": "netsec_comparator",
-      "reason": "Reschedule post 6b15b34ad2f760b733992148 from 2026-12-08T17:30:00+03:00 to 2026-12-08T18:00:00+03:00 (off_slot_drift)"
+      "slot_ast": "2026-12-21T20:52:37+03:00",
+      "pillar": "queue_hygiene",
+      "reason": "Remove or resolve orphan draft 6b296610bed1ad5fc9f6ef8f: Unscheduled draft sitting in Buffer"
     },
     {
       "priority": "P2",
-      "action": "reschedule_drift",
+      "action": "cleanup_orphan_draft",
       "target_skill": "vtt-program-manager",
       "channel": "company",
-      "slot_ast": "2026-12-08T18:00:00+03:00",
-      "pillar": "netsec_comparator",
-      "reason": "Reschedule post 6b15bb271c3199c0f2c894b0 from 2026-12-08T23:30:00+03:00 to 2026-12-08T18:00:00+03:00 (off_slot_drift)"
-    },
-    {
-      "priority": "P2",
-      "action": "reschedule_drift",
-      "target_skill": "vtt-program-manager",
-      "channel": "company",
-      "slot_ast": "2026-12-09T10:30:00+03:00",
-      "pillar": "netsec_comparator",
-      "reason": "Reschedule post 6b15bb290b3f568c37d66c19 from 2026-12-09T09:30:00+03:00 to 2026-12-09T10:30:00+03:00 (off_slot_drift)"
-    },
-    {
-      "priority": "P2",
-      "action": "reschedule_drift",
-      "target_skill": "vtt-program-manager",
-      "channel": "company",
-      "slot_ast": "2026-12-09T18:00:00+03:00",
-      "pillar": "netsec_comparator",
-      "reason": "Reschedule post 6b15bb2bd2f760b7339d4408 from 2026-12-09T17:30:00+03:00 to 2026-12-09T18:00:00+03:00 (off_slot_drift)"
-    },
-    {
-      "priority": "P2",
-      "action": "reschedule_drift",
-      "target_skill": "vtt-program-manager",
-      "channel": "company",
-      "slot_ast": "2026-12-09T18:00:00+03:00",
-      "pillar": "netsec_comparator",
-      "reason": "Reschedule post 6b15bb2c1c3199c0f2c89621 from 2026-12-09T23:30:00+03:00 to 2026-12-09T18:00:00+03:00 (off_slot_drift)"
-    },
-    {
-      "priority": "P2",
-      "action": "reschedule_drift",
-      "target_skill": "vtt-program-manager",
-      "channel": "company",
-      "slot_ast": "2026-12-10T10:30:00+03:00",
-      "pillar": "netsec_comparator",
-      "reason": "Reschedule post 6b1674d172c41cb275c868ee from 2026-12-10T09:30:00+03:00 to 2026-12-10T10:30:00+03:00 (off_slot_drift)"
-    },
-    {
-      "priority": "P2",
-      "action": "reschedule_drift",
-      "target_skill": "vtt-program-manager",
-      "channel": "company",
-      "slot_ast": "2026-12-10T18:00:00+03:00",
-      "pillar": "netsec_comparator",
-      "reason": "Reschedule post 6b1674d39fd0bff1fc84e546 from 2026-12-10T17:30:00+03:00 to 2026-12-10T18:00:00+03:00 (off_slot_drift)"
-    },
-    {
-      "priority": "P2",
-      "action": "reschedule_drift",
-      "target_skill": "vtt-program-manager",
-      "channel": "company",
-      "slot_ast": "2026-12-10T18:00:00+03:00",
-      "pillar": "netsec_comparator",
-      "reason": "Reschedule post 6b17d6604f35e057210bc139 from 2026-12-10T23:30:00+03:00 to 2026-12-10T18:00:00+03:00 (off_slot_drift)"
-    },
-    {
-      "priority": "P2",
-      "action": "reschedule_drift",
-      "target_skill": "vtt-program-manager",
-      "channel": "company",
-      "slot_ast": "2026-12-11T10:30:00+03:00",
-      "pillar": "netsec_comparator",
-      "reason": "Reschedule post 6b17d6624f35e057210bc2eb from 2026-12-11T09:30:00+03:00 to 2026-12-11T10:30:00+03:00 (off_slot_drift)"
-    },
-    {
-      "priority": "P2",
-      "action": "reschedule_drift",
-      "target_skill": "vtt-program-manager",
-      "channel": "company",
-      "slot_ast": "2026-12-11T18:00:00+03:00",
-      "pillar": "netsec_comparator",
-      "reason": "Reschedule post 6b17d663bd0c3ba47c0f11b6 from 2026-12-11T17:30:00+03:00 to 2026-12-11T18:00:00+03:00 (off_slot_drift)"
+      "slot_ast": "2026-12-21T20:52:37+03:00",
+      "pillar": "queue_hygiene",
+      "reason": "Remove or resolve orphan draft 6b29660aa56bea5a802ddb15: Unscheduled draft sitting in Buffer"
     }
   ],
   "staging_vault": {
@@ -378,11 +417,18 @@
     }
   },
   "publish_mutex": {
-    "available": false,
-    "updated_utc": null,
-    "total_entries": 0,
+    "available": true,
+    "updated_utc": "2026-12-10T06:44:13Z",
+    "total_entries": 5,
     "entries_last_72h": 0,
-    "company_share_now_today": 0
+    "company_share_now_today": 0,
+    "company_lanes_today": {
+      "cyber_intel": 0,
+      "product_release": 0,
+      "netsec_comparator": 0,
+      "unclassified": 0,
+      "deferred_today": 0
+    }
   },
   "growth_kpi": {
     "available": true,
@@ -12636,92 +12682,185 @@
   "compliance_summary": {
     "available": true,
     "data": {
-      "generated_utc": "2026-12-08T13:46:38Z",
-      "generated_ast": "2026-12-08T16:46:38+03:00",
-      "skills_dir": "/home/antigravity/.gemini/skills",
-      "repo_dir": "/home/antigravity/vtt-command-center",
+      "generated_utc": "2026-12-21T17:52:39Z",
+      "generated_ast": "2026-12-21T20:52:39+03:00",
+      "skills_dir": null,
+      "repo_dir": ".",
       "skills_audit": {
-        "skipped": false,
-        "skills_dir": "/home/antigravity/.gemini/skills"
+        "skipped": true,
+        "reason": "--skills-dir not provided or absent"
       },
       "checked_live_buffer": true,
       "strict_first_comment": false,
-      "overall_status": "CLEAN",
-      "drift_issues": [],
-      "findings": [],
-      "warnings": [
+      "overall_status": "VIOLATIONS_FOUND",
+      "drift_issues": [
         {
-          "check": "live_buffer",
-          "severity": "WARNING",
-          "target": "buffer:personal:6b17ed610c74e2fb784a5c47",
-          "line": null,
-          "message": "Scheduled post 6b17ed610c74e2fb784a5c47 (personal) is missing native metadata.linkedin.firstComment.",
-          "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+          "id": "F12-001",
+          "check": "legacy_slots",
+          "severity": "CRITICAL",
+          "target": "release_slots.py",
+          "line": 3,
+          "message": "Active legacy Personal slot reference '14:30' detected (Option B requires 08:30/12:30/16:30/20:30 AST).",
+          "remediation": "Migrate legacy 14:30 -> 16:30 AST and 19:00 -> 20:30 AST."
         },
         {
-          "check": "live_buffer",
-          "severity": "WARNING",
-          "target": "buffer:personal:6b17e9758d4c04cb21f2fbb4",
+          "id": "F12-002",
+          "check": "publisher_locks",
+          "severity": "CRITICAL",
+          "target": "command_center/compliance/master_ledger.py",
           "line": null,
-          "message": "Scheduled post 6b17e9758d4c04cb21f2fbb4 (personal) is missing native metadata.linkedin.firstComment.",
-          "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+          "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+          "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
         },
         {
-          "check": "live_buffer",
-          "severity": "WARNING",
-          "target": "buffer:personal:6b17e9762ad9763be7397ae9",
+          "id": "F12-003",
+          "check": "publisher_locks",
+          "severity": "CRITICAL",
+          "target": "scripts/master_ledger.py",
           "line": null,
-          "message": "Scheduled post 6b17e9762ad9763be7397ae9 (personal) is missing native metadata.linkedin.firstComment.",
-          "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+          "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+          "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
         },
         {
-          "check": "live_buffer",
-          "severity": "WARNING",
-          "target": "buffer:personal:6b17e9788962363c2506360c",
+          "id": "F12-004",
+          "check": "publisher_locks",
+          "severity": "CRITICAL",
+          "target": "scripts/publish_video_post.py",
           "line": null,
-          "message": "Scheduled post 6b17e9788962363c2506360c (personal) is missing native metadata.linkedin.firstComment.",
-          "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+          "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+          "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
         },
         {
-          "check": "live_buffer",
-          "severity": "WARNING",
-          "target": "buffer:personal:6b17e9798962363c250638a6",
+          "id": "F12-005",
+          "check": "publisher_locks",
+          "severity": "CRITICAL",
+          "target": "scripts/run_netsec_comparator.py",
           "line": null,
-          "message": "Scheduled post 6b17e9798962363c250638a6 (personal) is missing native metadata.linkedin.firstComment.",
-          "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+          "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+          "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
         },
         {
-          "check": "live_buffer",
-          "severity": "WARNING",
-          "target": "buffer:personal:6b17e97b8962363c25063c19",
+          "id": "F12-006",
+          "check": "publisher_locks",
+          "severity": "CRITICAL",
+          "target": "scripts/run_tech_learning_0230.py",
           "line": null,
-          "message": "Scheduled post 6b17e97b8962363c25063c19 (personal) is missing native metadata.linkedin.firstComment.",
-          "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+          "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+          "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
+        },
+        {
+          "id": "F12-007",
+          "check": "live_buffer",
+          "severity": "CRITICAL",
+          "target": "buffer:company:6b296610bed1ad5fc9f6ef8f",
+          "line": null,
+          "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
+          "remediation": "Review and either promote via locked publisher or delete orphan draft."
+        },
+        {
+          "id": "F12-008",
+          "check": "live_buffer",
+          "severity": "CRITICAL",
+          "target": "buffer:company:6b29660aa56bea5a802ddb15",
+          "line": null,
+          "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
+          "remediation": "Review and either promote via locked publisher or delete orphan draft."
         }
       ],
-      "checks_passed": 9,
+      "findings": [
+        {
+          "id": "F12-001",
+          "check": "legacy_slots",
+          "severity": "CRITICAL",
+          "target": "release_slots.py",
+          "line": 3,
+          "message": "Active legacy Personal slot reference '14:30' detected (Option B requires 08:30/12:30/16:30/20:30 AST).",
+          "remediation": "Migrate legacy 14:30 -> 16:30 AST and 19:00 -> 20:30 AST."
+        },
+        {
+          "id": "F12-002",
+          "check": "publisher_locks",
+          "severity": "CRITICAL",
+          "target": "command_center/compliance/master_ledger.py",
+          "line": null,
+          "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+          "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
+        },
+        {
+          "id": "F12-003",
+          "check": "publisher_locks",
+          "severity": "CRITICAL",
+          "target": "scripts/master_ledger.py",
+          "line": null,
+          "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+          "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
+        },
+        {
+          "id": "F12-004",
+          "check": "publisher_locks",
+          "severity": "CRITICAL",
+          "target": "scripts/publish_video_post.py",
+          "line": null,
+          "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+          "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
+        },
+        {
+          "id": "F12-005",
+          "check": "publisher_locks",
+          "severity": "CRITICAL",
+          "target": "scripts/run_netsec_comparator.py",
+          "line": null,
+          "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+          "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
+        },
+        {
+          "id": "F12-006",
+          "check": "publisher_locks",
+          "severity": "CRITICAL",
+          "target": "scripts/run_tech_learning_0230.py",
+          "line": null,
+          "message": "Interactive Buffer publisher lacks mandatory SHA-256 Moderator report verification lock.",
+          "remediation": "Require --moderator-report with live SHA-256 verification before any TUS upload or createPost."
+        },
+        {
+          "id": "F12-007",
+          "check": "live_buffer",
+          "severity": "CRITICAL",
+          "target": "buffer:company:6b296610bed1ad5fc9f6ef8f",
+          "line": null,
+          "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
+          "remediation": "Review and either promote via locked publisher or delete orphan draft."
+        },
+        {
+          "id": "F12-008",
+          "check": "live_buffer",
+          "severity": "CRITICAL",
+          "target": "buffer:company:6b29660aa56bea5a802ddb15",
+          "line": null,
+          "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
+          "remediation": "Review and either promote via locked publisher or delete orphan draft."
+        }
+      ],
+      "warnings": [],
+      "checks_passed": 6,
       "checks_total": 9,
-      "lock_compliance_pct": 100.0,
+      "lock_compliance_pct": 44.4,
       "security_checks": {
         "secret_leak_scan": "PASS",
-        "files_scanned": 86,
+        "files_scanned": 57,
         "leaks_found": 0
       },
       "live_buffer": {
         "checked": true,
-        "personal_scheduled": 13,
+        "personal_scheduled": 10,
         "personal_drafts": 0,
-        "company_scheduled": 10,
-        "company_drafts": 0,
-        "missing_first_comment_ids": [
-          "6b17ed610c74e2fb784a5c47",
-          "6b17e9758d4c04cb21f2fbb4",
-          "6b17e9762ad9763be7397ae9",
-          "6b17e9788962363c2506360c",
-          "6b17e9798962363c250638a6",
-          "6b17e97b8962363c25063c19"
+        "company_scheduled": 1,
+        "company_drafts": 2,
+        "missing_first_comment_ids": [],
+        "orphan_draft_ids": [
+          "6b296610bed1ad5fc9f6ef8f",
+          "6b29660aa56bea5a802ddb15"
         ],
-        "orphan_draft_ids": [],
         "slot_drift_ids": [],
         "markdown_violation_ids": []
       },
@@ -12731,25 +12870,31 @@
           "issues": 0
         },
         "legacy_slots": {
-          "status": "PASS",
-          "issues": 0
+          "status": "FAIL",
+          "issues": 1
         },
         "benchmark_reference": {
           "status": "PASS",
-          "checked": 2,
+          "checked": 0,
           "issues": 0
         },
         "logo_sha256": {
           "status": "PASS",
-          "checked": 7,
+          "checked": 1,
           "issues": 0
         },
         "publisher_locks": {
-          "status": "PASS",
-          "total_publishers": 11,
-          "locked_publishers": 11,
-          "lock_compliance_pct": 100.0,
-          "unlocked": []
+          "status": "FAIL",
+          "total_publishers": 9,
+          "locked_publishers": 4,
+          "lock_compliance_pct": 44.4,
+          "unlocked": [
+            "command_center/compliance/master_ledger.py",
+            "scripts/master_ledger.py",
+            "scripts/publish_video_post.py",
+            "scripts/run_netsec_comparator.py",
+            "scripts/run_tech_learning_0230.py"
+          ]
         },
         "free_plan_cap": {
           "status": "PASS",
@@ -12759,37 +12904,42 @@
           "status": "PASS",
           "skipped": false,
           "workflows_checked": 4,
-          "sync_pairs_checked": 8,
+          "sync_pairs_checked": 0,
           "issues": 0
         },
         "secret_literals": {
           "status": "PASS",
-          "files_scanned": 86,
+          "files_scanned": 57,
           "leaks_found": 0
         },
         "live_buffer": {
-          "status": "PASS",
-          "issues": 0,
-          "missing_first_comment_count": 6
+          "status": "FAIL",
+          "issues": 2,
+          "missing_first_comment_count": 0
         }
       }
     }
   },
   "alerts": [
     {
-      "severity": "INFO",
+      "severity": "CRITICAL",
       "source": "runway_watchdog",
-      "message": "Personal has 6 scheduled post(s) missing native firstComment."
+      "message": "Personal channel below 48h SLA floor (runway=11.6h, missing_48h=6)."
+    },
+    {
+      "severity": "CRITICAL",
+      "source": "runway_watchdog",
+      "message": "Company channel below 48h SLA floor (runway=13.6h, missing_48h=3)."
     },
     {
       "severity": "WARNING",
       "source": "runway_watchdog",
-      "message": "Company has 10 slot drift(s) requiring reschedule."
+      "message": "Company has 2 orphan draft(s) in Buffer."
     },
     {
       "severity": "WARNING",
-      "source": "publish_mutex",
-      "message": "Company shareNow cooldown/cap/blackout active (today=3/3)."
+      "source": "compliance_auditor",
+      "message": "Ecosystem compliance audit reported 8 finding(s)."
     }
   ]
 }
