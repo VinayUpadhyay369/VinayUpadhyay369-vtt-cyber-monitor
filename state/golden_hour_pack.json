@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-21T15:46:20Z",
-  "generated_ast": "2026-12-21T18:46:20+03:00",
+  "generated_utc": "2026-12-21T23:06:55Z",
+  "generated_ast": "2026-12-22T02:06:55+03:00",
   "window_min": 120.0,
   "sla_minutes": 45,
   "active_post_count": 0,
@@ -22,15 +22,15 @@
     {
       "direction": "company_to_personal",
       "source": "latest_sent_fallback",
-      "source_post_id": "6b28f721495190d1c1919bac",
+      "source_post_id": "6b296610bed1ad5fc9f6ef8f",
       "source_channel": "company",
       "target_channel": "personal",
       "target_channel_id": "6a244779c687a22dd469cdc4",
-      "pillar": "netsec_comparator",
-      "headline": "🔎 Can the facility support the next workload?",
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7537946874495025153",
+      "pillar": "breaking_intel",
+      "headline": "⚠️ 𝗪𝗲𝗹𝗹𝗦𝗸𝘆 𝗼𝗻𝗹𝗶𝗻𝗲: business recovery unconfirmed.",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7540838824206180352",
       "suggested_angle": "Personal Profile executive quote-repost or top-comment amplification within 30 minutes adding Principal Architect field commentary.",
-      "commentary_draft": "Sharing our latest Vinay's Take on Tech analysis on 🔎 Can the facility support the next workload?. In real enterprise evaluations, day-2 operations, TCO predictability, and security telemetry matter far more than marketing benchmarks. Curious which architecture criteria your team prioritizes."
+      "commentary_draft": "Sharing our latest Vinay's Take on Tech analysis on ⚠️ 𝗪𝗲𝗹𝗹𝗦𝗸𝘆 𝗼𝗻𝗹𝗶𝗻𝗲: business recovery unconfirmed.. In real enterprise evaluations, day-2 operations, TCO predictability, and security telemetry matter far more than marketing benchmarks. Curious which architecture criteria your team prioritizes."
     }
   ],
   "tier1_outbound_targets": [
