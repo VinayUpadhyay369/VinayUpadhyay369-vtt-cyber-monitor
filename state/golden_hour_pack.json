@@ -1,64 +1,36 @@
 {
-  "generated_utc": "2026-12-08T13:18:36Z",
-  "generated_ast": "2026-12-08T16:18:36+03:00",
-  "window_min": 60.0,
+  "generated_utc": "2026-12-21T15:46:20Z",
+  "generated_ast": "2026-12-21T18:46:20+03:00",
+  "window_min": 120.0,
   "sla_minutes": 45,
-  "active_post_count": 1,
-  "active_posts": [
-    {
-      "post_id": "6b17f5b203b357dfac9eb2e8",
-      "channel": "company",
-      "channel_id": "6adddd022f1f5ed648c718d5",
-      "sent_at_utc": "2026-12-08T12:19:19Z",
-      "sent_at_ast": "2026-12-08T15:19:19+03:00",
-      "age_minutes": 59.27,
-      "within_45m_sla": false,
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7536041722200481793",
-      "pillar": "breaking_intel",
-      "headline": "🏭 Acronis Backup Sensitive Information Disclosure Vulnerability",
-      "existing_first_comment": null,
-      "metrics": {
-        "impressions": 10,
-        "reactions": 1,
-        "comments": 0,
-        "shares": 0,
-        "engagementRate": 10.0
-      },
-      "pin_comment": "Immediate verification check on 🏭 Acronis Backup Sensitive Information Disclosure Vulnerability: confirm exposed asset inventory, inspect management-plane telemetry for anomalous access, and validate compensating WAF or segmentation rules before the patch window opens. Have your SOC teams completed initial exposure triage?",
-      "pin_comment_chars": 324,
-      "reply_templates": [
-        "Great point — in production deployments of 🏭 Acronis Backup Sensitive Information Disclosure Vulnerability, that exact operational trade-off usually surfaces during Day 2 handover rather than initial PoC. Have you standardized a specific telemetry check to catch it early?",
-        "Appreciate you sharing that perspective. Balancing architectural purity against budget, legacy dependencies, and team skillsets is where Principal Architects create real executive leverage.",
-        "Spot on. We are tracking this closely across breaking intel programs — happy to compare notes on how your team structures governance and rollback gates for this."
-      ]
-    }
-  ],
+  "active_post_count": 0,
+  "active_posts": [],
   "cross_pollination_briefs": [
-    {
-      "direction": "company_to_personal",
-      "source": "active_golden_hour",
-      "source_post_id": "6b17f5b203b357dfac9eb2e8",
-      "source_channel": "company",
-      "target_channel": "personal",
-      "target_channel_id": "6a244779c687a22dd469cdc4",
-      "pillar": "breaking_intel",
-      "headline": "🏭 Acronis Backup Sensitive Information Disclosure Vulnerability",
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7536041722200481793",
-      "suggested_angle": "Personal Profile executive quote-repost or top-comment amplification within 30 minutes adding Principal Architect field commentary.",
-      "commentary_draft": "Sharing our latest Vinay's Take on Tech analysis on 🏭 Acronis Backup Sensitive Information Disclosure Vulnerability. In real enterprise evaluations, day-2 operations, TCO predictability, and security telemetry matter far more than marketing benchmarks. Curious which architecture criteria your team prioritizes."
-    },
     {
       "direction": "personal_to_company",
       "source": "latest_sent_fallback",
-      "source_post_id": "6b16d14427136c9b5458f5b0",
+      "source_post_id": "6b2901217750ee8c32e9a12c",
       "source_channel": "personal",
       "target_channel": "company",
       "target_channel_id": "6adddd022f1f5ed648c718d5",
-      "pillar": "cybersecurity_knowledge",
-      "headline": "🛡️ Counting alerts closed per week tells you how busy your SOC is — not whether your organization is safer.",
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535999303824146432",
+      "pillar": "personal_leadership",
+      "headline": "𝐖𝐨𝐮𝐥𝐝 𝐲𝐨𝐮 𝐩𝐚𝐲 𝐐𝐀𝐑 950,000 𝐟𝐨𝐫 𝐚 𝐖𝐢-𝐅𝐢 𝐫𝐞𝐟𝐫𝐞𝐬𝐡 𝐰𝐡𝐞𝐧 𝐚𝐧𝐨𝐭𝐡𝐞𝐫 𝐛𝐢𝐝𝐝𝐞𝐫 𝐪𝐮𝐨𝐭𝐞𝐬 𝐐𝐀𝐑 800,000?",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539742919264669696",
       "suggested_angle": "Company Page institutional amplification: comment as Vinay's Take on Tech within 30 minutes and share key enterprise takeaway.",
-      "commentary_draft": "Executive highlight from Vinay Upadhyay on 🛡️ Counting alerts closed per week tells you how busy your SOC is — not...: enterprise teams that pair clear governance with measurable telemetry turn complex architecture into predictable outcomes. Read the full breakdown and join the practitioner discussion."
+      "commentary_draft": "Executive highlight from Vinay Upadhyay on 𝐖𝐨𝐮𝐥𝐝 𝐲𝐨𝐮 𝐩𝐚𝐲 𝐐𝐀𝐑 950,000 𝐟𝐨𝐫 𝐚 𝐖𝐢-𝐅𝐢 𝐫𝐞𝐟𝐫𝐞𝐬𝐡 𝐰𝐡𝐞𝐧 𝐚𝐧𝐨𝐭𝐡𝐞𝐫 𝐛𝐢𝐝𝐝𝐞𝐫 𝐪𝐮𝐨𝐭𝐞𝐬...: enterprise teams that pair clear governance with measurable telemetry turn complex architecture into predictable outcomes. Read the full breakdown and join the practitioner discussion."
+    },
+    {
+      "direction": "company_to_personal",
+      "source": "latest_sent_fallback",
+      "source_post_id": "6b28f721495190d1c1919bac",
+      "source_channel": "company",
+      "target_channel": "personal",
+      "target_channel_id": "6a244779c687a22dd469cdc4",
+      "pillar": "netsec_comparator",
+      "headline": "🔎 Can the facility support the next workload?",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7537946874495025153",
+      "suggested_angle": "Personal Profile executive quote-repost or top-comment amplification within 30 minutes adding Principal Architect field commentary.",
+      "commentary_draft": "Sharing our latest Vinay's Take on Tech analysis on 🔎 Can the facility support the next workload?. In real enterprise evaluations, day-2 operations, TCO predictability, and security telemetry matter far more than marketing benchmarks. Curious which architecture criteria your team prioritizes."
     }
   ],
   "tier1_outbound_targets": [
