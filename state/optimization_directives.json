@@ -1,27 +1,27 @@
 {
-  "generated_utc": "2026-12-08T13:18:35Z",
-  "generated_ast": "2026-12-08T16:18:35+03:00",
+  "generated_utc": "2026-12-22T09:19:06Z",
+  "generated_ast": "2026-12-22T12:19:06+03:00",
   "source_ledger": "state/metrics_ledger.json",
-  "posts_analyzed": 200,
+  "posts_analyzed": 349,
   "top_formats": [
     "text",
     "pdf",
-    "png",
-    "video"
+    "video",
+    "png"
   ],
   "top_pillars": [
-    "daily_tech_learning",
-    "netsec_comparator",
-    "cybersecurity_knowledge",
-    "ccde_architecture",
     "other",
     "breaking_intel",
+    "netsec_comparator",
+    "cybersecurity_knowledge",
+    "daily_tech_learning",
+    "ccde_architecture",
     "architect_to_cto"
   ],
   "top_hooks": [
+    "framework",
     "metric",
     "contrarian",
-    "framework",
     "news",
     "statement",
     "question"
@@ -35,513 +35,849 @@
       "performance_score": 0.0
     },
     {
+      "slot_ast": "21:00",
+      "post_count": 1,
+      "avg_impressions": 0.0,
+      "avg_engagement_rate": 0.0,
+      "performance_score": 0.0
+    },
+    {
+      "slot_ast": "20:58",
+      "post_count": 1,
+      "avg_impressions": 0.0,
+      "avg_engagement_rate": 0.0,
+      "performance_score": 0.0
+    },
+    {
       "slot_ast": "15:00",
       "post_count": 1,
       "avg_impressions": 6.0,
       "avg_engagement_rate": 0.0,
-      "performance_score": 0.23
+      "performance_score": 0.12
     },
     {
       "slot_ast": "22:07",
       "post_count": 1,
-      "avg_impressions": 12.0,
+      "avg_impressions": 15.0,
       "avg_engagement_rate": 0.0,
-      "performance_score": 0.47
+      "performance_score": 0.29
+    },
+    {
+      "slot_ast": "04:11",
+      "post_count": 1,
+      "avg_impressions": 19.0,
+      "avg_engagement_rate": 0.0,
+      "performance_score": 0.37
     },
     {
       "slot_ast": "08:45",
       "post_count": 1,
       "avg_impressions": 23.0,
       "avg_engagement_rate": 0.0,
-      "performance_score": 0.9
+      "performance_score": 0.44
     },
     {
-      "slot_ast": "10:06",
+      "slot_ast": "05:45",
       "post_count": 1,
-      "avg_impressions": 24.0,
-      "avg_engagement_rate": 4.1667,
-      "performance_score": 1.98
-    },
-    {
-      "slot_ast": "23:20",
-      "post_count": 1,
-      "avg_impressions": 26.0,
-      "avg_engagement_rate": 3.8462,
-      "performance_score": 1.98
-    },
-    {
-      "slot_ast": "14:40",
-      "post_count": 1,
-      "avg_impressions": 27.0,
-      "avg_engagement_rate": 3.7037,
-      "performance_score": 1.98
-    },
-    {
-      "slot_ast": "11:05",
-      "post_count": 1,
-      "avg_impressions": 22.0,
-      "avg_engagement_rate": 4.5455,
-      "performance_score": 2.0
-    },
-    {
-      "slot_ast": "23:47",
-      "post_count": 1,
-      "avg_impressions": 21.0,
-      "avg_engagement_rate": 4.7619,
-      "performance_score": 2.01
+      "avg_impressions": 29.0,
+      "avg_engagement_rate": 0.0,
+      "performance_score": 0.56
     },
     {
       "slot_ast": "17:50",
       "post_count": 1,
       "avg_impressions": 44.0,
       "avg_engagement_rate": 2.27,
-      "performance_score": 2.29
+      "performance_score": 1.41
     },
     {
-      "slot_ast": "16:04",
+      "slot_ast": "14:40",
       "post_count": 1,
-      "avg_impressions": 14.0,
-      "avg_engagement_rate": 7.1429,
-      "performance_score": 2.33
+      "avg_impressions": 27.0,
+      "avg_engagement_rate": 3.7037,
+      "performance_score": 1.45
     },
     {
-      "slot_ast": "10:17",
+      "slot_ast": "23:20",
       "post_count": 1,
-      "avg_impressions": 11.0,
-      "avg_engagement_rate": 9.0909,
-      "performance_score": 2.7
+      "avg_impressions": 26.0,
+      "avg_engagement_rate": 3.8462,
+      "performance_score": 1.46
     },
     {
-      "slot_ast": "08:14",
+      "slot_ast": "10:06",
       "post_count": 1,
-      "avg_impressions": 11.0,
-      "avg_engagement_rate": 9.0909,
-      "performance_score": 2.7
+      "avg_impressions": 24.0,
+      "avg_engagement_rate": 4.1667,
+      "performance_score": 1.5
     },
     {
-      "slot_ast": "14:05",
+      "slot_ast": "11:05",
       "post_count": 1,
-      "avg_impressions": 58.0,
-      "avg_engagement_rate": 1.72,
-      "performance_score": 2.7
+      "avg_impressions": 22.0,
+      "avg_engagement_rate": 4.5455,
+      "performance_score": 1.56
     },
     {
-      "slot_ast": "20:12",
+      "slot_ast": "23:47",
       "post_count": 1,
-      "avg_impressions": 37.0,
-      "avg_engagement_rate": 5.41,
-      "performance_score": 2.8
+      "avg_impressions": 21.0,
+      "avg_engagement_rate": 4.7619,
+      "performance_score": 1.59
     },
     {
-      "slot_ast": "15:18",
+      "slot_ast": "11:49",
       "post_count": 1,
-      "avg_impressions": 10.0,
-      "avg_engagement_rate": 10.0,
-      "performance_score": 2.89
+      "avg_impressions": 21.0,
+      "avg_engagement_rate": 4.7619,
+      "performance_score": 1.59
     },
     {
       "slot_ast": "21:48",
       "post_count": 1,
-      "avg_impressions": 64.0,
-      "avg_engagement_rate": 1.56,
-      "performance_score": 2.89
-    },
-    {
-      "slot_ast": "15:35",
-      "post_count": 1,
-      "avg_impressions": 27.0,
-      "avg_engagement_rate": 7.4074,
-      "performance_score": 2.91
-    },
-    {
-      "slot_ast": "08:31",
-      "post_count": 1,
-      "avg_impressions": 71.0,
-      "avg_engagement_rate": 1.41,
-      "performance_score": 3.13
-    },
-    {
-      "slot_ast": "09:25",
-      "post_count": 1,
-      "avg_impressions": 21.0,
-      "avg_engagement_rate": 9.5238,
-      "performance_score": 3.2
-    },
-    {
-      "slot_ast": "08:25",
-      "post_count": 1,
-      "avg_impressions": 21.0,
-      "avg_engagement_rate": 9.5238,
-      "performance_score": 3.2
-    },
-    {
-      "slot_ast": "00:55",
-      "post_count": 1,
-      "avg_impressions": 21.0,
-      "avg_engagement_rate": 9.5238,
-      "performance_score": 3.2
-    },
-    {
-      "slot_ast": "16:30",
-      "post_count": 5,
-      "avg_impressions": 61.0,
-      "avg_engagement_rate": 3.612,
-      "performance_score": 3.29
-    },
-    {
-      "slot_ast": "12:43",
-      "post_count": 1,
-      "avg_impressions": 64.0,
-      "avg_engagement_rate": 3.125,
-      "performance_score": 3.29
-    },
-    {
-      "slot_ast": "19:05",
-      "post_count": 1,
-      "avg_impressions": 19.0,
-      "avg_engagement_rate": 10.5263,
-      "performance_score": 3.38
+      "avg_impressions": 67.0,
+      "avg_engagement_rate": 1.49,
+      "performance_score": 1.66
     },
     {
       "slot_ast": "08:49",
       "post_count": 1,
       "avg_impressions": 79.0,
       "avg_engagement_rate": 1.27,
-      "performance_score": 3.41
+      "performance_score": 1.84
     },
     {
-      "slot_ast": "09:05",
+      "slot_ast": "08:31",
       "post_count": 1,
-      "avg_impressions": 55.0,
-      "avg_engagement_rate": 5.4545,
-      "performance_score": 3.52
-    },
-    {
-      "slot_ast": "20:03",
-      "post_count": 2,
-      "avg_impressions": 52.5,
-      "avg_engagement_rate": 6.1404,
-      "performance_score": 3.59
-    },
-    {
-      "slot_ast": "08:57",
-      "post_count": 1,
-      "avg_impressions": 30.0,
-      "avg_engagement_rate": 10.0,
-      "performance_score": 3.67
+      "avg_impressions": 84.0,
+      "avg_engagement_rate": 1.19,
+      "performance_score": 1.91
     },
     {
       "slot_ast": "08:36",
       "post_count": 2,
       "avg_impressions": 87.5,
       "avg_engagement_rate": 1.225,
-      "performance_score": 3.73
+      "performance_score": 1.99
     },
     {
-      "slot_ast": "18:07",
+      "slot_ast": "12:43",
       "post_count": 1,
-      "avg_impressions": 7.0,
-      "avg_engagement_rate": 14.2857,
-      "performance_score": 3.85
+      "avg_impressions": 64.0,
+      "avg_engagement_rate": 3.125,
+      "performance_score": 2.01
     },
     {
-      "slot_ast": "23:03",
-      "post_count": 1,
-      "avg_impressions": 15.0,
-      "avg_engagement_rate": 13.3333,
-      "performance_score": 3.92
-    },
-    {
-      "slot_ast": "14:00",
-      "post_count": 1,
-      "avg_impressions": 85.0,
-      "avg_engagement_rate": 2.3529,
-      "performance_score": 3.92
-    },
-    {
-      "slot_ast": "22:05",
+      "slot_ast": "16:04",
       "post_count": 1,
       "avg_impressions": 14.0,
-      "avg_engagement_rate": 14.2857,
-      "performance_score": 4.12
+      "avg_engagement_rate": 7.1429,
+      "performance_score": 2.06
     },
     {
-      "slot_ast": "08:43",
+      "slot_ast": "20:12",
       "post_count": 1,
-      "avg_impressions": 83.0,
-      "avg_engagement_rate": 3.61,
-      "performance_score": 4.15
+      "avg_impressions": 37.0,
+      "avg_engagement_rate": 5.41,
+      "performance_score": 2.06
+    },
+    {
+      "slot_ast": "15:18",
+      "post_count": 1,
+      "avg_impressions": 35.0,
+      "avg_engagement_rate": 5.7143,
+      "performance_score": 2.1
     },
     {
       "slot_ast": "15:12",
       "post_count": 1,
       "avg_impressions": 101.0,
       "avg_engagement_rate": 0.99,
-      "performance_score": 4.2
+      "performance_score": 2.19
     },
     {
-      "slot_ast": "08:01",
-      "post_count": 17,
-      "avg_impressions": 77.47,
-      "avg_engagement_rate": 4.98,
-      "performance_score": 4.28
+      "slot_ast": "20:03",
+      "post_count": 2,
+      "avg_impressions": 55.5,
+      "avg_engagement_rate": 4.5362,
+      "performance_score": 2.2
     },
     {
-      "slot_ast": "18:01",
+      "slot_ast": "14:00",
       "post_count": 1,
-      "avg_impressions": 32.0,
-      "avg_engagement_rate": 12.5,
-      "performance_score": 4.38
+      "avg_impressions": 85.0,
+      "avg_engagement_rate": 2.3529,
+      "performance_score": 2.22
     },
     {
-      "slot_ast": "08:42",
+      "slot_ast": "15:35",
       "post_count": 1,
-      "avg_impressions": 18.0,
-      "avg_engagement_rate": 5.5556,
-      "performance_score": 4.59
+      "avg_impressions": 27.0,
+      "avg_engagement_rate": 7.4074,
+      "performance_score": 2.37
     },
     {
-      "slot_ast": "08:32",
-      "post_count": 3,
-      "avg_impressions": 71.67,
-      "avg_engagement_rate": 3.9873,
-      "performance_score": 4.63
-    },
-    {
-      "slot_ast": "13:48",
+      "slot_ast": "09:05",
       "post_count": 1,
-      "avg_impressions": 16.0,
-      "avg_engagement_rate": 6.25,
-      "performance_score": 4.69
+      "avg_impressions": 55.0,
+      "avg_engagement_rate": 5.4545,
+      "performance_score": 2.42
     },
     {
-      "slot_ast": "07:03",
-      "post_count": 1,
-      "avg_impressions": 19.0,
-      "avg_engagement_rate": 15.7895,
-      "performance_score": 4.69
-    },
-    {
-      "slot_ast": "20:30",
-      "post_count": 1,
-      "avg_impressions": 109.0,
-      "avg_engagement_rate": 1.83,
-      "performance_score": 4.72
-    },
-    {
-      "slot_ast": "18:35",
-      "post_count": 1,
-      "avg_impressions": 15.0,
-      "avg_engagement_rate": 6.6667,
-      "performance_score": 4.75
-    },
-    {
-      "slot_ast": "14:33",
-      "post_count": 1,
-      "avg_impressions": 15.0,
-      "avg_engagement_rate": 6.6667,
-      "performance_score": 4.75
-    },
-    {
-      "slot_ast": "09:41",
-      "post_count": 1,
-      "avg_impressions": 14.0,
-      "avg_engagement_rate": 7.1429,
-      "performance_score": 4.83
-    },
-    {
-      "slot_ast": "14:30",
-      "post_count": 5,
-      "avg_impressions": 62.8,
-      "avg_engagement_rate": 5.737,
-      "performance_score": 4.89
-    },
-    {
-      "slot_ast": "22:02",
-      "post_count": 3,
-      "avg_impressions": 99.0,
-      "avg_engagement_rate": 4.3049,
-      "performance_score": 4.95
-    },
-    {
-      "slot_ast": "10:01",
-      "post_count": 1,
-      "avg_impressions": 109.0,
-      "avg_engagement_rate": 2.75,
-      "performance_score": 4.95
-    },
-    {
-      "slot_ast": "15:04",
+      "slot_ast": "08:14",
       "post_count": 1,
       "avg_impressions": 11.0,
-      "avg_engagement_rate": 18.1818,
-      "performance_score": 4.98
+      "avg_engagement_rate": 9.0909,
+      "performance_score": 2.48
     },
     {
-      "slot_ast": "12:30",
-      "post_count": 18,
-      "avg_impressions": 88.28,
-      "avg_engagement_rate": 2.648,
-      "performance_score": 5.09
-    },
-    {
-      "slot_ast": "17:41",
+      "slot_ast": "07:29",
       "post_count": 1,
-      "avg_impressions": 5.0,
-      "avg_engagement_rate": 20.0,
-      "performance_score": 5.2
+      "avg_impressions": 40.0,
+      "avg_engagement_rate": 7.5,
+      "performance_score": 2.64
+    },
+    {
+      "slot_ast": "08:43",
+      "post_count": 1,
+      "avg_impressions": 100.0,
+      "avg_engagement_rate": 3.0,
+      "performance_score": 2.67
     },
     {
       "slot_ast": "22:03",
       "post_count": 1,
       "avg_impressions": 129.0,
       "avg_engagement_rate": 0.78,
-      "performance_score": 5.24
+      "performance_score": 2.68
+    },
+    {
+      "slot_ast": "23:03",
+      "post_count": 1,
+      "avg_impressions": 21.0,
+      "avg_engagement_rate": 9.5238,
+      "performance_score": 2.79
+    },
+    {
+      "slot_ast": "19:05",
+      "post_count": 1,
+      "avg_impressions": 21.0,
+      "avg_engagement_rate": 9.5238,
+      "performance_score": 2.79
+    },
+    {
+      "slot_ast": "09:25",
+      "post_count": 1,
+      "avg_impressions": 21.0,
+      "avg_engagement_rate": 9.5238,
+      "performance_score": 2.79
+    },
+    {
+      "slot_ast": "08:25",
+      "post_count": 1,
+      "avg_impressions": 21.0,
+      "avg_engagement_rate": 9.5238,
+      "performance_score": 2.79
+    },
+    {
+      "slot_ast": "00:55",
+      "post_count": 1,
+      "avg_impressions": 21.0,
+      "avg_engagement_rate": 9.5238,
+      "performance_score": 2.79
+    },
+    {
+      "slot_ast": "10:01",
+      "post_count": 1,
+      "avg_impressions": 109.0,
+      "avg_engagement_rate": 2.75,
+      "performance_score": 2.79
     },
     {
       "slot_ast": "09:20",
       "post_count": 1,
       "avg_impressions": 124.0,
       "avg_engagement_rate": 1.61,
-      "performance_score": 5.26
-    },
-    {
-      "slot_ast": "12:13",
-      "post_count": 1,
-      "avg_impressions": 39.0,
-      "avg_engagement_rate": 5.1282,
-      "performance_score": 5.31
+      "performance_score": 2.79
     },
     {
       "slot_ast": "18:18",
       "post_count": 1,
       "avg_impressions": 126.0,
       "avg_engagement_rate": 1.59,
-      "performance_score": 5.33
+      "performance_score": 2.82
+    },
+    {
+      "slot_ast": "08:01",
+      "post_count": 18,
+      "avg_impressions": 83.83,
+      "avg_engagement_rate": 4.5572,
+      "performance_score": 2.97
+    },
+    {
+      "slot_ast": "22:02",
+      "post_count": 3,
+      "avg_impressions": 99.0,
+      "avg_engagement_rate": 4.3049,
+      "performance_score": 2.98
     },
     {
       "slot_ast": "19:02",
       "post_count": 1,
-      "avg_impressions": 127.0,
-      "avg_engagement_rate": 1.57,
-      "performance_score": 5.36
+      "avg_impressions": 139.0,
+      "avg_engagement_rate": 1.44,
+      "performance_score": 3.04
     },
     {
-      "slot_ast": "19:15",
+      "slot_ast": "08:32",
+      "post_count": 3,
+      "avg_impressions": 78.33,
+      "avg_engagement_rate": 3.5873,
+      "performance_score": 3.06
+    },
+    {
+      "slot_ast": "08:57",
       "post_count": 1,
-      "avg_impressions": 27.0,
-      "avg_engagement_rate": 7.4074,
-      "performance_score": 5.41
-    },
-    {
-      "slot_ast": "10:12",
-      "post_count": 1,
-      "avg_impressions": 15.0,
-      "avg_engagement_rate": 20.0,
-      "performance_score": 5.59
-    },
-    {
-      "slot_ast": "19:01",
-      "post_count": 2,
-      "avg_impressions": 78.0,
-      "avg_engagement_rate": 6.3524,
-      "performance_score": 5.89
-    },
-    {
-      "slot_ast": "18:52",
-      "post_count": 1,
-      "avg_impressions": 72.0,
-      "avg_engagement_rate": 2.78,
-      "performance_score": 6.01
-    },
-    {
-      "slot_ast": "12:31",
-      "post_count": 4,
-      "avg_impressions": 92.25,
-      "avg_engagement_rate": 5.2767,
-      "performance_score": 6.18
-    },
-    {
-      "slot_ast": "22:20",
-      "post_count": 1,
-      "avg_impressions": 28.0,
-      "avg_engagement_rate": 10.7143,
-      "performance_score": 6.27
-    },
-    {
-      "slot_ast": "10:30",
-      "post_count": 6,
-      "avg_impressions": 19.0,
-      "avg_engagement_rate": 16.149,
-      "performance_score": 6.46
+      "avg_impressions": 30.0,
+      "avg_engagement_rate": 10.0,
+      "performance_score": 3.08
     },
     {
       "slot_ast": "09:53",
       "post_count": 1,
       "avg_impressions": 161.0,
       "avg_engagement_rate": 0.62,
-      "performance_score": 6.46
+      "performance_score": 3.25
     },
     {
-      "slot_ast": "23:00",
-      "post_count": 1,
-      "avg_impressions": 33.0,
-      "avg_engagement_rate": 21.2121,
-      "performance_score": 6.59
+      "slot_ast": "16:30",
+      "post_count": 15,
+      "avg_impressions": 73.33,
+      "avg_engagement_rate": 2.7221,
+      "performance_score": 3.29
     },
     {
-      "slot_ast": "21:36",
+      "slot_ast": "10:17",
       "post_count": 1,
-      "avg_impressions": 87.0,
-      "avg_engagement_rate": 3.4483,
-      "performance_score": 6.77
+      "avg_impressions": 27.0,
+      "avg_engagement_rate": 11.1111,
+      "performance_score": 3.3
+    },
+    {
+      "slot_ast": "04:15",
+      "post_count": 1,
+      "avg_impressions": 35.0,
+      "avg_engagement_rate": 2.8571,
+      "performance_score": 3.39
+    },
+    {
+      "slot_ast": "02:12",
+      "post_count": 1,
+      "avg_impressions": 37.0,
+      "avg_engagement_rate": 2.7027,
+      "performance_score": 3.39
+    },
+    {
+      "slot_ast": "08:03",
+      "post_count": 1,
+      "avg_impressions": 40.0,
+      "avg_engagement_rate": 2.5,
+      "performance_score": 3.39
+    },
+    {
+      "slot_ast": "19:14",
+      "post_count": 1,
+      "avg_impressions": 30.0,
+      "avg_engagement_rate": 3.3333,
+      "performance_score": 3.41
+    },
+    {
+      "slot_ast": "04:13",
+      "post_count": 1,
+      "avg_impressions": 30.0,
+      "avg_engagement_rate": 3.3333,
+      "performance_score": 3.41
+    },
+    {
+      "slot_ast": "01:15",
+      "post_count": 1,
+      "avg_impressions": 28.0,
+      "avg_engagement_rate": 3.5714,
+      "performance_score": 3.43
+    },
+    {
+      "slot_ast": "06:10",
+      "post_count": 1,
+      "avg_impressions": 27.0,
+      "avg_engagement_rate": 3.7037,
+      "performance_score": 3.45
+    },
+    {
+      "slot_ast": "06:05",
+      "post_count": 1,
+      "avg_impressions": 27.0,
+      "avg_engagement_rate": 3.7037,
+      "performance_score": 3.45
+    },
+    {
+      "slot_ast": "00:48",
+      "post_count": 1,
+      "avg_impressions": 21.0,
+      "avg_engagement_rate": 4.7619,
+      "performance_score": 3.59
     },
     {
       "slot_ast": "17:01",
       "post_count": 1,
       "avg_impressions": 163.0,
       "avg_engagement_rate": 1.84,
-      "performance_score": 6.84
+      "performance_score": 3.6
     },
     {
-      "slot_ast": "11:37",
+      "slot_ast": "20:14",
+      "post_count": 1,
+      "avg_impressions": 20.0,
+      "avg_engagement_rate": 5.0,
+      "performance_score": 3.63
+    },
+    {
+      "slot_ast": "00:28",
+      "post_count": 1,
+      "avg_impressions": 20.0,
+      "avg_engagement_rate": 5.0,
+      "performance_score": 3.63
+    },
+    {
+      "slot_ast": "18:07",
+      "post_count": 1,
+      "avg_impressions": 7.0,
+      "avg_engagement_rate": 14.2857,
+      "performance_score": 3.71
+    },
+    {
+      "slot_ast": "08:42",
+      "post_count": 1,
+      "avg_impressions": 18.0,
+      "avg_engagement_rate": 5.5556,
+      "performance_score": 3.74
+    },
+    {
+      "slot_ast": "02:07",
+      "post_count": 1,
+      "avg_impressions": 18.0,
+      "avg_engagement_rate": 5.5556,
+      "performance_score": 3.74
+    },
+    {
+      "slot_ast": "01:08",
+      "post_count": 1,
+      "avg_impressions": 18.0,
+      "avg_engagement_rate": 5.5556,
+      "performance_score": 3.74
+    },
+    {
+      "slot_ast": "18:01",
+      "post_count": 1,
+      "avg_impressions": 32.0,
+      "avg_engagement_rate": 12.5,
+      "performance_score": 3.74
+    },
+    {
+      "slot_ast": "00:59",
+      "post_count": 1,
+      "avg_impressions": 17.0,
+      "avg_engagement_rate": 5.8824,
+      "performance_score": 3.8
+    },
+    {
+      "slot_ast": "22:05",
+      "post_count": 1,
+      "avg_impressions": 14.0,
+      "avg_engagement_rate": 14.2857,
+      "performance_score": 3.84
+    },
+    {
+      "slot_ast": "13:48",
       "post_count": 1,
       "avg_impressions": 16.0,
-      "avg_engagement_rate": 25.0,
-      "performance_score": 6.88
+      "avg_engagement_rate": 6.25,
+      "performance_score": 3.87
+    },
+    {
+      "slot_ast": "18:35",
+      "post_count": 1,
+      "avg_impressions": 15.0,
+      "avg_engagement_rate": 6.6667,
+      "performance_score": 3.96
+    },
+    {
+      "slot_ast": "14:33",
+      "post_count": 1,
+      "avg_impressions": 15.0,
+      "avg_engagement_rate": 6.6667,
+      "performance_score": 3.96
+    },
+    {
+      "slot_ast": "16:33",
+      "post_count": 2,
+      "avg_impressions": 39.5,
+      "avg_engagement_rate": 4.8039,
+      "performance_score": 3.96
+    },
+    {
+      "slot_ast": "12:13",
+      "post_count": 1,
+      "avg_impressions": 39.0,
+      "avg_engagement_rate": 5.1282,
+      "performance_score": 4.03
+    },
+    {
+      "slot_ast": "09:41",
+      "post_count": 1,
+      "avg_impressions": 14.0,
+      "avg_engagement_rate": 7.1429,
+      "performance_score": 4.06
+    },
+    {
+      "slot_ast": "08:10",
+      "post_count": 1,
+      "avg_impressions": 14.0,
+      "avg_engagement_rate": 7.1429,
+      "performance_score": 4.06
+    },
+    {
+      "slot_ast": "18:52",
+      "post_count": 1,
+      "avg_impressions": 72.0,
+      "avg_engagement_rate": 2.78,
+      "performance_score": 4.08
+    },
+    {
+      "slot_ast": "19:28",
+      "post_count": 1,
+      "avg_impressions": 13.0,
+      "avg_engagement_rate": 7.6923,
+      "performance_score": 4.17
+    },
+    {
+      "slot_ast": "12:31",
+      "post_count": 4,
+      "avg_impressions": 96.75,
+      "avg_engagement_rate": 5.2442,
+      "performance_score": 4.17
+    },
+    {
+      "slot_ast": "19:01",
+      "post_count": 2,
+      "avg_impressions": 85.0,
+      "avg_engagement_rate": 6.2374,
+      "performance_score": 4.2
+    },
+    {
+      "slot_ast": "20:30",
+      "post_count": 13,
+      "avg_impressions": 164.69,
+      "avg_engagement_rate": 0.6808,
+      "performance_score": 4.26
+    },
+    {
+      "slot_ast": "07:03",
+      "post_count": 1,
+      "avg_impressions": 19.0,
+      "avg_engagement_rate": 15.7895,
+      "performance_score": 4.31
+    },
+    {
+      "slot_ast": "22:47",
+      "post_count": 1,
+      "avg_impressions": 28.0,
+      "avg_engagement_rate": 7.1429,
+      "performance_score": 4.32
+    },
+    {
+      "slot_ast": "13:27",
+      "post_count": 1,
+      "avg_impressions": 182.0,
+      "avg_engagement_rate": 3.3,
+      "performance_score": 4.33
+    },
+    {
+      "slot_ast": "19:15",
+      "post_count": 1,
+      "avg_impressions": 27.0,
+      "avg_engagement_rate": 7.4074,
+      "performance_score": 4.37
+    },
+    {
+      "slot_ast": "00:15",
+      "post_count": 1,
+      "avg_impressions": 26.0,
+      "avg_engagement_rate": 7.6923,
+      "performance_score": 4.42
+    },
+    {
+      "slot_ast": "13:46",
+      "post_count": 1,
+      "avg_impressions": 41.0,
+      "avg_engagement_rate": 14.6341,
+      "performance_score": 4.45
+    },
+    {
+      "slot_ast": "11:04",
+      "post_count": 1,
+      "avg_impressions": 51.0,
+      "avg_engagement_rate": 5.8824,
+      "performance_score": 4.45
+    },
+    {
+      "slot_ast": "21:36",
+      "post_count": 1,
+      "avg_impressions": 87.0,
+      "avg_engagement_rate": 3.4483,
+      "performance_score": 4.54
+    },
+    {
+      "slot_ast": "18:10",
+      "post_count": 1,
+      "avg_impressions": 23.0,
+      "avg_engagement_rate": 8.6957,
+      "performance_score": 4.62
+    },
+    {
+      "slot_ast": "15:04",
+      "post_count": 1,
+      "avg_impressions": 11.0,
+      "avg_engagement_rate": 18.1818,
+      "performance_score": 4.76
+    },
+    {
+      "slot_ast": "09:00",
+      "post_count": 5,
+      "avg_impressions": 66.6,
+      "avg_engagement_rate": 5.9096,
+      "performance_score": 4.76
+    },
+    {
+      "slot_ast": "00:09",
+      "post_count": 1,
+      "avg_impressions": 81.0,
+      "avg_engagement_rate": 4.9383,
+      "performance_score": 4.79
+    },
+    {
+      "slot_ast": "12:10",
+      "post_count": 2,
+      "avg_impressions": 40.0,
+      "avg_engagement_rate": 8.3333,
+      "performance_score": 4.85
+    },
+    {
+      "slot_ast": "12:26",
+      "post_count": 1,
+      "avg_impressions": 20.0,
+      "avg_engagement_rate": 10.0,
+      "performance_score": 4.88
+    },
+    {
+      "slot_ast": "18:30",
+      "post_count": 5,
+      "avg_impressions": 34.8,
+      "avg_engagement_rate": 9.0272,
+      "performance_score": 4.93
+    },
+    {
+      "slot_ast": "20:02",
+      "post_count": 1,
+      "avg_impressions": 176.0,
+      "avg_engagement_rate": 6.25,
+      "performance_score": 4.95
+    },
+    {
+      "slot_ast": "01:30",
+      "post_count": 1,
+      "avg_impressions": 32.0,
+      "avg_engagement_rate": 9.375,
+      "performance_score": 4.96
+    },
+    {
+      "slot_ast": "12:30",
+      "post_count": 26,
+      "avg_impressions": 127.85,
+      "avg_engagement_rate": 2.4536,
+      "performance_score": 5.07
+    },
+    {
+      "slot_ast": "17:41",
+      "post_count": 1,
+      "avg_impressions": 5.0,
+      "avg_engagement_rate": 20.0,
+      "performance_score": 5.1
+    },
+    {
+      "slot_ast": "07:00",
+      "post_count": 2,
+      "avg_impressions": 36.0,
+      "avg_engagement_rate": 9.7835,
+      "performance_score": 5.14
+    },
+    {
+      "slot_ast": "08:54",
+      "post_count": 1,
+      "avg_impressions": 135.0,
+      "avg_engagement_rate": 2.22,
+      "performance_score": 5.15
+    },
+    {
+      "slot_ast": "20:35",
+      "post_count": 1,
+      "avg_impressions": 147.0,
+      "avg_engagement_rate": 1.36,
+      "performance_score": 5.17
+    },
+    {
+      "slot_ast": "22:20",
+      "post_count": 1,
+      "avg_impressions": 28.0,
+      "avg_engagement_rate": 10.7143,
+      "performance_score": 5.22
     },
     {
       "slot_ast": "17:02",
       "post_count": 1,
       "avg_impressions": 59.0,
       "avg_engagement_rate": 8.4746,
-      "performance_score": 6.93
+      "performance_score": 5.25
+    },
+    {
+      "slot_ast": "18:04",
+      "post_count": 1,
+      "avg_impressions": 26.0,
+      "avg_engagement_rate": 19.2308,
+      "performance_score": 5.31
+    },
+    {
+      "slot_ast": "14:01",
+      "post_count": 1,
+      "avg_impressions": 135.0,
+      "avg_engagement_rate": 2.96,
+      "performance_score": 5.34
+    },
+    {
+      "slot_ast": "13:00",
+      "post_count": 3,
+      "avg_impressions": 68.0,
+      "avg_engagement_rate": 8.1596,
+      "performance_score": 5.35
+    },
+    {
+      "slot_ast": "17:30",
+      "post_count": 2,
+      "avg_impressions": 26.0,
+      "avg_engagement_rate": 11.5385,
+      "performance_score": 5.39
+    },
+    {
+      "slot_ast": "19:34",
+      "post_count": 1,
+      "avg_impressions": 124.0,
+      "avg_engagement_rate": 4.0323,
+      "performance_score": 5.39
+    },
+    {
+      "slot_ast": "11:41",
+      "post_count": 1,
+      "avg_impressions": 264.0,
+      "avg_engagement_rate": 1.52,
+      "performance_score": 5.46
+    },
+    {
+      "slot_ast": "22:30",
+      "post_count": 2,
+      "avg_impressions": 36.5,
+      "avg_engagement_rate": 11.0606,
+      "performance_score": 5.47
+    },
+    {
+      "slot_ast": "14:30",
+      "post_count": 10,
+      "avg_impressions": 73.2,
+      "avg_engagement_rate": 9.1046,
+      "performance_score": 5.49
+    },
+    {
+      "slot_ast": "10:30",
+      "post_count": 13,
+      "avg_impressions": 38.31,
+      "avg_engagement_rate": 11.2777,
+      "performance_score": 5.56
     },
     {
       "slot_ast": "08:30",
-      "post_count": 20,
-      "avg_impressions": 96.9,
-      "avg_engagement_rate": 10.1011,
-      "performance_score": 6.94
+      "post_count": 34,
+      "avg_impressions": 128.29,
+      "avg_engagement_rate": 6.6277,
+      "performance_score": 5.65
     },
     {
-      "slot_ast": "18:30",
+      "slot_ast": "09:30",
       "post_count": 1,
-      "avg_impressions": 12.0,
-      "avg_engagement_rate": 16.6667,
-      "performance_score": 7.14
+      "avg_impressions": 33.0,
+      "avg_engagement_rate": 12.1212,
+      "performance_score": 5.67
+    },
+    {
+      "slot_ast": "03:00",
+      "post_count": 8,
+      "avg_impressions": 229.25,
+      "avg_engagement_rate": 1.1113,
+      "performance_score": 5.69
+    },
+    {
+      "slot_ast": "08:13",
+      "post_count": 1,
+      "avg_impressions": 41.0,
+      "avg_engagement_rate": 12.1951,
+      "performance_score": 5.84
+    },
+    {
+      "slot_ast": "14:05",
+      "post_count": 2,
+      "avg_impressions": 60.5,
+      "avg_engagement_rate": 6.8295,
+      "performance_score": 5.87
+    },
+    {
+      "slot_ast": "23:00",
+      "post_count": 1,
+      "avg_impressions": 33.0,
+      "avg_engagement_rate": 21.2121,
+      "performance_score": 5.94
+    },
+    {
+      "slot_ast": "14:24",
+      "post_count": 1,
+      "avg_impressions": 39.0,
+      "avg_engagement_rate": 12.8205,
+      "performance_score": 5.96
+    },
+    {
+      "slot_ast": "06:00",
+      "post_count": 1,
+      "avg_impressions": 186.0,
+      "avg_engagement_rate": 1.61,
+      "performance_score": 5.98
     }
   ],
   "next_week_experiments": [
     {
       "id": "EXP-01",
-      "hypothesis": "Pairing our top format ('text') with 'metric' opening hooks and a comment-trigger Lead-Magnet CTA lifts comment rate by >=25%.",
+      "hypothesis": "Pairing our top format ('text') with 'framework' opening hooks and a comment-trigger Lead-Magnet CTA lifts comment rate by >=25%.",
       "target_skill": "vtt-viral-editorial-architect",
       "metric": "avg_comments"
     },
     {
       "id": "EXP-02",
-      "hypothesis": "Cross-pollinating 'daily_tech_learning' posts between Personal and Company within 45 minutes lifts 7-day combined impressions by >=20%.",
+      "hypothesis": "Cross-pollinating 'other' posts between Personal and Company within 45 minutes lifts 7-day combined impressions by >=20%.",
       "target_skill": "vtt-linkedin-golden-hour-agent",
       "metric": "avg_impressions"
     },
@@ -556,190 +892,190 @@
     "formats": [
       {
         "key": "text",
-        "post_count": 58,
-        "total_impressions": 6976,
-        "avg_impressions": 120.28,
-        "avg_reach": 64.57,
-        "avg_reactions": 2.17,
-        "avg_comments": 0.48,
+        "post_count": 69,
+        "total_impressions": 10427,
+        "avg_impressions": 151.12,
+        "avg_reach": 74.45,
+        "avg_reactions": 2.09,
+        "avg_comments": 0.7,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 15.7274,
-        "performance_score": 89.2,
+        "avg_engagement_rate": 13.3981,
+        "performance_score": 80.68,
         "rank": 1
       },
       {
         "key": "pdf",
-        "post_count": 2,
-        "total_impressions": 215,
-        "avg_impressions": 107.5,
-        "avg_reach": 42.0,
-        "avg_reactions": 2.0,
-        "avg_comments": 0.5,
+        "post_count": 16,
+        "total_impressions": 2519,
+        "avg_impressions": 157.44,
+        "avg_reach": 60.56,
+        "avg_reactions": 1.44,
+        "avg_comments": 1.06,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 3.055,
-        "performance_score": 61.58,
+        "avg_engagement_rate": 1.1956,
+        "performance_score": 61.27,
         "rank": 2
       },
       {
-        "key": "png",
-        "post_count": 139,
-        "total_impressions": 9078,
-        "avg_impressions": 65.31,
-        "avg_reach": 28.03,
-        "avg_reactions": 1.91,
-        "avg_comments": 0.4,
+        "key": "video",
+        "post_count": 22,
+        "total_impressions": 2770,
+        "avg_impressions": 125.91,
+        "avg_reach": 33.14,
+        "avg_reactions": 1.45,
+        "avg_comments": 1.14,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 7.7449,
-        "performance_score": 52.49,
+        "avg_engagement_rate": 2.4378,
+        "performance_score": 57.45,
         "rank": 3
       },
       {
-        "key": "video",
-        "post_count": 1,
-        "total_impressions": 44,
-        "avg_impressions": 44.0,
-        "avg_reach": 16.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 0.0,
+        "key": "png",
+        "post_count": 242,
+        "total_impressions": 18323,
+        "avg_impressions": 75.71,
+        "avg_reach": 31.12,
+        "avg_reactions": 1.75,
+        "avg_comments": 0.79,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 2.27,
-        "performance_score": 18.96,
+        "avg_engagement_rate": 7.9698,
+        "performance_score": 50.94,
         "rank": 4
       }
     ],
     "channels": [
       {
         "key": "personal",
-        "post_count": 100,
-        "total_impressions": 13550,
-        "avg_impressions": 135.5,
-        "avg_reach": 66.01,
-        "avg_reactions": 2.62,
-        "avg_comments": 0.36,
+        "post_count": 160,
+        "total_impressions": 28053,
+        "avg_impressions": 175.33,
+        "avg_reach": 79.4,
+        "avg_reactions": 2.61,
+        "avg_comments": 0.72,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 2.6068,
-        "performance_score": 59.2,
+        "avg_engagement_rate": 2.0839,
+        "performance_score": 60.92,
         "rank": 1
       },
       {
         "key": "company",
-        "post_count": 100,
-        "total_impressions": 2763,
-        "avg_impressions": 27.63,
-        "avg_reach": 11.4,
-        "avg_reactions": 1.35,
-        "avg_comments": 0.49,
+        "post_count": 189,
+        "total_impressions": 5986,
+        "avg_impressions": 31.67,
+        "avg_reach": 8.8,
+        "avg_reactions": 1.08,
+        "avg_comments": 0.88,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 17.3643,
-        "performance_score": 58.16,
+        "avg_engagement_rate": 13.7168,
+        "performance_score": 57.23,
         "rank": 2
       }
     ],
     "pillars": [
       {
-        "key": "daily_tech_learning",
-        "post_count": 14,
-        "total_impressions": 1835,
-        "avg_impressions": 131.07,
-        "avg_reach": 58.86,
-        "avg_reactions": 2.57,
-        "avg_comments": 0.71,
+        "key": "other",
+        "post_count": 18,
+        "total_impressions": 6102,
+        "avg_impressions": 339.0,
+        "avg_reach": 175.78,
+        "avg_reactions": 5.06,
+        "avg_comments": 0.94,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 3.02,
-        "performance_score": 52.97,
+        "avg_engagement_rate": 1.4394,
+        "performance_score": 58.25,
         "rank": 1
       },
       {
-        "key": "netsec_comparator",
-        "post_count": 66,
-        "total_impressions": 2150,
-        "avg_impressions": 32.58,
-        "avg_reach": 14.26,
-        "avg_reactions": 1.39,
-        "avg_comments": 0.56,
+        "key": "breaking_intel",
+        "post_count": 71,
+        "total_impressions": 1722,
+        "avg_impressions": 24.25,
+        "avg_reach": 4.82,
+        "avg_reactions": 0.97,
+        "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 18.3302,
-        "performance_score": 52.74,
+        "avg_engagement_rate": 13.3151,
+        "performance_score": 47.61,
         "rank": 2
       },
       {
-        "key": "cybersecurity_knowledge",
-        "post_count": 20,
-        "total_impressions": 2847,
-        "avg_impressions": 142.35,
-        "avg_reach": 72.25,
-        "avg_reactions": 2.2,
-        "avg_comments": 0.6,
+        "key": "netsec_comparator",
+        "post_count": 118,
+        "total_impressions": 4264,
+        "avg_impressions": 36.14,
+        "avg_reach": 11.19,
+        "avg_reactions": 1.14,
+        "avg_comments": 0.81,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 2.1315,
-        "performance_score": 50.83,
+        "avg_engagement_rate": 13.9586,
+        "performance_score": 47.33,
         "rank": 3
       },
       {
-        "key": "ccde_architecture",
-        "post_count": 19,
-        "total_impressions": 3554,
-        "avg_impressions": 187.05,
-        "avg_reach": 100.11,
-        "avg_reactions": 2.89,
-        "avg_comments": 0.11,
+        "key": "cybersecurity_knowledge",
+        "post_count": 29,
+        "total_impressions": 4818,
+        "avg_impressions": 166.14,
+        "avg_reach": 74.0,
+        "avg_reactions": 2.17,
+        "avg_comments": 1.24,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 2.06,
-        "performance_score": 46.47,
+        "avg_engagement_rate": 2.1683,
+        "performance_score": 44.26,
         "rank": 4
       },
       {
-        "key": "other",
-        "post_count": 5,
-        "total_impressions": 899,
-        "avg_impressions": 179.8,
-        "avg_reach": 91.6,
-        "avg_reactions": 2.0,
-        "avg_comments": 0.2,
+        "key": "daily_tech_learning",
+        "post_count": 23,
+        "total_impressions": 3284,
+        "avg_impressions": 142.78,
+        "avg_reach": 55.04,
+        "avg_reactions": 2.22,
+        "avg_comments": 1.09,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 1.424,
-        "performance_score": 46.41,
+        "avg_engagement_rate": 2.4913,
+        "performance_score": 39.78,
         "rank": 5
       },
       {
-        "key": "breaking_intel",
-        "post_count": 34,
-        "total_impressions": 613,
-        "avg_impressions": 18.03,
-        "avg_reach": 5.85,
-        "avg_reactions": 1.26,
-        "avg_comments": 0.35,
+        "key": "ccde_architecture",
+        "post_count": 35,
+        "total_impressions": 7003,
+        "avg_impressions": 200.09,
+        "avg_reach": 96.8,
+        "avg_reactions": 2.09,
+        "avg_comments": 0.31,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 15.4894,
-        "performance_score": 39.07,
+        "avg_engagement_rate": 1.3369,
+        "performance_score": 31.48,
         "rank": 6
       },
       {
         "key": "architect_to_cto",
-        "post_count": 42,
-        "total_impressions": 4415,
-        "avg_impressions": 105.12,
-        "avg_reach": 46.95,
-        "avg_reactions": 2.79,
-        "avg_comments": 0.26,
+        "post_count": 55,
+        "total_impressions": 6846,
+        "avg_impressions": 124.47,
+        "avg_reach": 49.82,
+        "avg_reactions": 2.55,
+        "avg_comments": 0.47,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 3.0836,
-        "performance_score": 34.85,
+        "avg_engagement_rate": 2.5555,
+        "performance_score": 27.76,
         "rank": 7
       }
     ],
     "slots": [
       {
-        "key": "17:00",
+        "key": "22:43",
         "post_count": 1,
-        "total_impressions": 1022,
-        "avg_impressions": 1022.0,
-        "avg_reach": 666.0,
-        "avg_reactions": 11.0,
-        "avg_comments": 0.0,
+        "total_impressions": 2078,
+        "avg_impressions": 2078.0,
+        "avg_reach": 1289.0,
+        "avg_reactions": 41.0,
+        "avg_comments": 6.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 1.08,
-        "performance_score": 40.27,
+        "avg_engagement_rate": 2.26,
+        "performance_score": 52.56,
         "rank": 1
       },
       {
@@ -752,8 +1088,34 @@
         "avg_comments": 1.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 120.0,
-        "performance_score": 33.67,
+        "performance_score": 32.58,
         "rank": 2
+      },
+      {
+        "key": "21:06",
+        "post_count": 1,
+        "total_impressions": 27,
+        "avg_impressions": 27.0,
+        "avg_reach": 9.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 10.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 48.1481,
+        "performance_score": 32.56,
+        "rank": 3
+      },
+      {
+        "key": "22:42",
+        "post_count": 1,
+        "total_impressions": 38,
+        "avg_impressions": 38.0,
+        "avg_reach": 5.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 9.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 28.9474,
+        "performance_score": 25.97,
+        "rank": 4
       },
       {
         "key": "17:03",
@@ -765,21 +1127,34 @@
         "avg_comments": 8.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 3.7,
-        "performance_score": 32.55,
-        "rank": 3
+        "performance_score": 22.64,
+        "rank": 5
       },
       {
-        "key": "08:33",
+        "key": "23:02",
         "post_count": 1,
-        "total_impressions": 283,
-        "avg_impressions": 283.0,
-        "avg_reach": 167.0,
-        "avg_reactions": 3.0,
-        "avg_comments": 6.0,
+        "total_impressions": 800,
+        "avg_impressions": 800.0,
+        "avg_reach": 470.0,
+        "avg_reactions": 20.0,
+        "avg_comments": 3.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 3.18,
-        "performance_score": 26.87,
-        "rank": 4
+        "avg_engagement_rate": 2.88,
+        "performance_score": 22.12,
+        "rank": 6
+      },
+      {
+        "key": "17:00",
+        "post_count": 1,
+        "total_impressions": 1022,
+        "avg_impressions": 1022.0,
+        "avg_reach": 666.0,
+        "avg_reactions": 11.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 1.08,
+        "performance_score": 19.94,
+        "rank": 7
       },
       {
         "key": "17:22",
@@ -791,34 +1166,21 @@
         "avg_comments": 1.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 66.6667,
-        "performance_score": 20.46,
-        "rank": 5
+        "performance_score": 19.3,
+        "rank": 8
       },
       {
-        "key": "17:38",
+        "key": "08:33",
         "post_count": 1,
-        "total_impressions": 49,
-        "avg_impressions": 49.0,
-        "avg_reach": 25.0,
-        "avg_reactions": 2.0,
-        "avg_comments": 1.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 59.1837,
-        "performance_score": 19.21,
-        "rank": 6
-      },
-      {
-        "key": "10:34",
-        "post_count": 1,
-        "total_impressions": 393,
-        "avg_impressions": 393.0,
-        "avg_reach": 211.0,
+        "total_impressions": 318,
+        "avg_impressions": 318.0,
+        "avg_reach": 189.0,
         "avg_reactions": 3.0,
-        "avg_comments": 1.0,
+        "avg_comments": 6.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 1.02,
-        "performance_score": 18.14,
-        "rank": 7
+        "avg_engagement_rate": 2.83,
+        "performance_score": 18.83,
+        "rank": 9
       },
       {
         "key": "09:36",
@@ -830,8 +1192,8 @@
         "avg_comments": 1.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 52.381,
-        "performance_score": 17.24,
-        "rank": 8
+        "performance_score": 15.9,
+        "rank": 10
       },
       {
         "key": "14:45",
@@ -843,46 +1205,20 @@
         "avg_comments": 1.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 50.0,
-        "performance_score": 16.02,
-        "rank": 9
-      },
-      {
-        "key": "13:37",
-        "post_count": 1,
-        "total_impressions": 309,
-        "avg_impressions": 309.0,
-        "avg_reach": 182.0,
-        "avg_reactions": 3.0,
-        "avg_comments": 1.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 1.29,
-        "performance_score": 14.92,
-        "rank": 10
-      },
-      {
-        "key": "11:00",
-        "post_count": 2,
-        "total_impressions": 492,
-        "avg_impressions": 246.0,
-        "avg_reach": 117.5,
-        "avg_reactions": 3.5,
-        "avg_comments": 1.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 7.4582,
-        "performance_score": 13.99,
+        "performance_score": 15.0,
         "rank": 11
       },
       {
-        "key": "19:18",
+        "key": "18:58",
         "post_count": 1,
-        "total_impressions": 334,
-        "avg_impressions": 334.0,
-        "avg_reach": 249.0,
-        "avg_reactions": 2.0,
-        "avg_comments": 0.0,
+        "total_impressions": 15,
+        "avg_impressions": 15.0,
+        "avg_reach": 6.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 4.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 2.0958,
-        "performance_score": 13.6,
+        "avg_engagement_rate": 26.6667,
+        "performance_score": 14.96,
         "rank": 12
       },
       {
@@ -895,8 +1231,21 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 48.0,
-        "performance_score": 12.98,
+        "performance_score": 12.48,
         "rank": 13
+      },
+      {
+        "key": "17:38",
+        "post_count": 2,
+        "total_impressions": 121,
+        "avg_impressions": 60.5,
+        "avg_reach": 21.5,
+        "avg_reactions": 2.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 33.0641,
+        "performance_score": 11.43,
+        "rank": 14
       },
       {
         "key": "10:13",
@@ -908,8 +1257,21 @@
         "avg_comments": 1.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 34.1463,
-        "performance_score": 12.64,
-        "rank": 14
+        "performance_score": 11.33,
+        "rank": 15
+      },
+      {
+        "key": "19:07",
+        "post_count": 1,
+        "total_impressions": 7,
+        "avg_impressions": 7.0,
+        "avg_reach": 4.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 2.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 28.5714,
+        "performance_score": 11.28,
+        "rank": 16
       },
       {
         "key": "12:29",
@@ -921,21 +1283,8 @@
         "avg_comments": 2.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 27.2727,
-        "performance_score": 12.25,
-        "rank": 15
-      },
-      {
-        "key": "21:06",
-        "post_count": 1,
-        "total_impressions": 21,
-        "avg_impressions": 21.0,
-        "avg_reach": 6.0,
-        "avg_reactions": 2.0,
-        "avg_comments": 2.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 23.8095,
-        "performance_score": 11.77,
-        "rank": 16
+        "performance_score": 11.03,
+        "rank": 17
       },
       {
         "key": "10:31",
@@ -947,8 +1296,8 @@
         "avg_comments": 1.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 32.1178,
-        "performance_score": 11.66,
-        "rank": 17
+        "performance_score": 10.59,
+        "rank": 18
       },
       {
         "key": "15:15",
@@ -960,21 +1309,60 @@
         "avg_comments": 1.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 32.0,
-        "performance_score": 11.48,
-        "rank": 18
+        "performance_score": 10.48,
+        "rank": 19
       },
       {
-        "key": "17:31",
+        "key": "16:31",
+        "post_count": 3,
+        "total_impressions": 537,
+        "avg_impressions": 179.0,
+        "avg_reach": 89.67,
+        "avg_reactions": 1.33,
+        "avg_comments": 2.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 11.7833,
+        "performance_score": 10.39,
+        "rank": 20
+      },
+      {
+        "key": "10:34",
         "post_count": 1,
-        "total_impressions": 216,
-        "avg_impressions": 216.0,
-        "avg_reach": 87.0,
-        "avg_reactions": 1.0,
+        "total_impressions": 393,
+        "avg_impressions": 393.0,
+        "avg_reach": 211.0,
+        "avg_reactions": 3.0,
         "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 0.93,
-        "performance_score": 11.19,
-        "rank": 19
+        "avg_engagement_rate": 1.02,
+        "performance_score": 9.82,
+        "rank": 21
+      },
+      {
+        "key": "06:35",
+        "post_count": 1,
+        "total_impressions": 31,
+        "avg_impressions": 31.0,
+        "avg_reach": 4.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 3.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 12.9032,
+        "performance_score": 9.82,
+        "rank": 22
+      },
+      {
+        "key": "12:45",
+        "post_count": 1,
+        "total_impressions": 18,
+        "avg_impressions": 18.0,
+        "avg_reach": 2.0,
+        "avg_reactions": 3.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 27.7778,
+        "performance_score": 9.29,
+        "rank": 23
       },
       {
         "key": "13:30",
@@ -986,111 +1374,59 @@
         "avg_comments": 1.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 25.5814,
-        "performance_score": 10.58,
-        "rank": 20
-      },
-      {
-        "key": "18:00",
-        "post_count": 2,
-        "total_impressions": 28,
-        "avg_impressions": 14.0,
-        "avg_reach": 4.5,
-        "avg_reactions": 1.5,
-        "avg_comments": 1.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 24.4444,
-        "performance_score": 9.16,
-        "rank": 21
-      },
-      {
-        "key": "20:34",
-        "post_count": 1,
-        "total_impressions": 60,
-        "avg_impressions": 60.0,
-        "avg_reach": 35.0,
-        "avg_reactions": 2.0,
-        "avg_comments": 2.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 6.6667,
-        "performance_score": 9.02,
-        "rank": 22
-      },
-      {
-        "key": "08:34",
-        "post_count": 1,
-        "total_impressions": 72,
-        "avg_impressions": 72.0,
-        "avg_reach": 33.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 2.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 4.17,
-        "performance_score": 8.86,
-        "rank": 23
-      },
-      {
-        "key": "14:01",
-        "post_count": 1,
-        "total_impressions": 135,
-        "avg_impressions": 135.0,
-        "avg_reach": 59.0,
-        "avg_reactions": 3.0,
-        "avg_comments": 1.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 2.96,
-        "performance_score": 8.52,
+        "performance_score": 9.22,
         "rank": 24
       },
       {
-        "key": "14:08",
+        "key": "11:30",
         "post_count": 1,
-        "total_impressions": 23,
-        "avg_impressions": 23.0,
-        "avg_reach": 9.0,
-        "avg_reactions": 3.0,
-        "avg_comments": 0.0,
+        "total_impressions": 27,
+        "avg_impressions": 27.0,
+        "avg_reach": 11.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 2.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 30.4348,
-        "performance_score": 8.51,
+        "avg_engagement_rate": 18.5185,
+        "performance_score": 9.15,
         "rank": 25
       },
       {
-        "key": "16:31",
+        "key": "23:30",
         "post_count": 2,
-        "total_impressions": 344,
-        "avg_impressions": 172.0,
-        "avg_reach": 79.5,
-        "avg_reactions": 2.0,
-        "avg_comments": 0.5,
+        "total_impressions": 52,
+        "avg_impressions": 26.0,
+        "avg_reach": 3.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.5,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 2.075,
-        "performance_score": 8.5,
+        "avg_engagement_rate": 21.732,
+        "performance_score": 8.93,
         "rank": 26
       },
       {
-        "key": "20:02",
+        "key": "10:12",
         "post_count": 1,
-        "total_impressions": 176,
-        "avg_impressions": 176.0,
-        "avg_reach": 108.0,
-        "avg_reactions": 11.0,
-        "avg_comments": 0.0,
+        "total_impressions": 30,
+        "avg_impressions": 30.0,
+        "avg_reach": 12.0,
+        "avg_reactions": 3.0,
+        "avg_comments": 2.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 6.25,
-        "performance_score": 8.45,
+        "avg_engagement_rate": 16.6667,
+        "performance_score": 8.74,
         "rank": 27
       },
       {
-        "key": "14:04",
+        "key": "11:00",
         "post_count": 2,
-        "total_impressions": 27,
-        "avg_impressions": 13.5,
-        "avg_reach": 5.5,
-        "avg_reactions": 2.0,
+        "total_impressions": 492,
+        "avg_impressions": 246.0,
+        "avg_reach": 117.5,
+        "avg_reactions": 3.5,
         "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 21.6667,
-        "performance_score": 8.45,
+        "avg_engagement_rate": 7.4582,
+        "performance_score": 8.6,
         "rank": 28
       },
       {
@@ -1103,21 +1439,60 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 33.3333,
-        "performance_score": 8.45,
+        "performance_score": 8.39,
         "rank": 29
       },
       {
-        "key": "13:43",
+        "key": "18:53",
         "post_count": 1,
-        "total_impressions": 14,
-        "avg_impressions": 14.0,
-        "avg_reach": 7.0,
-        "avg_reactions": 1.0,
+        "total_impressions": 4,
+        "avg_impressions": 4.0,
+        "avg_reach": 1.0,
+        "avg_reactions": 0.0,
         "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 21.4286,
-        "performance_score": 8.41,
+        "avg_engagement_rate": 25.0,
+        "performance_score": 8.33,
         "rank": 30
+      },
+      {
+        "key": "13:37",
+        "post_count": 1,
+        "total_impressions": 309,
+        "avg_impressions": 309.0,
+        "avg_reach": 182.0,
+        "avg_reactions": 3.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 1.29,
+        "performance_score": 8.27,
+        "rank": 31
+      },
+      {
+        "key": "14:08",
+        "post_count": 1,
+        "total_impressions": 23,
+        "avg_impressions": 23.0,
+        "avg_reach": 9.0,
+        "avg_reactions": 3.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 30.4348,
+        "performance_score": 8.05,
+        "rank": 32
+      },
+      {
+        "key": "12:00",
+        "post_count": 1,
+        "total_impressions": 300,
+        "avg_impressions": 300.0,
+        "avg_reach": 120.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 1.0,
+        "performance_score": 8.02,
+        "rank": 33
       },
       {
         "key": "12:56",
@@ -1129,21 +1504,34 @@
         "avg_comments": 1.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 22.2222,
-        "performance_score": 8.41,
-        "rank": 31
+        "performance_score": 7.73,
+        "rank": 34
       },
       {
-        "key": "08:54",
-        "post_count": 1,
-        "total_impressions": 135,
-        "avg_impressions": 135.0,
-        "avg_reach": 55.0,
+        "key": "14:04",
+        "post_count": 2,
+        "total_impressions": 27,
+        "avg_impressions": 13.5,
+        "avg_reach": 5.5,
         "avg_reactions": 2.0,
         "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 2.22,
-        "performance_score": 8.34,
-        "rank": 32
+        "avg_engagement_rate": 21.6667,
+        "performance_score": 7.68,
+        "rank": 35
+      },
+      {
+        "key": "13:43",
+        "post_count": 1,
+        "total_impressions": 14,
+        "avg_impressions": 14.0,
+        "avg_reach": 7.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 21.4286,
+        "performance_score": 7.63,
+        "rank": 36
       },
       {
         "key": "15:45",
@@ -1155,47 +1543,8 @@
         "avg_comments": 1.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 20.0,
-        "performance_score": 8.28,
-        "rank": 33
-      },
-      {
-        "key": "19:00",
-        "post_count": 8,
-        "total_impressions": 1556,
-        "avg_impressions": 194.5,
-        "avg_reach": 102.62,
-        "avg_reactions": 2.0,
-        "avg_comments": 0.12,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 1.1562,
-        "performance_score": 8.2,
-        "rank": 34
-      },
-      {
-        "key": "13:27",
-        "post_count": 1,
-        "total_impressions": 182,
-        "avg_impressions": 182.0,
-        "avg_reach": 63.0,
-        "avg_reactions": 6.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 3.3,
-        "performance_score": 7.95,
-        "rank": 35
-      },
-      {
-        "key": "19:54",
-        "post_count": 1,
-        "total_impressions": 39,
-        "avg_impressions": 39.0,
-        "avg_reach": 16.0,
-        "avg_reactions": 2.0,
-        "avg_comments": 1.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 15.3846,
-        "performance_score": 7.87,
-        "rank": 36
+        "performance_score": 7.38,
+        "rank": 37
       },
       {
         "key": "18:03",
@@ -1207,8 +1556,60 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 27.7778,
-        "performance_score": 7.65,
-        "rank": 37
+        "performance_score": 7.29,
+        "rank": 38
+      },
+      {
+        "key": "18:45",
+        "post_count": 2,
+        "total_impressions": 37,
+        "avg_impressions": 18.5,
+        "avg_reach": 3.5,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 19.375,
+        "performance_score": 7.2,
+        "rank": 39
+      },
+      {
+        "key": "19:19",
+        "post_count": 1,
+        "total_impressions": 19,
+        "avg_impressions": 19.0,
+        "avg_reach": 3.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 2.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 10.5263,
+        "performance_score": 7.0,
+        "rank": 40
+      },
+      {
+        "key": "19:18",
+        "post_count": 1,
+        "total_impressions": 334,
+        "avg_impressions": 334.0,
+        "avg_reach": 249.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 2.0958,
+        "performance_score": 6.95,
+        "rank": 41
+      },
+      {
+        "key": "20:34",
+        "post_count": 1,
+        "total_impressions": 60,
+        "avg_impressions": 60.0,
+        "avg_reach": 35.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 2.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 6.6667,
+        "performance_score": 6.82,
+        "rank": 42
       },
       {
         "key": "12:46",
@@ -1220,8 +1621,34 @@
         "avg_comments": 1.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 18.1818,
-        "performance_score": 7.48,
-        "rank": 38
+        "performance_score": 6.76,
+        "rank": 43
+      },
+      {
+        "key": "17:42",
+        "post_count": 1,
+        "total_impressions": 47,
+        "avg_impressions": 47.0,
+        "avg_reach": 4.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 14.8936,
+        "performance_score": 6.63,
+        "rank": 44
+      },
+      {
+        "key": "19:54",
+        "post_count": 1,
+        "total_impressions": 39,
+        "avg_impressions": 39.0,
+        "avg_reach": 16.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 15.3846,
+        "performance_score": 6.6,
+        "rank": 45
       },
       {
         "key": "16:00",
@@ -1233,47 +1660,8 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 23.0205,
-        "performance_score": 7.4,
-        "rank": 39
-      },
-      {
-        "key": "18:30",
-        "post_count": 1,
-        "total_impressions": 12,
-        "avg_impressions": 12.0,
-        "avg_reach": 5.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 1.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 16.6667,
-        "performance_score": 7.14,
-        "rank": 40
-      },
-      {
-        "key": "08:30",
-        "post_count": 20,
-        "total_impressions": 1938,
-        "avg_impressions": 96.9,
-        "avg_reach": 46.3,
-        "avg_reactions": 2.65,
-        "avg_comments": 0.25,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 10.1011,
-        "performance_score": 6.94,
-        "rank": 41
-      },
-      {
-        "key": "17:02",
-        "post_count": 1,
-        "total_impressions": 59,
-        "avg_impressions": 59.0,
-        "avg_reach": 12.0,
-        "avg_reactions": 2.0,
-        "avg_comments": 1.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 8.4746,
-        "performance_score": 6.93,
-        "rank": 42
+        "performance_score": 6.56,
+        "rank": 46
       },
       {
         "key": "11:37",
@@ -1285,34 +1673,125 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 25.0,
-        "performance_score": 6.88,
-        "rank": 43
+        "performance_score": 6.56,
+        "rank": 47
       },
       {
-        "key": "17:01",
+        "key": "08:34",
         "post_count": 1,
-        "total_impressions": 163,
-        "avg_impressions": 163.0,
-        "avg_reach": 87.0,
-        "avg_reactions": 3.0,
-        "avg_comments": 0.0,
+        "total_impressions": 72,
+        "avg_impressions": 72.0,
+        "avg_reach": 33.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 2.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 1.84,
-        "performance_score": 6.84,
-        "rank": 44
+        "avg_engagement_rate": 4.17,
+        "performance_score": 6.43,
+        "rank": 48
       },
       {
-        "key": "21:36",
+        "key": "17:31",
         "post_count": 1,
-        "total_impressions": 87,
-        "avg_impressions": 87.0,
-        "avg_reach": 52.0,
+        "total_impressions": 216,
+        "avg_impressions": 216.0,
+        "avg_reach": 87.0,
         "avg_reactions": 1.0,
         "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 3.4483,
-        "performance_score": 6.77,
-        "rank": 45
+        "avg_engagement_rate": 0.93,
+        "performance_score": 6.39,
+        "rank": 49
+      },
+      {
+        "key": "02:30",
+        "post_count": 1,
+        "total_impressions": 215,
+        "avg_impressions": 215.0,
+        "avg_reach": 105.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 0.93,
+        "performance_score": 6.37,
+        "rank": 50
+      },
+      {
+        "key": "19:00",
+        "post_count": 8,
+        "total_impressions": 2337,
+        "avg_impressions": 292.12,
+        "avg_reach": 154.88,
+        "avg_reactions": 2.0,
+        "avg_comments": 0.25,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 0.915,
+        "performance_score": 6.35,
+        "rank": 51
+      },
+      {
+        "key": "18:00",
+        "post_count": 3,
+        "total_impressions": 113,
+        "avg_impressions": 37.67,
+        "avg_reach": 5.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 13.8994,
+        "performance_score": 6.2,
+        "rank": 52
+      },
+      {
+        "key": "06:13",
+        "post_count": 1,
+        "total_impressions": 32,
+        "avg_impressions": 32.0,
+        "avg_reach": 3.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 2.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 6.25,
+        "performance_score": 6.18,
+        "rank": 53
+      },
+      {
+        "key": "04:00",
+        "post_count": 2,
+        "total_impressions": 66,
+        "avg_impressions": 33.0,
+        "avg_reach": 1.5,
+        "avg_reactions": 0.0,
+        "avg_comments": 2.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 5.8986,
+        "performance_score": 6.11,
+        "rank": 54
+      },
+      {
+        "key": "06:00",
+        "post_count": 1,
+        "total_impressions": 186,
+        "avg_impressions": 186.0,
+        "avg_reach": 62.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 1.61,
+        "performance_score": 5.98,
+        "rank": 55
+      },
+      {
+        "key": "14:24",
+        "post_count": 1,
+        "total_impressions": 39,
+        "avg_impressions": 39.0,
+        "avg_reach": 4.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 12.8205,
+        "performance_score": 5.96,
+        "rank": 56
       },
       {
         "key": "23:00",
@@ -1324,34 +1803,203 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 21.2121,
-        "performance_score": 6.59,
-        "rank": 46
+        "performance_score": 5.94,
+        "rank": 57
       },
       {
-        "key": "09:53",
-        "post_count": 1,
-        "total_impressions": 161,
-        "avg_impressions": 161.0,
-        "avg_reach": 47.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 0.0,
+        "key": "14:05",
+        "post_count": 2,
+        "total_impressions": 121,
+        "avg_impressions": 60.5,
+        "avg_reach": 27.0,
+        "avg_reactions": 1.5,
+        "avg_comments": 1.5,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 0.62,
-        "performance_score": 6.46,
-        "rank": 47
+        "avg_engagement_rate": 6.8295,
+        "performance_score": 5.87,
+        "rank": 58
+      },
+      {
+        "key": "08:13",
+        "post_count": 1,
+        "total_impressions": 41,
+        "avg_impressions": 41.0,
+        "avg_reach": 2.0,
+        "avg_reactions": 3.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 12.1951,
+        "performance_score": 5.84,
+        "rank": 59
+      },
+      {
+        "key": "03:00",
+        "post_count": 8,
+        "total_impressions": 1834,
+        "avg_impressions": 229.25,
+        "avg_reach": 97.38,
+        "avg_reactions": 2.0,
+        "avg_comments": 0.5,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 1.1113,
+        "performance_score": 5.69,
+        "rank": 60
+      },
+      {
+        "key": "09:30",
+        "post_count": 1,
+        "total_impressions": 33,
+        "avg_impressions": 33.0,
+        "avg_reach": 5.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 12.1212,
+        "performance_score": 5.67,
+        "rank": 61
+      },
+      {
+        "key": "08:30",
+        "post_count": 34,
+        "total_impressions": 4362,
+        "avg_impressions": 128.29,
+        "avg_reach": 47.15,
+        "avg_reactions": 2.26,
+        "avg_comments": 0.76,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 6.6277,
+        "performance_score": 5.65,
+        "rank": 62
       },
       {
         "key": "10:30",
-        "post_count": 6,
-        "total_impressions": 114,
-        "avg_impressions": 19.0,
-        "avg_reach": 4.67,
-        "avg_reactions": 1.33,
-        "avg_comments": 0.67,
+        "post_count": 13,
+        "total_impressions": 498,
+        "avg_impressions": 38.31,
+        "avg_reach": 6.62,
+        "avg_reactions": 1.23,
+        "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 16.149,
-        "performance_score": 6.46,
-        "rank": 48
+        "avg_engagement_rate": 11.2777,
+        "performance_score": 5.56,
+        "rank": 63
+      },
+      {
+        "key": "14:30",
+        "post_count": 10,
+        "total_impressions": 732,
+        "avg_impressions": 73.2,
+        "avg_reach": 30.4,
+        "avg_reactions": 1.3,
+        "avg_comments": 0.9,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 9.1046,
+        "performance_score": 5.49,
+        "rank": 64
+      },
+      {
+        "key": "22:30",
+        "post_count": 2,
+        "total_impressions": 73,
+        "avg_impressions": 36.5,
+        "avg_reach": 3.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 11.0606,
+        "performance_score": 5.47,
+        "rank": 65
+      },
+      {
+        "key": "11:41",
+        "post_count": 1,
+        "total_impressions": 264,
+        "avg_impressions": 264.0,
+        "avg_reach": 105.0,
+        "avg_reactions": 4.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 1.52,
+        "performance_score": 5.46,
+        "rank": 66
+      },
+      {
+        "key": "19:34",
+        "post_count": 1,
+        "total_impressions": 124,
+        "avg_impressions": 124.0,
+        "avg_reach": 80.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 4.0323,
+        "performance_score": 5.39,
+        "rank": 67
+      },
+      {
+        "key": "17:30",
+        "post_count": 2,
+        "total_impressions": 52,
+        "avg_impressions": 26.0,
+        "avg_reach": 6.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 11.5385,
+        "performance_score": 5.39,
+        "rank": 68
+      },
+      {
+        "key": "13:00",
+        "post_count": 3,
+        "total_impressions": 204,
+        "avg_impressions": 68.0,
+        "avg_reach": 6.0,
+        "avg_reactions": 1.67,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 8.1596,
+        "performance_score": 5.35,
+        "rank": 69
+      },
+      {
+        "key": "14:01",
+        "post_count": 1,
+        "total_impressions": 135,
+        "avg_impressions": 135.0,
+        "avg_reach": 59.0,
+        "avg_reactions": 3.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 2.96,
+        "performance_score": 5.34,
+        "rank": 70
+      },
+      {
+        "key": "18:04",
+        "post_count": 1,
+        "total_impressions": 26,
+        "avg_impressions": 26.0,
+        "avg_reach": 4.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 19.2308,
+        "performance_score": 5.31,
+        "rank": 71
+      },
+      {
+        "key": "17:02",
+        "post_count": 1,
+        "total_impressions": 59,
+        "avg_impressions": 59.0,
+        "avg_reach": 12.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 8.4746,
+        "performance_score": 5.25,
+        "rank": 72
       },
       {
         "key": "22:20",
@@ -1363,138 +2011,47 @@
         "avg_comments": 1.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 10.7143,
-        "performance_score": 6.27,
-        "rank": 49
+        "performance_score": 5.22,
+        "rank": 73
       },
       {
-        "key": "12:31",
-        "post_count": 4,
-        "total_impressions": 369,
-        "avg_impressions": 92.25,
-        "avg_reach": 60.5,
-        "avg_reactions": 2.0,
-        "avg_comments": 0.5,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 5.2767,
-        "performance_score": 6.18,
-        "rank": 50
-      },
-      {
-        "key": "18:52",
+        "key": "20:35",
         "post_count": 1,
-        "total_impressions": 72,
-        "avg_impressions": 72.0,
-        "avg_reach": 30.0,
+        "total_impressions": 147,
+        "avg_impressions": 147.0,
+        "avg_reach": 52.0,
         "avg_reactions": 1.0,
         "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 2.78,
-        "performance_score": 6.01,
-        "rank": 51
+        "avg_engagement_rate": 1.36,
+        "performance_score": 5.17,
+        "rank": 74
       },
       {
-        "key": "19:01",
-        "post_count": 2,
-        "total_impressions": 156,
-        "avg_impressions": 78.0,
-        "avg_reach": 28.0,
-        "avg_reactions": 2.5,
-        "avg_comments": 0.5,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 6.3524,
-        "performance_score": 5.89,
-        "rank": 52
-      },
-      {
-        "key": "10:12",
+        "key": "08:54",
         "post_count": 1,
-        "total_impressions": 15,
-        "avg_impressions": 15.0,
-        "avg_reach": 6.0,
-        "avg_reactions": 3.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 20.0,
-        "performance_score": 5.59,
-        "rank": 53
-      },
-      {
-        "key": "19:15",
-        "post_count": 1,
-        "total_impressions": 27,
-        "avg_impressions": 27.0,
-        "avg_reach": 4.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 1.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 7.4074,
-        "performance_score": 5.41,
-        "rank": 54
-      },
-      {
-        "key": "19:02",
-        "post_count": 1,
-        "total_impressions": 127,
-        "avg_impressions": 127.0,
+        "total_impressions": 135,
+        "avg_impressions": 135.0,
         "avg_reach": 55.0,
         "avg_reactions": 2.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 1.57,
-        "performance_score": 5.36,
-        "rank": 55
-      },
-      {
-        "key": "18:18",
-        "post_count": 1,
-        "total_impressions": 126,
-        "avg_impressions": 126.0,
-        "avg_reach": 45.0,
-        "avg_reactions": 2.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 1.59,
-        "performance_score": 5.33,
-        "rank": 56
-      },
-      {
-        "key": "12:13",
-        "post_count": 1,
-        "total_impressions": 39,
-        "avg_impressions": 39.0,
-        "avg_reach": 12.0,
-        "avg_reactions": 1.0,
         "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 5.1282,
-        "performance_score": 5.31,
-        "rank": 57
+        "avg_engagement_rate": 2.22,
+        "performance_score": 5.15,
+        "rank": 75
       },
       {
-        "key": "09:20",
-        "post_count": 1,
-        "total_impressions": 124,
-        "avg_impressions": 124.0,
-        "avg_reach": 37.0,
-        "avg_reactions": 2.0,
-        "avg_comments": 0.0,
+        "key": "07:00",
+        "post_count": 2,
+        "total_impressions": 72,
+        "avg_impressions": 36.0,
+        "avg_reach": 4.0,
+        "avg_reactions": 0.5,
+        "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 1.61,
-        "performance_score": 5.26,
-        "rank": 58
-      },
-      {
-        "key": "22:03",
-        "post_count": 1,
-        "total_impressions": 129,
-        "avg_impressions": 129.0,
-        "avg_reach": 61.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 0.78,
-        "performance_score": 5.24,
-        "rank": 59
+        "avg_engagement_rate": 9.7835,
+        "performance_score": 5.14,
+        "rank": 76
       },
       {
         "key": "17:41",
@@ -1506,21 +2063,112 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 20.0,
-        "performance_score": 5.2,
-        "rank": 60
+        "performance_score": 5.1,
+        "rank": 77
       },
       {
         "key": "12:30",
-        "post_count": 18,
-        "total_impressions": 1589,
-        "avg_impressions": 88.28,
-        "avg_reach": 42.11,
-        "avg_reactions": 1.44,
-        "avg_comments": 0.39,
+        "post_count": 26,
+        "total_impressions": 3324,
+        "avg_impressions": 127.85,
+        "avg_reach": 50.38,
+        "avg_reactions": 1.62,
+        "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 2.648,
-        "performance_score": 5.09,
-        "rank": 61
+        "avg_engagement_rate": 2.4536,
+        "performance_score": 5.07,
+        "rank": 78
+      },
+      {
+        "key": "01:30",
+        "post_count": 1,
+        "total_impressions": 32,
+        "avg_impressions": 32.0,
+        "avg_reach": 3.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 9.375,
+        "performance_score": 4.96,
+        "rank": 79
+      },
+      {
+        "key": "20:02",
+        "post_count": 1,
+        "total_impressions": 176,
+        "avg_impressions": 176.0,
+        "avg_reach": 108.0,
+        "avg_reactions": 11.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 6.25,
+        "performance_score": 4.95,
+        "rank": 80
+      },
+      {
+        "key": "18:30",
+        "post_count": 5,
+        "total_impressions": 174,
+        "avg_impressions": 34.8,
+        "avg_reach": 3.2,
+        "avg_reactions": 0.6,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 9.0272,
+        "performance_score": 4.93,
+        "rank": 81
+      },
+      {
+        "key": "12:26",
+        "post_count": 1,
+        "total_impressions": 20,
+        "avg_impressions": 20.0,
+        "avg_reach": 1.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 10.0,
+        "performance_score": 4.88,
+        "rank": 82
+      },
+      {
+        "key": "12:10",
+        "post_count": 2,
+        "total_impressions": 80,
+        "avg_impressions": 40.0,
+        "avg_reach": 3.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 8.3333,
+        "performance_score": 4.85,
+        "rank": 83
+      },
+      {
+        "key": "00:09",
+        "post_count": 1,
+        "total_impressions": 81,
+        "avg_impressions": 81.0,
+        "avg_reach": 4.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 4.9383,
+        "performance_score": 4.79,
+        "rank": 84
+      },
+      {
+        "key": "09:00",
+        "post_count": 5,
+        "total_impressions": 333,
+        "avg_impressions": 66.6,
+        "avg_reach": 23.6,
+        "avg_reactions": 0.8,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 5.9096,
+        "performance_score": 4.76,
+        "rank": 85
       },
       {
         "key": "15:04",
@@ -1532,99 +2180,112 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 18.1818,
-        "performance_score": 4.98,
-        "rank": 62
+        "performance_score": 4.76,
+        "rank": 86
       },
       {
-        "key": "10:01",
+        "key": "18:10",
         "post_count": 1,
-        "total_impressions": 109,
-        "avg_impressions": 109.0,
-        "avg_reach": 25.0,
-        "avg_reactions": 3.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 2.75,
-        "performance_score": 4.95,
-        "rank": 63
-      },
-      {
-        "key": "22:02",
-        "post_count": 3,
-        "total_impressions": 297,
-        "avg_impressions": 99.0,
-        "avg_reach": 56.0,
-        "avg_reactions": 1.67,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 4.3049,
-        "performance_score": 4.95,
-        "rank": 64
-      },
-      {
-        "key": "14:30",
-        "post_count": 5,
-        "total_impressions": 314,
-        "avg_impressions": 62.8,
-        "avg_reach": 35.0,
-        "avg_reactions": 1.4,
-        "avg_comments": 0.4,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 5.737,
-        "performance_score": 4.89,
-        "rank": 65
-      },
-      {
-        "key": "09:41",
-        "post_count": 1,
-        "total_impressions": 14,
-        "avg_impressions": 14.0,
-        "avg_reach": 5.0,
-        "avg_reactions": 0.0,
-        "avg_comments": 1.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 7.1429,
-        "performance_score": 4.83,
-        "rank": 66
-      },
-      {
-        "key": "14:33",
-        "post_count": 1,
-        "total_impressions": 15,
-        "avg_impressions": 15.0,
+        "total_impressions": 23,
+        "avg_impressions": 23.0,
         "avg_reach": 2.0,
         "avg_reactions": 0.0,
         "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 6.6667,
-        "performance_score": 4.75,
-        "rank": 67
+        "avg_engagement_rate": 8.6957,
+        "performance_score": 4.62,
+        "rank": 87
       },
       {
-        "key": "18:35",
+        "key": "21:36",
         "post_count": 1,
-        "total_impressions": 15,
-        "avg_impressions": 15.0,
-        "avg_reach": 1.0,
-        "avg_reactions": 0.0,
+        "total_impressions": 87,
+        "avg_impressions": 87.0,
+        "avg_reach": 52.0,
+        "avg_reactions": 1.0,
         "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 6.6667,
-        "performance_score": 4.75,
-        "rank": 68
+        "avg_engagement_rate": 3.4483,
+        "performance_score": 4.54,
+        "rank": 88
       },
       {
-        "key": "20:30",
+        "key": "11:04",
         "post_count": 1,
-        "total_impressions": 109,
-        "avg_impressions": 109.0,
-        "avg_reach": 55.0,
+        "total_impressions": 51,
+        "avg_impressions": 51.0,
+        "avg_reach": 5.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 5.8824,
+        "performance_score": 4.45,
+        "rank": 89
+      },
+      {
+        "key": "13:46",
+        "post_count": 1,
+        "total_impressions": 41,
+        "avg_impressions": 41.0,
+        "avg_reach": 12.0,
         "avg_reactions": 2.0,
         "avg_comments": 0.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 1.83,
-        "performance_score": 4.72,
-        "rank": 69
+        "avg_engagement_rate": 14.6341,
+        "performance_score": 4.45,
+        "rank": 90
+      },
+      {
+        "key": "00:15",
+        "post_count": 1,
+        "total_impressions": 26,
+        "avg_impressions": 26.0,
+        "avg_reach": 3.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 7.6923,
+        "performance_score": 4.42,
+        "rank": 91
+      },
+      {
+        "key": "19:15",
+        "post_count": 1,
+        "total_impressions": 27,
+        "avg_impressions": 27.0,
+        "avg_reach": 4.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 7.4074,
+        "performance_score": 4.37,
+        "rank": 92
+      },
+      {
+        "key": "13:27",
+        "post_count": 1,
+        "total_impressions": 182,
+        "avg_impressions": 182.0,
+        "avg_reach": 63.0,
+        "avg_reactions": 6.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 3.3,
+        "performance_score": 4.33,
+        "rank": 93
+      },
+      {
+        "key": "22:47",
+        "post_count": 1,
+        "total_impressions": 28,
+        "avg_impressions": 28.0,
+        "avg_reach": 2.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 7.1429,
+        "performance_score": 4.32,
+        "rank": 94
       },
       {
         "key": "07:03",
@@ -1636,8 +2297,151 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 15.7895,
-        "performance_score": 4.69,
-        "rank": 70
+        "performance_score": 4.31,
+        "rank": 95
+      },
+      {
+        "key": "20:30",
+        "post_count": 13,
+        "total_impressions": 2141,
+        "avg_impressions": 164.69,
+        "avg_reach": 68.38,
+        "avg_reactions": 1.23,
+        "avg_comments": 0.46,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 0.6808,
+        "performance_score": 4.26,
+        "rank": 96
+      },
+      {
+        "key": "19:01",
+        "post_count": 2,
+        "total_impressions": 170,
+        "avg_impressions": 85.0,
+        "avg_reach": 30.5,
+        "avg_reactions": 2.5,
+        "avg_comments": 0.5,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 6.2374,
+        "performance_score": 4.2,
+        "rank": 97
+      },
+      {
+        "key": "12:31",
+        "post_count": 4,
+        "total_impressions": 387,
+        "avg_impressions": 96.75,
+        "avg_reach": 63.75,
+        "avg_reactions": 2.0,
+        "avg_comments": 0.5,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 5.2442,
+        "performance_score": 4.17,
+        "rank": 98
+      },
+      {
+        "key": "19:28",
+        "post_count": 1,
+        "total_impressions": 13,
+        "avg_impressions": 13.0,
+        "avg_reach": 1.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 7.6923,
+        "performance_score": 4.17,
+        "rank": 99
+      },
+      {
+        "key": "18:52",
+        "post_count": 1,
+        "total_impressions": 72,
+        "avg_impressions": 72.0,
+        "avg_reach": 30.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 2.78,
+        "performance_score": 4.08,
+        "rank": 100
+      },
+      {
+        "key": "08:10",
+        "post_count": 1,
+        "total_impressions": 14,
+        "avg_impressions": 14.0,
+        "avg_reach": 1.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 7.1429,
+        "performance_score": 4.06,
+        "rank": 101
+      },
+      {
+        "key": "09:41",
+        "post_count": 1,
+        "total_impressions": 14,
+        "avg_impressions": 14.0,
+        "avg_reach": 5.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 7.1429,
+        "performance_score": 4.06,
+        "rank": 102
+      },
+      {
+        "key": "12:13",
+        "post_count": 1,
+        "total_impressions": 39,
+        "avg_impressions": 39.0,
+        "avg_reach": 12.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 5.1282,
+        "performance_score": 4.03,
+        "rank": 103
+      },
+      {
+        "key": "16:33",
+        "post_count": 2,
+        "total_impressions": 79,
+        "avg_impressions": 39.5,
+        "avg_reach": 6.5,
+        "avg_reactions": 0.5,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 4.8039,
+        "performance_score": 3.96,
+        "rank": 104
+      },
+      {
+        "key": "14:33",
+        "post_count": 1,
+        "total_impressions": 15,
+        "avg_impressions": 15.0,
+        "avg_reach": 2.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 6.6667,
+        "performance_score": 3.96,
+        "rank": 105
+      },
+      {
+        "key": "18:35",
+        "post_count": 1,
+        "total_impressions": 15,
+        "avg_impressions": 15.0,
+        "avg_reach": 1.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 6.6667,
+        "performance_score": 3.96,
+        "rank": 106
       },
       {
         "key": "13:48",
@@ -1649,86 +2453,8 @@
         "avg_comments": 1.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 6.25,
-        "performance_score": 4.69,
-        "rank": 71
-      },
-      {
-        "key": "08:32",
-        "post_count": 3,
-        "total_impressions": 215,
-        "avg_impressions": 71.67,
-        "avg_reach": 31.67,
-        "avg_reactions": 2.33,
-        "avg_comments": 0.33,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 3.9873,
-        "performance_score": 4.63,
-        "rank": 72
-      },
-      {
-        "key": "08:42",
-        "post_count": 1,
-        "total_impressions": 18,
-        "avg_impressions": 18.0,
-        "avg_reach": 2.0,
-        "avg_reactions": 0.0,
-        "avg_comments": 1.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 5.5556,
-        "performance_score": 4.59,
-        "rank": 73
-      },
-      {
-        "key": "18:01",
-        "post_count": 1,
-        "total_impressions": 32,
-        "avg_impressions": 32.0,
-        "avg_reach": 20.0,
-        "avg_reactions": 4.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 12.5,
-        "performance_score": 4.38,
-        "rank": 74
-      },
-      {
-        "key": "08:01",
-        "post_count": 17,
-        "total_impressions": 1317,
-        "avg_impressions": 77.47,
-        "avg_reach": 35.94,
-        "avg_reactions": 3.71,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 4.98,
-        "performance_score": 4.28,
-        "rank": 75
-      },
-      {
-        "key": "15:12",
-        "post_count": 1,
-        "total_impressions": 101,
-        "avg_impressions": 101.0,
-        "avg_reach": 20.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 0.99,
-        "performance_score": 4.2,
-        "rank": 76
-      },
-      {
-        "key": "08:43",
-        "post_count": 1,
-        "total_impressions": 83,
-        "avg_impressions": 83.0,
-        "avg_reach": 25.0,
-        "avg_reactions": 3.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 3.61,
-        "performance_score": 4.15,
-        "rank": 77
+        "performance_score": 3.87,
+        "rank": 107
       },
       {
         "key": "22:05",
@@ -1740,34 +2466,73 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 14.2857,
-        "performance_score": 4.12,
-        "rank": 78
+        "performance_score": 3.84,
+        "rank": 108
       },
       {
-        "key": "14:00",
+        "key": "00:59",
         "post_count": 1,
-        "total_impressions": 85,
-        "avg_impressions": 85.0,
-        "avg_reach": 13.0,
-        "avg_reactions": 2.0,
+        "total_impressions": 17,
+        "avg_impressions": 17.0,
+        "avg_reach": 1.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 5.8824,
+        "performance_score": 3.8,
+        "rank": 109
+      },
+      {
+        "key": "18:01",
+        "post_count": 1,
+        "total_impressions": 32,
+        "avg_impressions": 32.0,
+        "avg_reach": 20.0,
+        "avg_reactions": 4.0,
         "avg_comments": 0.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 2.3529,
-        "performance_score": 3.92,
-        "rank": 79
+        "avg_engagement_rate": 12.5,
+        "performance_score": 3.74,
+        "rank": 110
       },
       {
-        "key": "23:03",
+        "key": "01:08",
         "post_count": 1,
-        "total_impressions": 15,
-        "avg_impressions": 15.0,
+        "total_impressions": 18,
+        "avg_impressions": 18.0,
+        "avg_reach": 1.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 5.5556,
+        "performance_score": 3.74,
+        "rank": 111
+      },
+      {
+        "key": "02:07",
+        "post_count": 1,
+        "total_impressions": 18,
+        "avg_impressions": 18.0,
+        "avg_reach": 3.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 5.5556,
+        "performance_score": 3.74,
+        "rank": 112
+      },
+      {
+        "key": "08:42",
+        "post_count": 1,
+        "total_impressions": 18,
+        "avg_impressions": 18.0,
         "avg_reach": 2.0,
         "avg_reactions": 0.0,
-        "avg_comments": 0.0,
+        "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 13.3333,
-        "performance_score": 3.92,
-        "rank": 80
+        "avg_engagement_rate": 5.5556,
+        "performance_score": 3.74,
+        "rank": 113
       },
       {
         "key": "18:07",
@@ -1779,21 +2544,203 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 14.2857,
-        "performance_score": 3.85,
-        "rank": 81
+        "performance_score": 3.71,
+        "rank": 114
       },
       {
-        "key": "08:36",
-        "post_count": 2,
-        "total_impressions": 175,
-        "avg_impressions": 87.5,
-        "avg_reach": 20.5,
+        "key": "00:28",
+        "post_count": 1,
+        "total_impressions": 20,
+        "avg_impressions": 20.0,
+        "avg_reach": 1.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 5.0,
+        "performance_score": 3.63,
+        "rank": 115
+      },
+      {
+        "key": "20:14",
+        "post_count": 1,
+        "total_impressions": 20,
+        "avg_impressions": 20.0,
+        "avg_reach": 1.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 5.0,
+        "performance_score": 3.63,
+        "rank": 116
+      },
+      {
+        "key": "17:01",
+        "post_count": 1,
+        "total_impressions": 163,
+        "avg_impressions": 163.0,
+        "avg_reach": 87.0,
+        "avg_reactions": 3.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 1.84,
+        "performance_score": 3.6,
+        "rank": 117
+      },
+      {
+        "key": "00:48",
+        "post_count": 1,
+        "total_impressions": 21,
+        "avg_impressions": 21.0,
+        "avg_reach": 1.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 4.7619,
+        "performance_score": 3.59,
+        "rank": 118
+      },
+      {
+        "key": "06:05",
+        "post_count": 1,
+        "total_impressions": 27,
+        "avg_impressions": 27.0,
+        "avg_reach": 2.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 3.7037,
+        "performance_score": 3.45,
+        "rank": 119
+      },
+      {
+        "key": "06:10",
+        "post_count": 1,
+        "total_impressions": 27,
+        "avg_impressions": 27.0,
+        "avg_reach": 13.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 3.7037,
+        "performance_score": 3.45,
+        "rank": 120
+      },
+      {
+        "key": "01:15",
+        "post_count": 1,
+        "total_impressions": 28,
+        "avg_impressions": 28.0,
+        "avg_reach": 2.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 3.5714,
+        "performance_score": 3.43,
+        "rank": 121
+      },
+      {
+        "key": "04:13",
+        "post_count": 1,
+        "total_impressions": 30,
+        "avg_impressions": 30.0,
+        "avg_reach": 2.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 3.3333,
+        "performance_score": 3.41,
+        "rank": 122
+      },
+      {
+        "key": "19:14",
+        "post_count": 1,
+        "total_impressions": 30,
+        "avg_impressions": 30.0,
+        "avg_reach": 14.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 3.3333,
+        "performance_score": 3.41,
+        "rank": 123
+      },
+      {
+        "key": "08:03",
+        "post_count": 1,
+        "total_impressions": 40,
+        "avg_impressions": 40.0,
+        "avg_reach": 2.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 2.5,
+        "performance_score": 3.39,
+        "rank": 124
+      },
+      {
+        "key": "02:12",
+        "post_count": 1,
+        "total_impressions": 37,
+        "avg_impressions": 37.0,
+        "avg_reach": 2.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 2.7027,
+        "performance_score": 3.39,
+        "rank": 125
+      },
+      {
+        "key": "04:15",
+        "post_count": 1,
+        "total_impressions": 35,
+        "avg_impressions": 35.0,
+        "avg_reach": 3.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 1.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 2.8571,
+        "performance_score": 3.39,
+        "rank": 126
+      },
+      {
+        "key": "10:17",
+        "post_count": 1,
+        "total_impressions": 27,
+        "avg_impressions": 27.0,
+        "avg_reach": 5.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 11.1111,
+        "performance_score": 3.3,
+        "rank": 127
+      },
+      {
+        "key": "16:30",
+        "post_count": 15,
+        "total_impressions": 1100,
+        "avg_impressions": 73.33,
+        "avg_reach": 23.8,
+        "avg_reactions": 1.2,
+        "avg_comments": 0.6,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 2.7221,
+        "performance_score": 3.29,
+        "rank": 128
+      },
+      {
+        "key": "09:53",
+        "post_count": 1,
+        "total_impressions": 161,
+        "avg_impressions": 161.0,
+        "avg_reach": 47.0,
         "avg_reactions": 1.0,
         "avg_comments": 0.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 1.225,
-        "performance_score": 3.73,
-        "rank": 82
+        "avg_engagement_rate": 0.62,
+        "performance_score": 3.25,
+        "rank": 129
       },
       {
         "key": "08:57",
@@ -1805,86 +2752,99 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 10.0,
-        "performance_score": 3.67,
-        "rank": 83
+        "performance_score": 3.08,
+        "rank": 130
       },
       {
-        "key": "20:03",
-        "post_count": 2,
-        "total_impressions": 105,
-        "avg_impressions": 52.5,
-        "avg_reach": 19.5,
+        "key": "08:32",
+        "post_count": 3,
+        "total_impressions": 235,
+        "avg_impressions": 78.33,
+        "avg_reach": 35.33,
+        "avg_reactions": 2.33,
+        "avg_comments": 0.33,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 3.5873,
+        "performance_score": 3.06,
+        "rank": 131
+      },
+      {
+        "key": "19:02",
+        "post_count": 1,
+        "total_impressions": 139,
+        "avg_impressions": 139.0,
+        "avg_reach": 61.0,
         "avg_reactions": 2.0,
         "avg_comments": 0.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 6.1404,
-        "performance_score": 3.59,
-        "rank": 84
+        "avg_engagement_rate": 1.44,
+        "performance_score": 3.04,
+        "rank": 132
       },
       {
-        "key": "09:05",
+        "key": "22:02",
+        "post_count": 3,
+        "total_impressions": 297,
+        "avg_impressions": 99.0,
+        "avg_reach": 56.0,
+        "avg_reactions": 1.67,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 4.3049,
+        "performance_score": 2.98,
+        "rank": 133
+      },
+      {
+        "key": "08:01",
+        "post_count": 18,
+        "total_impressions": 1509,
+        "avg_impressions": 83.83,
+        "avg_reach": 36.83,
+        "avg_reactions": 3.72,
+        "avg_comments": 0.11,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 4.5572,
+        "performance_score": 2.97,
+        "rank": 134
+      },
+      {
+        "key": "18:18",
         "post_count": 1,
-        "total_impressions": 55,
-        "avg_impressions": 55.0,
-        "avg_reach": 32.0,
+        "total_impressions": 126,
+        "avg_impressions": 126.0,
+        "avg_reach": 45.0,
         "avg_reactions": 2.0,
         "avg_comments": 0.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 5.4545,
-        "performance_score": 3.52,
-        "rank": 85
+        "avg_engagement_rate": 1.59,
+        "performance_score": 2.82,
+        "rank": 135
       },
       {
-        "key": "08:49",
+        "key": "09:20",
         "post_count": 1,
-        "total_impressions": 79,
-        "avg_impressions": 79.0,
-        "avg_reach": 22.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 1.27,
-        "performance_score": 3.41,
-        "rank": 86
-      },
-      {
-        "key": "19:05",
-        "post_count": 1,
-        "total_impressions": 19,
-        "avg_impressions": 19.0,
-        "avg_reach": 5.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 10.5263,
-        "performance_score": 3.38,
-        "rank": 87
-      },
-      {
-        "key": "12:43",
-        "post_count": 1,
-        "total_impressions": 64,
-        "avg_impressions": 64.0,
-        "avg_reach": 9.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 3.125,
-        "performance_score": 3.29,
-        "rank": 88
-      },
-      {
-        "key": "16:30",
-        "post_count": 5,
-        "total_impressions": 305,
-        "avg_impressions": 61.0,
-        "avg_reach": 22.6,
+        "total_impressions": 124,
+        "avg_impressions": 124.0,
+        "avg_reach": 37.0,
         "avg_reactions": 2.0,
         "avg_comments": 0.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 3.612,
-        "performance_score": 3.29,
-        "rank": 89
+        "avg_engagement_rate": 1.61,
+        "performance_score": 2.79,
+        "rank": 136
+      },
+      {
+        "key": "10:01",
+        "post_count": 1,
+        "total_impressions": 109,
+        "avg_impressions": 109.0,
+        "avg_reach": 25.0,
+        "avg_reactions": 3.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 2.75,
+        "performance_score": 2.79,
+        "rank": 137
       },
       {
         "key": "00:55",
@@ -1896,8 +2856,8 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 9.5238,
-        "performance_score": 3.2,
-        "rank": 90
+        "performance_score": 2.79,
+        "rank": 138
       },
       {
         "key": "08:25",
@@ -1909,8 +2869,8 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 9.5238,
-        "performance_score": 3.2,
-        "rank": 91
+        "performance_score": 2.79,
+        "rank": 139
       },
       {
         "key": "09:25",
@@ -1922,86 +2882,73 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 9.5238,
-        "performance_score": 3.2,
-        "rank": 92
+        "performance_score": 2.79,
+        "rank": 140
       },
       {
-        "key": "08:31",
+        "key": "19:05",
         "post_count": 1,
-        "total_impressions": 71,
-        "avg_impressions": 71.0,
-        "avg_reach": 21.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 1.41,
-        "performance_score": 3.13,
-        "rank": 93
-      },
-      {
-        "key": "15:35",
-        "post_count": 1,
-        "total_impressions": 27,
-        "avg_impressions": 27.0,
-        "avg_reach": 20.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 7.4074,
-        "performance_score": 2.91,
-        "rank": 94
-      },
-      {
-        "key": "21:48",
-        "post_count": 1,
-        "total_impressions": 64,
-        "avg_impressions": 64.0,
-        "avg_reach": 21.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 1.56,
-        "performance_score": 2.89,
-        "rank": 95
-      },
-      {
-        "key": "15:18",
-        "post_count": 1,
-        "total_impressions": 10,
-        "avg_impressions": 10.0,
+        "total_impressions": 21,
+        "avg_impressions": 21.0,
         "avg_reach": 5.0,
         "avg_reactions": 1.0,
         "avg_comments": 0.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 10.0,
-        "performance_score": 2.89,
-        "rank": 96
+        "avg_engagement_rate": 9.5238,
+        "performance_score": 2.79,
+        "rank": 141
       },
       {
-        "key": "20:12",
+        "key": "23:03",
         "post_count": 1,
-        "total_impressions": 37,
-        "avg_impressions": 37.0,
-        "avg_reach": 5.0,
+        "total_impressions": 21,
+        "avg_impressions": 21.0,
+        "avg_reach": 2.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 9.5238,
+        "performance_score": 2.79,
+        "rank": 142
+      },
+      {
+        "key": "22:03",
+        "post_count": 1,
+        "total_impressions": 129,
+        "avg_impressions": 129.0,
+        "avg_reach": 61.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 0.78,
+        "performance_score": 2.68,
+        "rank": 143
+      },
+      {
+        "key": "08:43",
+        "post_count": 1,
+        "total_impressions": 100,
+        "avg_impressions": 100.0,
+        "avg_reach": 30.0,
+        "avg_reactions": 3.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 3.0,
+        "performance_score": 2.67,
+        "rank": 144
+      },
+      {
+        "key": "07:29",
+        "post_count": 1,
+        "total_impressions": 40,
+        "avg_impressions": 40.0,
+        "avg_reach": 3.0,
         "avg_reactions": 2.0,
         "avg_comments": 0.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 5.41,
-        "performance_score": 2.8,
-        "rank": 97
-      },
-      {
-        "key": "14:05",
-        "post_count": 1,
-        "total_impressions": 58,
-        "avg_impressions": 58.0,
-        "avg_reach": 27.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 1.72,
-        "performance_score": 2.7,
-        "rank": 98
+        "avg_engagement_rate": 7.5,
+        "performance_score": 2.64,
+        "rank": 145
       },
       {
         "key": "08:14",
@@ -2013,21 +2960,99 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 9.0909,
-        "performance_score": 2.7,
-        "rank": 99
+        "performance_score": 2.48,
+        "rank": 146
       },
       {
-        "key": "10:17",
+        "key": "09:05",
         "post_count": 1,
-        "total_impressions": 11,
-        "avg_impressions": 11.0,
-        "avg_reach": 5.0,
+        "total_impressions": 55,
+        "avg_impressions": 55.0,
+        "avg_reach": 32.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 5.4545,
+        "performance_score": 2.42,
+        "rank": 147
+      },
+      {
+        "key": "15:35",
+        "post_count": 1,
+        "total_impressions": 27,
+        "avg_impressions": 27.0,
+        "avg_reach": 20.0,
         "avg_reactions": 1.0,
         "avg_comments": 0.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 9.0909,
-        "performance_score": 2.7,
-        "rank": 100
+        "avg_engagement_rate": 7.4074,
+        "performance_score": 2.37,
+        "rank": 148
+      },
+      {
+        "key": "14:00",
+        "post_count": 1,
+        "total_impressions": 85,
+        "avg_impressions": 85.0,
+        "avg_reach": 13.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 2.3529,
+        "performance_score": 2.22,
+        "rank": 149
+      },
+      {
+        "key": "20:03",
+        "post_count": 2,
+        "total_impressions": 111,
+        "avg_impressions": 55.5,
+        "avg_reach": 20.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 4.5362,
+        "performance_score": 2.2,
+        "rank": 150
+      },
+      {
+        "key": "15:12",
+        "post_count": 1,
+        "total_impressions": 101,
+        "avg_impressions": 101.0,
+        "avg_reach": 20.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 0.99,
+        "performance_score": 2.19,
+        "rank": 151
+      },
+      {
+        "key": "15:18",
+        "post_count": 1,
+        "total_impressions": 35,
+        "avg_impressions": 35.0,
+        "avg_reach": 10.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 5.7143,
+        "performance_score": 2.1,
+        "rank": 152
+      },
+      {
+        "key": "20:12",
+        "post_count": 1,
+        "total_impressions": 37,
+        "avg_impressions": 37.0,
+        "avg_reach": 5.0,
+        "avg_reactions": 2.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 5.41,
+        "performance_score": 2.06,
+        "rank": 153
       },
       {
         "key": "16:04",
@@ -2039,21 +3064,86 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 7.1429,
-        "performance_score": 2.33,
-        "rank": 101
+        "performance_score": 2.06,
+        "rank": 154
       },
       {
-        "key": "17:50",
+        "key": "12:43",
         "post_count": 1,
-        "total_impressions": 44,
-        "avg_impressions": 44.0,
-        "avg_reach": 16.0,
+        "total_impressions": 64,
+        "avg_impressions": 64.0,
+        "avg_reach": 9.0,
         "avg_reactions": 1.0,
         "avg_comments": 0.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 2.27,
-        "performance_score": 2.29,
-        "rank": 102
+        "avg_engagement_rate": 3.125,
+        "performance_score": 2.01,
+        "rank": 155
+      },
+      {
+        "key": "08:36",
+        "post_count": 2,
+        "total_impressions": 175,
+        "avg_impressions": 87.5,
+        "avg_reach": 20.5,
+        "avg_reactions": 1.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 1.225,
+        "performance_score": 1.99,
+        "rank": 156
+      },
+      {
+        "key": "08:31",
+        "post_count": 1,
+        "total_impressions": 84,
+        "avg_impressions": 84.0,
+        "avg_reach": 24.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 1.19,
+        "performance_score": 1.91,
+        "rank": 157
+      },
+      {
+        "key": "08:49",
+        "post_count": 1,
+        "total_impressions": 79,
+        "avg_impressions": 79.0,
+        "avg_reach": 22.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 1.27,
+        "performance_score": 1.84,
+        "rank": 158
+      },
+      {
+        "key": "21:48",
+        "post_count": 1,
+        "total_impressions": 67,
+        "avg_impressions": 67.0,
+        "avg_reach": 23.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 1.49,
+        "performance_score": 1.66,
+        "rank": 159
+      },
+      {
+        "key": "11:49",
+        "post_count": 1,
+        "total_impressions": 21,
+        "avg_impressions": 21.0,
+        "avg_reach": 3.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 4.7619,
+        "performance_score": 1.59,
+        "rank": 160
       },
       {
         "key": "23:47",
@@ -2065,8 +3155,8 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 4.7619,
-        "performance_score": 2.01,
-        "rank": 103
+        "performance_score": 1.59,
+        "rank": 161
       },
       {
         "key": "11:05",
@@ -2078,34 +3168,8 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 4.5455,
-        "performance_score": 2.0,
-        "rank": 104
-      },
-      {
-        "key": "14:40",
-        "post_count": 1,
-        "total_impressions": 27,
-        "avg_impressions": 27.0,
-        "avg_reach": 4.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 3.7037,
-        "performance_score": 1.98,
-        "rank": 105
-      },
-      {
-        "key": "23:20",
-        "post_count": 1,
-        "total_impressions": 26,
-        "avg_impressions": 26.0,
-        "avg_reach": 12.0,
-        "avg_reactions": 1.0,
-        "avg_comments": 0.0,
-        "avg_shares": 0.0,
-        "avg_engagement_rate": 3.8462,
-        "performance_score": 1.98,
-        "rank": 106
+        "performance_score": 1.56,
+        "rank": 162
       },
       {
         "key": "10:06",
@@ -2117,8 +3181,60 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 4.1667,
-        "performance_score": 1.98,
-        "rank": 107
+        "performance_score": 1.5,
+        "rank": 163
+      },
+      {
+        "key": "23:20",
+        "post_count": 1,
+        "total_impressions": 26,
+        "avg_impressions": 26.0,
+        "avg_reach": 12.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 3.8462,
+        "performance_score": 1.46,
+        "rank": 164
+      },
+      {
+        "key": "14:40",
+        "post_count": 1,
+        "total_impressions": 27,
+        "avg_impressions": 27.0,
+        "avg_reach": 4.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 3.7037,
+        "performance_score": 1.45,
+        "rank": 165
+      },
+      {
+        "key": "17:50",
+        "post_count": 1,
+        "total_impressions": 44,
+        "avg_impressions": 44.0,
+        "avg_reach": 16.0,
+        "avg_reactions": 1.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 2.27,
+        "performance_score": 1.41,
+        "rank": 166
+      },
+      {
+        "key": "05:45",
+        "post_count": 1,
+        "total_impressions": 29,
+        "avg_impressions": 29.0,
+        "avg_reach": 2.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 0.0,
+        "performance_score": 0.56,
+        "rank": 167
       },
       {
         "key": "08:45",
@@ -2130,21 +3246,34 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 0.0,
-        "performance_score": 0.9,
-        "rank": 108
+        "performance_score": 0.44,
+        "rank": 168
+      },
+      {
+        "key": "04:11",
+        "post_count": 1,
+        "total_impressions": 19,
+        "avg_impressions": 19.0,
+        "avg_reach": 1.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 0.0,
+        "performance_score": 0.37,
+        "rank": 169
       },
       {
         "key": "22:07",
         "post_count": 1,
-        "total_impressions": 12,
-        "avg_impressions": 12.0,
+        "total_impressions": 15,
+        "avg_impressions": 15.0,
         "avg_reach": 3.0,
         "avg_reactions": 0.0,
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 0.0,
-        "performance_score": 0.47,
-        "rank": 109
+        "performance_score": 0.29,
+        "rank": 170
       },
       {
         "key": "15:00",
@@ -2156,8 +3285,34 @@
         "avg_comments": 0.0,
         "avg_shares": 0.0,
         "avg_engagement_rate": 0.0,
-        "performance_score": 0.23,
-        "rank": 110
+        "performance_score": 0.12,
+        "rank": 171
+      },
+      {
+        "key": "20:58",
+        "post_count": 1,
+        "total_impressions": 0,
+        "avg_impressions": 0.0,
+        "avg_reach": 0.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 0.0,
+        "performance_score": 0.0,
+        "rank": 172
+      },
+      {
+        "key": "21:00",
+        "post_count": 1,
+        "total_impressions": 0,
+        "avg_impressions": 0.0,
+        "avg_reach": 0.0,
+        "avg_reactions": 0.0,
+        "avg_comments": 0.0,
+        "avg_shares": 0.0,
+        "avg_engagement_rate": 0.0,
+        "performance_score": 0.0,
+        "rank": 173
       },
       {
         "key": "21:52",
@@ -2170,86 +3325,86 @@
         "avg_shares": 0.0,
         "avg_engagement_rate": 0.0,
         "performance_score": 0.0,
-        "rank": 111
+        "rank": 174
       }
     ],
     "hooks": [
       {
-        "key": "metric",
-        "post_count": 10,
-        "total_impressions": 856,
-        "avg_impressions": 85.6,
-        "avg_reach": 47.4,
-        "avg_reactions": 1.5,
-        "avg_comments": 1.0,
+        "key": "framework",
+        "post_count": 43,
+        "total_impressions": 7719,
+        "avg_impressions": 179.51,
+        "avg_reach": 82.3,
+        "avg_reactions": 1.91,
+        "avg_comments": 0.88,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 12.6527,
-        "performance_score": 62.58,
+        "avg_engagement_rate": 3.3178,
+        "performance_score": 61.93,
         "rank": 1
       },
       {
-        "key": "contrarian",
-        "post_count": 9,
-        "total_impressions": 774,
-        "avg_impressions": 86.0,
-        "avg_reach": 47.0,
-        "avg_reactions": 2.56,
-        "avg_comments": 0.78,
+        "key": "metric",
+        "post_count": 23,
+        "total_impressions": 1695,
+        "avg_impressions": 73.7,
+        "avg_reach": 27.7,
+        "avg_reactions": 1.04,
+        "avg_comments": 1.17,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 13.9319,
-        "performance_score": 60.56,
+        "avg_engagement_rate": 9.218,
+        "performance_score": 55.56,
         "rank": 2
       },
       {
-        "key": "framework",
-        "post_count": 26,
-        "total_impressions": 4459,
-        "avg_impressions": 171.5,
-        "avg_reach": 86.23,
-        "avg_reactions": 2.31,
-        "avg_comments": 0.5,
+        "key": "contrarian",
+        "post_count": 20,
+        "total_impressions": 1711,
+        "avg_impressions": 85.55,
+        "avg_reach": 35.5,
+        "avg_reactions": 1.65,
+        "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 2.9433,
-        "performance_score": 55.26,
+        "avg_engagement_rate": 9.256,
+        "performance_score": 55.37,
         "rank": 3
       },
       {
         "key": "news",
-        "post_count": 19,
-        "total_impressions": 388,
-        "avg_impressions": 20.42,
-        "avg_reach": 6.95,
-        "avg_reactions": 1.42,
-        "avg_comments": 0.47,
+        "post_count": 26,
+        "total_impressions": 841,
+        "avg_impressions": 32.35,
+        "avg_reach": 8.42,
+        "avg_reactions": 1.31,
+        "avg_comments": 1.0,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 16.7832,
-        "performance_score": 44.16,
+        "avg_engagement_rate": 14.4529,
+        "performance_score": 54.3,
         "rank": 4
       },
       {
         "key": "statement",
-        "post_count": 89,
-        "total_impressions": 5987,
-        "avg_impressions": 67.27,
-        "avg_reach": 31.96,
-        "avg_reactions": 2.27,
-        "avg_comments": 0.36,
+        "post_count": 138,
+        "total_impressions": 13289,
+        "avg_impressions": 96.3,
+        "avg_reach": 42.13,
+        "avg_reactions": 2.36,
+        "avg_comments": 0.68,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 11.3911,
-        "performance_score": 43.25,
+        "avg_engagement_rate": 9.2787,
+        "performance_score": 52.34,
         "rank": 5
       },
       {
         "key": "question",
-        "post_count": 47,
-        "total_impressions": 3849,
-        "avg_impressions": 81.89,
-        "avg_reach": 34.6,
-        "avg_reactions": 1.49,
-        "avg_comments": 0.3,
+        "post_count": 99,
+        "total_impressions": 8784,
+        "avg_impressions": 88.73,
+        "avg_reach": 34.83,
+        "avg_reactions": 1.24,
+        "avg_comments": 0.77,
         "avg_shares": 0.0,
-        "avg_engagement_rate": 7.1485,
-        "performance_score": 37.88,
+        "avg_engagement_rate": 7.3724,
+        "performance_score": 48.24,
         "rank": 6
       }
     ]
@@ -2260,28 +3415,28 @@
       "target_skill": "vtt-viral-editorial-architect",
       "dimension": "format",
       "action": "double_down_top_format",
-      "recommendation": "Prioritize 'text' format (score 89.2/100, avg 120.28 impressions, 15.7274% ER) for Lead-Magnet anchor posts."
+      "recommendation": "Prioritize 'text' format (score 80.68/100, avg 151.12 impressions, 13.3981% ER) for Lead-Magnet anchor posts."
     },
     {
       "priority": "P1",
-      "target_skill": "vtt-personal-daily-tech-learning",
+      "target_skill": "vtt-viral-editorial-architect",
       "dimension": "pillar",
       "action": "scale_winning_pillar",
-      "recommendation": "Top-performing pillar is 'daily_tech_learning' (score 52.97/100, avg 131.07 impressions); feature it in the weekly LinkedIn Newsletter lead section."
+      "recommendation": "Top-performing pillar is 'other' (score 58.25/100, avg 339.0 impressions); feature it in the weekly LinkedIn Newsletter lead section."
     },
     {
       "priority": "P2",
       "target_skill": "vtt-personal-ccde-cyber-decks",
       "dimension": "pillar",
       "action": "upgrade_hook_and_cta",
-      "recommendation": "Upgrade above-the-fold 210-char hooks (>=90/100 via hook_scorer.py) on 'architect_to_cto' (currently score 34.85/100)."
+      "recommendation": "Upgrade above-the-fold 210-char hooks (>=90/100 via hook_scorer.py) on 'architect_to_cto' (currently score 27.76/100)."
     },
     {
       "priority": "P1",
       "target_skill": "vtt-viral-editorial-architect",
       "dimension": "hook_style",
       "action": "standardize_winning_hook_archetype",
-      "recommendation": "Default opening 210-char hooks to 'metric' style (score 62.58/100, avg 1.0 comments/post)."
+      "recommendation": "Default opening 210-char hooks to 'framework' style (score 61.93/100, avg 0.88 comments/post)."
     },
     {
       "priority": "P2",
