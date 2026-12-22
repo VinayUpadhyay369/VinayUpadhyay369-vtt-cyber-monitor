@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-21T17:52:39Z",
-  "generated_ast": "2026-12-21T20:52:39+03:00",
+  "generated_utc": "2026-12-22T02:07:02Z",
+  "generated_ast": "2026-12-22T05:07:02+03:00",
   "skills_dir": null,
   "repo_dir": ".",
   "skills_audit": {
@@ -69,7 +69,7 @@
       "id": "F12-007",
       "check": "live_buffer",
       "severity": "CRITICAL",
-      "target": "buffer:company:6b296610bed1ad5fc9f6ef8f",
+      "target": "buffer:company:6b296aa441d6af49db6be81c",
       "line": null,
       "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
       "remediation": "Review and either promote via locked publisher or delete orphan draft."
@@ -78,7 +78,7 @@
       "id": "F12-008",
       "check": "live_buffer",
       "severity": "CRITICAL",
-      "target": "buffer:company:6b29660aa56bea5a802ddb15",
+      "target": "buffer:company:6b296214d9439389ce734740",
       "line": null,
       "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
       "remediation": "Review and either promote via locked publisher or delete orphan draft."
@@ -143,7 +143,7 @@
       "id": "F12-007",
       "check": "live_buffer",
       "severity": "CRITICAL",
-      "target": "buffer:company:6b296610bed1ad5fc9f6ef8f",
+      "target": "buffer:company:6b296aa441d6af49db6be81c",
       "line": null,
       "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
       "remediation": "Review and either promote via locked publisher or delete orphan draft."
@@ -152,7 +152,7 @@
       "id": "F12-008",
       "check": "live_buffer",
       "severity": "CRITICAL",
-      "target": "buffer:company:6b29660aa56bea5a802ddb15",
+      "target": "buffer:company:6b296214d9439389ce734740",
       "line": null,
       "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
       "remediation": "Review and either promote via locked publisher or delete orphan draft."
@@ -171,12 +171,12 @@
     "checked": true,
     "personal_scheduled": 10,
     "personal_drafts": 0,
-    "company_scheduled": 1,
+    "company_scheduled": 7,
     "company_drafts": 2,
     "missing_first_comment_ids": [],
     "orphan_draft_ids": [
-      "6b296610bed1ad5fc9f6ef8f",
-      "6b29660aa56bea5a802ddb15"
+      "6b296aa441d6af49db6be81c",
+      "6b296214d9439389ce734740"
     ],
     "slot_drift_ids": [],
     "markdown_violation_ids": []
