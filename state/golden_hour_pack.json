@@ -1,52 +1,11 @@
 {
-  "generated_utc": "2026-12-22T15:57:22Z",
-  "generated_ast": "2026-12-22T18:57:22+03:00",
+  "generated_utc": "2026-12-22T21:33:33Z",
+  "generated_ast": "2026-12-23T00:33:33+03:00",
   "window_min": 120.0,
   "sla_minutes": 45,
-  "active_post_count": 1,
-  "active_posts": [
-    {
-      "post_id": "6b297224e9080671966f4bec",
-      "channel": "company",
-      "channel_id": "6adddd022f1f5ed648c718d5",
-      "sent_at_utc": "2026-12-22T15:03:27Z",
-      "sent_at_ast": "2026-12-22T18:03:27+03:00",
-      "age_minutes": 53.92,
-      "within_45m_sla": false,
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7541156453928071168",
-      "pillar": "netsec_comparator",
-      "headline": "🔍 Attackers now exploit critical CVEs in 5 days—yet most enterprises still run vulnerability scanners built for 30-day patch cycles.",
-      "existing_first_comment": "In RFPs, ask all three vendors one live POC question: show how a single critical CVE on an unpatchable production server is neutralized via compensating controls or attack-path isolation without scheduling a maintenance outage. That single test separates real CTEM from legacy scanning. What SLA does your team enforce for KEV-listed flaws today?",
-      "metrics": {
-        "impressions": 0,
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "engagementRate": 0.0
-      },
-      "pin_comment": "Architect selection tip on 🔍 Attackers now exploit critical CVEs in 5 days—yet most enterprises still...: ignore peak datasheet numbers and benchmark encrypted inspection throughput, day-2 policy automation, and 3-year renewal TCO against your real traffic profile. Which vendor criteria carries the highest weight in your current RFP?",
-      "pin_comment_chars": 335,
-      "reply_templates": [
-        "Great point — in production deployments of 🔍 Attackers now exploit critical CVEs in 5 days—yet most enterprises still..., that exact operational trade-off usually surfaces during Day 2 handover rather than initial PoC. Have you standardized a specific telemetry check to catch it early?",
-        "Appreciate you sharing that perspective. Balancing architectural purity against budget, legacy dependencies, and team skillsets is where Principal Architects create real executive leverage.",
-        "Spot on. We are tracking this closely across netsec comparator programs — happy to compare notes on how your team structures governance and rollback gates for this."
-      ]
-    }
-  ],
+  "active_post_count": 0,
+  "active_posts": [],
   "cross_pollination_briefs": [
-    {
-      "direction": "company_to_personal",
-      "source": "active_golden_hour",
-      "source_post_id": "6b297224e9080671966f4bec",
-      "source_channel": "company",
-      "target_channel": "personal",
-      "target_channel_id": "6a244779c687a22dd469cdc4",
-      "pillar": "netsec_comparator",
-      "headline": "🔍 Attackers now exploit critical CVEs in 5 days—yet most enterprises still run vulnerability scanners built for 30-day patch cycles.",
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7541156453928071168",
-      "suggested_angle": "Personal Profile executive quote-repost or top-comment amplification within 30 minutes adding Principal Architect field commentary.",
-      "commentary_draft": "Sharing our latest Vinay's Take on Tech analysis on 🔍 Attackers now exploit critical CVEs in 5 days—yet most enterprises still.... In real enterprise evaluations, day-2 operations, TCO predictability, and security telemetry matter far more than marketing benchmarks. Curious which architecture criteria your team prioritizes."
-    },
     {
       "direction": "personal_to_company",
       "source": "latest_sent_fallback",
@@ -59,6 +18,19 @@
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541012345884532736",
       "suggested_angle": "Company Page institutional amplification: comment as Vinay's Take on Tech within 30 minutes and share key enterprise takeaway.",
       "commentary_draft": "Executive highlight from Vinay Upadhyay on 🎬 60 seconds: Transit Gateway, Direct Connect and ExpressRoute, how clouds...: enterprise teams that pair clear governance with measurable telemetry turn complex architecture into predictable outcomes. Read the full breakdown and join the practitioner discussion."
+    },
+    {
+      "direction": "company_to_personal",
+      "source": "latest_sent_fallback",
+      "source_post_id": "6b297224e9080671966f4bec",
+      "source_channel": "company",
+      "target_channel": "personal",
+      "target_channel_id": "6a244779c687a22dd469cdc4",
+      "pillar": "netsec_comparator",
+      "headline": "🔍 Attackers now exploit critical CVEs in 5 days—yet most enterprises still run vulnerability scanners built for 30-day patch cycles.",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7541156453928071168",
+      "suggested_angle": "Personal Profile executive quote-repost or top-comment amplification within 30 minutes adding Principal Architect field commentary.",
+      "commentary_draft": "Sharing our latest Vinay's Take on Tech analysis on 🔍 Attackers now exploit critical CVEs in 5 days—yet most enterprises still.... In real enterprise evaluations, day-2 operations, TCO predictability, and security telemetry matter far more than marketing benchmarks. Curious which architecture criteria your team prioritizes."
     }
   ],
   "tier1_outbound_targets": [
