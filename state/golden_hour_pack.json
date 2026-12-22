@@ -1,23 +1,51 @@
 {
-  "generated_utc": "2026-12-21T23:06:55Z",
-  "generated_ast": "2026-12-22T02:06:55+03:00",
+  "generated_utc": "2026-12-22T06:51:26Z",
+  "generated_ast": "2026-12-22T09:51:26+03:00",
   "window_min": 120.0,
   "sla_minutes": 45,
-  "active_post_count": 0,
-  "active_posts": [],
+  "active_post_count": 1,
+  "active_posts": [
+    {
+      "post_id": "6b1ab47dad261314e4860a36",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "sent_at_utc": "2026-12-22T05:30:49Z",
+      "sent_at_ast": "2026-12-22T08:30:49+03:00",
+      "age_minutes": 80.62,
+      "within_45m_sla": false,
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541012345884532736",
+      "pillar": "personal_leadership",
+      "headline": "🎬 60 seconds: Transit Gateway, Direct Connect and ExpressRoute, how clouds and datacentres really connect.",
+      "existing_first_comment": "Quick recap: peering does not scale, a transit gateway hub does, a private circuit beats VPN for critical traffic, and BGP plus non-overlapping IP ranges make it work. Which step should I deep-dive next? Tell me in the comments.",
+      "metrics": {
+        "impressions": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagementRate": 0.0
+      },
+      "pin_comment": "Practitioner note on 🎬 60 seconds: Transit Gateway, Direct Connect and ExpressRoute, how clouds...: strong enterprise architectures pair clean design principles with measurable day-2 telemetry and clear rollback gates. What real-world constraint shaped your latest deployment decision?",
+      "pin_comment_chars": 285,
+      "reply_templates": [
+        "Great point — in production deployments of 🎬 60 seconds: Transit Gateway, Direct Connect and ExpressRoute, how clouds..., that exact operational trade-off usually surfaces during Day 2 handover rather than initial PoC. Have you standardized a specific telemetry check to catch it early?",
+        "Appreciate you sharing that perspective. Balancing architectural purity against budget, legacy dependencies, and team skillsets is where Principal Architects create real executive leverage.",
+        "Spot on. We are tracking this closely across personal leadership programs — happy to compare notes on how your team structures governance and rollback gates for this."
+      ]
+    }
+  ],
   "cross_pollination_briefs": [
     {
       "direction": "personal_to_company",
-      "source": "latest_sent_fallback",
-      "source_post_id": "6b2901217750ee8c32e9a12c",
+      "source": "active_golden_hour",
+      "source_post_id": "6b1ab47dad261314e4860a36",
       "source_channel": "personal",
       "target_channel": "company",
       "target_channel_id": "6adddd022f1f5ed648c718d5",
       "pillar": "personal_leadership",
-      "headline": "𝐖𝐨𝐮𝐥𝐝 𝐲𝐨𝐮 𝐩𝐚𝐲 𝐐𝐀𝐑 950,000 𝐟𝐨𝐫 𝐚 𝐖𝐢-𝐅𝐢 𝐫𝐞𝐟𝐫𝐞𝐬𝐡 𝐰𝐡𝐞𝐧 𝐚𝐧𝐨𝐭𝐡𝐞𝐫 𝐛𝐢𝐝𝐝𝐞𝐫 𝐪𝐮𝐨𝐭𝐞𝐬 𝐐𝐀𝐑 800,000?",
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539742919264669696",
+      "headline": "🎬 60 seconds: Transit Gateway, Direct Connect and ExpressRoute, how clouds and datacentres really connect.",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541012345884532736",
       "suggested_angle": "Company Page institutional amplification: comment as Vinay's Take on Tech within 30 minutes and share key enterprise takeaway.",
-      "commentary_draft": "Executive highlight from Vinay Upadhyay on 𝐖𝐨𝐮𝐥𝐝 𝐲𝐨𝐮 𝐩𝐚𝐲 𝐐𝐀𝐑 950,000 𝐟𝐨𝐫 𝐚 𝐖𝐢-𝐅𝐢 𝐫𝐞𝐟𝐫𝐞𝐬𝐡 𝐰𝐡𝐞𝐧 𝐚𝐧𝐨𝐭𝐡𝐞𝐫 𝐛𝐢𝐝𝐝𝐞𝐫 𝐪𝐮𝐨𝐭𝐞𝐬...: enterprise teams that pair clear governance with measurable telemetry turn complex architecture into predictable outcomes. Read the full breakdown and join the practitioner discussion."
+      "commentary_draft": "Executive highlight from Vinay Upadhyay on 🎬 60 seconds: Transit Gateway, Direct Connect and ExpressRoute, how clouds...: enterprise teams that pair clear governance with measurable telemetry turn complex architecture into predictable outcomes. Read the full breakdown and join the practitioner discussion."
     },
     {
       "direction": "company_to_personal",
