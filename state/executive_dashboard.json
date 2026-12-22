@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-22T11:29:29Z",
-  "generated_ast": "2026-12-22T14:29:29+03:00",
+  "generated_utc": "2026-12-22T19:15:29Z",
+  "generated_ast": "2026-12-22T22:15:29+03:00",
   "overall_status": "CRITICAL",
   "runway": {
-    "generated_utc": "2026-12-22T11:29:25Z",
-    "generated_ast": "2026-12-22T14:29:25+03:00",
+    "generated_utc": "2026-12-22T19:15:24Z",
+    "generated_ast": "2026-12-22T22:15:24+03:00",
     "sla_floor_hours": 48,
     "sla_target_hours": 72,
     "org_scheduled_limit": 5000,
@@ -15,28 +15,28 @@
         "scheduled_count": 9,
         "draft_count": 0,
         "error_count": 0,
-        "runway_hours": 0.0,
-        "max_scheduled_horizon_hours": 210.0,
+        "runway_hours": 10.2,
+        "max_scheduled_horizon_hours": 202.2,
         "sla_48h_ok": false,
         "sla_72h_ok": false,
         "missing_slots_48h": [
-          "2026-12-22T16:30:00+03:00",
-          "2026-12-22T20:30:00+03:00",
           "2026-12-23T12:30:00+03:00",
           "2026-12-23T16:30:00+03:00",
           "2026-12-23T20:30:00+03:00",
-          "2026-12-24T12:30:00+03:00"
+          "2026-12-24T12:30:00+03:00",
+          "2026-12-24T16:30:00+03:00",
+          "2026-12-24T20:30:00+03:00"
         ],
         "missing_slots_72h": [
-          "2026-12-22T16:30:00+03:00",
-          "2026-12-22T20:30:00+03:00",
           "2026-12-23T12:30:00+03:00",
           "2026-12-23T16:30:00+03:00",
           "2026-12-23T20:30:00+03:00",
           "2026-12-24T12:30:00+03:00",
           "2026-12-24T16:30:00+03:00",
           "2026-12-24T20:30:00+03:00",
-          "2026-12-25T12:30:00+03:00"
+          "2026-12-25T12:30:00+03:00",
+          "2026-12-25T16:30:00+03:00",
+          "2026-12-25T20:30:00+03:00"
         ],
         "slot_drifts": [],
         "missing_first_comment_ids": [],
@@ -51,19 +51,21 @@
       },
       "company": {
         "channel_id": "6adddd022f1f5ed648c718d5",
-        "scheduled_count": 7,
+        "scheduled_count": 6,
         "draft_count": 2,
         "error_count": 0,
-        "runway_hours": 20.0,
-        "max_scheduled_horizon_hours": 140.0,
+        "runway_hours": 12.2,
+        "max_scheduled_horizon_hours": 132.2,
         "sla_48h_ok": false,
         "sla_72h_ok": false,
         "missing_slots_48h": [
-          "2026-12-23T18:00:00+03:00"
+          "2026-12-23T18:00:00+03:00",
+          "2026-12-24T18:00:00+03:00"
         ],
         "missing_slots_72h": [
           "2026-12-23T18:00:00+03:00",
-          "2026-12-24T18:00:00+03:00"
+          "2026-12-24T18:00:00+03:00",
+          "2026-12-25T18:00:00+03:00"
         ],
         "slot_drifts": [],
         "missing_first_comment_ids": [],
@@ -94,31 +96,13 @@
           "isLocked": false,
           "isQueuePaused": false
         },
-        "share_now_today_count": 0,
-        "last_share_now_utc": "2026-12-21T18:01:18Z",
+        "share_now_today_count": 1,
+        "last_share_now_utc": "2026-12-22T12:00:22Z",
         "share_now_cooldown_ok": true,
         "comparator_blackout_active": false
       }
     },
     "dispatch_orders": [
-      {
-        "priority": "P0",
-        "action": "produce_and_schedule",
-        "target_skill": "vtt-personal-daily-tech-learning",
-        "channel": "personal",
-        "slot_ast": "2026-12-22T16:30:00+03:00",
-        "pillar": "daily_tech_learning",
-        "reason": "Missing personal slot inside 48h SLA floor"
-      },
-      {
-        "priority": "P0",
-        "action": "produce_and_schedule",
-        "target_skill": "vtt-personal-ccde-cyber-decks",
-        "channel": "personal",
-        "slot_ast": "2026-12-22T20:30:00+03:00",
-        "pillar": "ccde_architecture",
-        "reason": "Missing personal slot inside 48h SLA floor"
-      },
       {
         "priority": "P0",
         "action": "produce_and_schedule",
@@ -165,31 +149,31 @@
         "reason": "Missing personal slot inside 48h SLA floor"
       },
       {
-        "priority": "P1",
+        "priority": "P0",
         "action": "produce_and_schedule",
         "target_skill": "vtt-personal-daily-tech-learning",
         "channel": "personal",
         "slot_ast": "2026-12-24T16:30:00+03:00",
         "pillar": "daily_tech_learning",
-        "reason": "Missing personal slot inside 72h target horizon"
+        "reason": "Missing personal slot inside 48h SLA floor"
       },
       {
-        "priority": "P1",
+        "priority": "P0",
         "action": "produce_and_schedule",
         "target_skill": "netsec-linkedin-comparator",
         "channel": "company",
         "slot_ast": "2026-12-24T18:00:00+03:00",
         "pillar": "netsec_comparator",
-        "reason": "Missing company slot inside 72h target horizon"
+        "reason": "Missing company slot inside 48h SLA floor"
       },
       {
-        "priority": "P1",
+        "priority": "P0",
         "action": "produce_and_schedule",
         "target_skill": "vtt-personal-ccde-cyber-decks",
         "channel": "personal",
         "slot_ast": "2026-12-24T20:30:00+03:00",
         "pillar": "ccde_architecture",
-        "reason": "Missing personal slot inside 72h target horizon"
+        "reason": "Missing personal slot inside 48h SLA floor"
       },
       {
         "priority": "P1",
@@ -201,11 +185,38 @@
         "reason": "Missing personal slot inside 72h target horizon"
       },
       {
+        "priority": "P1",
+        "action": "produce_and_schedule",
+        "target_skill": "vtt-personal-daily-tech-learning",
+        "channel": "personal",
+        "slot_ast": "2026-12-25T16:30:00+03:00",
+        "pillar": "daily_tech_learning",
+        "reason": "Missing personal slot inside 72h target horizon"
+      },
+      {
+        "priority": "P1",
+        "action": "produce_and_schedule",
+        "target_skill": "netsec-linkedin-comparator",
+        "channel": "company",
+        "slot_ast": "2026-12-25T18:00:00+03:00",
+        "pillar": "netsec_comparator",
+        "reason": "Missing company slot inside 72h target horizon"
+      },
+      {
+        "priority": "P1",
+        "action": "produce_and_schedule",
+        "target_skill": "vtt-personal-ccde-cyber-decks",
+        "channel": "personal",
+        "slot_ast": "2026-12-25T20:30:00+03:00",
+        "pillar": "ccde_architecture",
+        "reason": "Missing personal slot inside 72h target horizon"
+      },
+      {
         "priority": "P2",
         "action": "cleanup_orphan_draft",
         "target_skill": "vtt-program-manager",
         "channel": "company",
-        "slot_ast": "2026-12-22T14:29:25+03:00",
+        "slot_ast": "2026-12-22T22:15:24+03:00",
         "pillar": "queue_hygiene",
         "reason": "Remove or resolve orphan draft 6b296aa441d6af49db6be81c: Asset-less draft sitting in Buffer"
       },
@@ -214,31 +225,13 @@
         "action": "cleanup_orphan_draft",
         "target_skill": "vtt-program-manager",
         "channel": "company",
-        "slot_ast": "2026-12-22T14:29:25+03:00",
+        "slot_ast": "2026-12-22T22:15:24+03:00",
         "pillar": "queue_hygiene",
         "reason": "Remove or resolve orphan draft 6b296214d9439389ce734740: Unscheduled draft sitting in Buffer"
       }
     ]
   },
   "dispatch_orders": [
-    {
-      "priority": "P0",
-      "action": "produce_and_schedule",
-      "target_skill": "vtt-personal-daily-tech-learning",
-      "channel": "personal",
-      "slot_ast": "2026-12-22T16:30:00+03:00",
-      "pillar": "daily_tech_learning",
-      "reason": "Missing personal slot inside 48h SLA floor"
-    },
-    {
-      "priority": "P0",
-      "action": "produce_and_schedule",
-      "target_skill": "vtt-personal-ccde-cyber-decks",
-      "channel": "personal",
-      "slot_ast": "2026-12-22T20:30:00+03:00",
-      "pillar": "ccde_architecture",
-      "reason": "Missing personal slot inside 48h SLA floor"
-    },
     {
       "priority": "P0",
       "action": "produce_and_schedule",
@@ -285,31 +278,31 @@
       "reason": "Missing personal slot inside 48h SLA floor"
     },
     {
-      "priority": "P1",
+      "priority": "P0",
       "action": "produce_and_schedule",
       "target_skill": "vtt-personal-daily-tech-learning",
       "channel": "personal",
       "slot_ast": "2026-12-24T16:30:00+03:00",
       "pillar": "daily_tech_learning",
-      "reason": "Missing personal slot inside 72h target horizon"
+      "reason": "Missing personal slot inside 48h SLA floor"
     },
     {
-      "priority": "P1",
+      "priority": "P0",
       "action": "produce_and_schedule",
       "target_skill": "netsec-linkedin-comparator",
       "channel": "company",
       "slot_ast": "2026-12-24T18:00:00+03:00",
       "pillar": "netsec_comparator",
-      "reason": "Missing company slot inside 72h target horizon"
+      "reason": "Missing company slot inside 48h SLA floor"
     },
     {
-      "priority": "P1",
+      "priority": "P0",
       "action": "produce_and_schedule",
       "target_skill": "vtt-personal-ccde-cyber-decks",
       "channel": "personal",
       "slot_ast": "2026-12-24T20:30:00+03:00",
       "pillar": "ccde_architecture",
-      "reason": "Missing personal slot inside 72h target horizon"
+      "reason": "Missing personal slot inside 48h SLA floor"
     },
     {
       "priority": "P1",
@@ -321,11 +314,38 @@
       "reason": "Missing personal slot inside 72h target horizon"
     },
     {
+      "priority": "P1",
+      "action": "produce_and_schedule",
+      "target_skill": "vtt-personal-daily-tech-learning",
+      "channel": "personal",
+      "slot_ast": "2026-12-25T16:30:00+03:00",
+      "pillar": "daily_tech_learning",
+      "reason": "Missing personal slot inside 72h target horizon"
+    },
+    {
+      "priority": "P1",
+      "action": "produce_and_schedule",
+      "target_skill": "netsec-linkedin-comparator",
+      "channel": "company",
+      "slot_ast": "2026-12-25T18:00:00+03:00",
+      "pillar": "netsec_comparator",
+      "reason": "Missing company slot inside 72h target horizon"
+    },
+    {
+      "priority": "P1",
+      "action": "produce_and_schedule",
+      "target_skill": "vtt-personal-ccde-cyber-decks",
+      "channel": "personal",
+      "slot_ast": "2026-12-25T20:30:00+03:00",
+      "pillar": "ccde_architecture",
+      "reason": "Missing personal slot inside 72h target horizon"
+    },
+    {
       "priority": "P2",
       "action": "cleanup_orphan_draft",
       "target_skill": "vtt-program-manager",
       "channel": "company",
-      "slot_ast": "2026-12-22T14:29:25+03:00",
+      "slot_ast": "2026-12-22T22:15:24+03:00",
       "pillar": "queue_hygiene",
       "reason": "Remove or resolve orphan draft 6b296aa441d6af49db6be81c: Asset-less draft sitting in Buffer"
     },
@@ -334,7 +354,7 @@
       "action": "cleanup_orphan_draft",
       "target_skill": "vtt-program-manager",
       "channel": "company",
-      "slot_ast": "2026-12-22T14:29:25+03:00",
+      "slot_ast": "2026-12-22T22:15:24+03:00",
       "pillar": "queue_hygiene",
       "reason": "Remove or resolve orphan draft 6b296214d9439389ce734740: Unscheduled draft sitting in Buffer"
     }
@@ -359,12 +379,12 @@
   },
   "publish_mutex": {
     "available": true,
-    "updated_utc": "2026-12-10T06:44:13Z",
-    "total_entries": 5,
-    "entries_last_72h": 0,
-    "company_share_now_today": 0,
+    "updated_utc": "2026-12-22T12:00:24Z",
+    "total_entries": 6,
+    "entries_last_72h": 1,
+    "company_share_now_today": 1,
     "company_lanes_today": {
-      "cyber_intel": 0,
+      "cyber_intel": 1,
       "product_release": 0,
       "netsec_comparator": 0,
       "unclassified": 0,
@@ -18181,8 +18201,8 @@
   "compliance_summary": {
     "available": true,
     "data": {
-      "generated_utc": "2026-12-22T11:29:28Z",
-      "generated_ast": "2026-12-22T14:29:28+03:00",
+      "generated_utc": "2026-12-22T19:15:27Z",
+      "generated_ast": "2026-12-22T22:15:27+03:00",
       "skills_dir": null,
       "repo_dir": ".",
       "skills_audit": {
@@ -18353,7 +18373,7 @@
         "checked": true,
         "personal_scheduled": 9,
         "personal_drafts": 0,
-        "company_scheduled": 7,
+        "company_scheduled": 6,
         "company_drafts": 2,
         "missing_first_comment_ids": [],
         "orphan_draft_ids": [
@@ -18423,12 +18443,12 @@
     {
       "severity": "CRITICAL",
       "source": "runway_watchdog",
-      "message": "Personal channel below 48h SLA floor (runway=0.0h, missing_48h=6)."
+      "message": "Personal channel below 48h SLA floor (runway=10.2h, missing_48h=6)."
     },
     {
       "severity": "CRITICAL",
       "source": "runway_watchdog",
-      "message": "Company channel below 48h SLA floor (runway=20.0h, missing_48h=1)."
+      "message": "Company channel below 48h SLA floor (runway=12.2h, missing_48h=2)."
     },
     {
       "severity": "WARNING",
