@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_utc": "2026-12-10T06:44:13Z",
+  "updated_utc": "2026-12-22T12:00:24Z",
   "entries": [
     {
       "post_id": "6b192322d0d0d7b611653617",
@@ -76,6 +76,23 @@
       "published_at_utc": "2026-12-11T15:30:00Z",
       "published_at_ast": "2026-12-11T18:30:00+03:00",
       "recorded_utc": "2026-12-10T06:44:13Z"
+    },
+    {
+      "post_id": "6b2a663f25c10d342ee79dd9",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "mode": "shareNow",
+      "lane": "cyber_intel",
+      "topic": "Exploited iPhone Zero-Day Could Allow Attackers to Take Control of Devices",
+      "url": "https://ncsa.gov.qa/en/media/cybersecurity-advisories/596371",
+      "urls": [
+        "https://ncsa.gov.qa/en/media/cybersecurity-advisories/596371"
+      ],
+      "cves": [
+        "CVE-2026-145459"
+      ],
+      "published_at_utc": "2026-12-22T11:59:37Z",
+      "published_at_ast": "2026-12-22T14:59:37+03:00",
+      "recorded_utc": "2026-12-22T12:00:24Z"
     }
   ]
 }
