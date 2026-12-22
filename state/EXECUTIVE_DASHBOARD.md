@@ -3,37 +3,36 @@
 ## 1. Executive Summary
 
 - **Overall Status:** `CRITICAL`
-- **Generated (AST / Asia/Qatar):** `2026-12-22T12:19:06+03:00`
-- **Generated (UTC):** `2026-12-22T09:19:06Z`
+- **Generated (AST / Asia/Qatar):** `2026-12-22T14:29:29+03:00`
+- **Generated (UTC):** `2026-12-22T11:29:29Z`
 - **Runway SLA Policy:** Hard Floor `>= 48h` (P0) | Rolling Target `>= 72h` (P1)
 - **Buffer Org Scheduled Capacity:** `5000` posts (`Org 6a24471ec35a1b9f38b08a7a`)
-- **Active Alerts:** `4` | **Dispatch Orders:** `14`
+- **Active Alerts:** `4` | **Dispatch Orders:** `13`
 
 ## 2. Channel Runway & Queue Hygiene
 
 | Channel | Scheduled | Drafts | Runway (h) | 48h SLA | 72h SLA | Missing 48h | Missing 72h | Drifts | Missing firstComment | shareNow Today / Cooldown |
 |---|---:|---:|---:|---|---|---:|---:|---:|---:|---|
-| **Personal** (`6a244779c687a22dd469cdc4`) | 10 | 0 | 3.3h | BREACH | BELOW | 6 | 9 | 0 | 0 | N/A |
-| **Company** (`6adddd022f1f5ed648c718d5`) | 7 | 2 | 0.0h | BREACH | BELOW | 2 | 3 | 0 | 0 | 0/3 (OK) |
+| **Personal** (`6a244779c687a22dd469cdc4`) | 9 | 0 | 0.0h | BREACH | BELOW | 6 | 9 | 0 | 0 | N/A |
+| **Company** (`6adddd022f1f5ed648c718d5`) | 7 | 2 | 20.0h | BREACH | BELOW | 1 | 2 | 0 | 0 | 0/3 (OK) |
 
 ## 3. Priority Dispatch Orders
 
 | Priority | Channel | Slot (AST) | Pillar | Target Skill | Action | Reason |
 |---|---|---|---|---|---|---|
-| `P0` | company | `2026-12-22T10:30:00+03:00` | netsec_comparator | `netsec-linkedin-comparator` | produce_and_schedule | Missing company slot inside 48h SLA floor |
-| `P0` | personal | `2026-12-22T12:30:00+03:00` | cybersecurity_knowledge | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P0` | personal | `2026-12-22T16:30:00+03:00` | daily_tech_learning | `vtt-personal-daily-tech-learning` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P0` | personal | `2026-12-22T20:30:00+03:00` | ccde_architecture | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P0` | personal | `2026-12-23T12:30:00+03:00` | cybersecurity_knowledge | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P0` | personal | `2026-12-23T16:30:00+03:00` | daily_tech_learning | `vtt-personal-daily-tech-learning` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P0` | company | `2026-12-23T18:00:00+03:00` | netsec_comparator | `netsec-linkedin-comparator` | produce_and_schedule | Missing company slot inside 48h SLA floor |
 | `P0` | personal | `2026-12-23T20:30:00+03:00` | ccde_architecture | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
-| `P1` | personal | `2026-12-24T12:30:00+03:00` | cybersecurity_knowledge | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 72h target horizon |
+| `P0` | personal | `2026-12-24T12:30:00+03:00` | cybersecurity_knowledge | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P1` | personal | `2026-12-24T16:30:00+03:00` | daily_tech_learning | `vtt-personal-daily-tech-learning` | produce_and_schedule | Missing personal slot inside 72h target horizon |
 | `P1` | company | `2026-12-24T18:00:00+03:00` | netsec_comparator | `netsec-linkedin-comparator` | produce_and_schedule | Missing company slot inside 72h target horizon |
 | `P1` | personal | `2026-12-24T20:30:00+03:00` | ccde_architecture | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 72h target horizon |
-| `P2` | company | `2026-12-22T05:07:00+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296aa441d6af49db6be81c: Asset-less draft sitting in Buffer |
-| `P2` | company | `2026-12-22T05:07:00+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296214d9439389ce734740: Unscheduled draft sitting in Buffer |
+| `P1` | personal | `2026-12-25T12:30:00+03:00` | cybersecurity_knowledge | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 72h target horizon |
+| `P2` | company | `2026-12-22T14:29:25+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296aa441d6af49db6be81c: Asset-less draft sitting in Buffer |
+| `P2` | company | `2026-12-22T14:29:25+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296214d9439389ce734740: Unscheduled draft sitting in Buffer |
 
 ## 4. Staging Vault Readiness (Days 3–7 Sealed Buffer)
 
@@ -59,7 +58,7 @@
 
 ### Active Alerts
 
-- **[CRITICAL]** (`runway_watchdog`): Personal channel below 48h SLA floor (runway=3.3h, missing_48h=6).
-- **[CRITICAL]** (`runway_watchdog`): Company channel below 48h SLA floor (runway=0.0h, missing_48h=2).
+- **[CRITICAL]** (`runway_watchdog`): Personal channel below 48h SLA floor (runway=0.0h, missing_48h=6).
+- **[CRITICAL]** (`runway_watchdog`): Company channel below 48h SLA floor (runway=20.0h, missing_48h=1).
 - **[WARNING]** (`runway_watchdog`): Company has 2 orphan draft(s) in Buffer.
 - **[WARNING]** (`compliance_auditor`): Ecosystem compliance audit reported 8 finding(s).
