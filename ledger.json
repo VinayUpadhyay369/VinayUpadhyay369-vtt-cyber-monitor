@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_successful_scan_utc": "2026-12-22T11:59:37Z",
+  "last_successful_scan_utc": "2026-12-22T16:35:35Z",
   "last_published_at_utc": "2026-12-22T11:59:37Z",
   "lookback_overlap_minutes": 15,
-  "total_runs": 15,
+  "total_runs": 16,
   "published_items": [
     {
       "uid": "qatar_ncsa_b50d22d46cb973e8",
@@ -411,7 +411,7 @@
     "bleepingcomputer_6c7d7f0d1468d45e": "2026-12-10T02:45:26Z",
     "bleepingcomputer_630fde14b66efc8f": "2026-12-10T02:45:26Z",
     "securityweek_2c713e9c4f57a6d6": "2026-12-10T02:45:26Z",
-    "qatar_ncsa_1540fac36182859e": "2026-12-22T11:59:37Z",
+    "qatar_ncsa_1540fac36182859e": "2026-12-22T16:35:35Z",
     "qatar_ncsa_0e55a2aaf9f19b57": "2026-12-22T11:59:37Z",
     "qatar_ncsa_d763f7e3947fa749": "2026-12-22T11:59:37Z",
     "qatar_ncsa_18ed55a31197ca6e": "2026-12-22T11:59:37Z",
@@ -550,7 +550,7 @@
     "securityweek_ce25e7f0b22dde6f": "2026-12-22T11:59:37Z",
     "securityweek_0652823acc77abd9": "2026-12-22T11:59:37Z",
     "securityweek_149b13a21e198067": "2026-12-22T11:59:37Z",
-    "securityweek_3e6ab520ff65ff9c": "2026-12-22T11:59:37Z",
+    "securityweek_3e6ab520ff65ff9c": "2026-12-22T16:35:35Z",
     "bleepingcomputer_e43d4e3df2a6e8b4": "2026-12-22T11:59:37Z",
     "securityweek_8baedf7c060d5fa5": "2026-12-22T11:59:37Z",
     "bleepingcomputer_1b28e85597a8a85a": "2026-12-22T11:59:37Z",
@@ -579,7 +579,38 @@
     "microsoft_msrc_7bc31b52f5d6aad8": "2026-12-22T11:59:37Z",
     "microsoft_msrc_376c1f5c49399aa3": "2026-12-22T11:59:37Z",
     "the_hacker_news_9d3e448483b64032": "2026-12-22T11:59:37Z",
-    "the_hacker_news_436eab53834d475a": "2026-12-22T11:59:37Z"
+    "the_hacker_news_436eab53834d475a": "2026-12-22T11:59:37Z",
+    "microsoft_msrc_6d17731a54ab8eae": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_85d77d25d4479910": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_857c0ac324184d81": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_d2aac6d96426bc94": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_ed30c35dcdb1291a": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_4d92b398102e7497": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_d3bc8570720c8399": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_f6ed4740cbd4b60c": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_c6538da3ca3f8438": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_79b27b57299e008d": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_3fb428c169f6a0ef": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_503811f59a90ebde": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_6df304c1f2c261aa": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_ceb8a82bab7074e2": "2026-12-22T16:35:35Z",
+    "securityweek_ea184c8ff3817b3f": "2026-12-22T16:35:35Z",
+    "bleepingcomputer_1f59f7d647bfd679": "2026-12-22T16:35:35Z",
+    "the_hacker_news_533dd0b19c3b4ac5": "2026-12-22T16:35:35Z",
+    "bleepingcomputer_7d046072b9280fdc": "2026-12-22T16:35:35Z",
+    "the_hacker_news_f574cc27a5711fc2": "2026-12-22T16:35:35Z",
+    "securityweek_d8b60f481ef6212c": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_43b911577681a46e": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_6cba9b26c137bb8d": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_9114a5ea18f1702b": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_4da8bb953660a098": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_7db969e789e1a75d": "2026-12-22T16:35:35Z",
+    "microsoft_msrc_326d374c7f9d0c06": "2026-12-22T16:35:35Z",
+    "securityweek_db99568ba956e078": "2026-12-22T16:35:35Z",
+    "securityweek_a97c1297deae6ecb": "2026-12-22T16:35:35Z",
+    "securityweek_8f53e82d006a1de1": "2026-12-22T16:35:35Z",
+    "bleepingcomputer_c6f52d87008d2a1b": "2026-12-22T16:35:35Z",
+    "the_hacker_news_6079a927f85494f7": "2026-12-22T16:35:35Z"
   },
   "recent_runs": [
     {
@@ -770,6 +801,19 @@
       "published_asset_id": "6b2a663e7c96926b705e1f90",
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7541110379762864128",
       "published_title": "Exploited iPhone Zero-Day Could Allow Attackers to Take Control of Devices"
+    },
+    {
+      "run_utc": "2026-12-22T16:35:35Z",
+      "cutoff_utc": "2026-12-22T11:44:37Z",
+      "status": "no_qualifying_story",
+      "healthy_sources": 8,
+      "fetched": 227,
+      "in_window": 33,
+      "qualifying": 1,
+      "published_post_id": null,
+      "published_asset_id": null,
+      "external_link": null,
+      "published_title": null
     }
   ]
 }
