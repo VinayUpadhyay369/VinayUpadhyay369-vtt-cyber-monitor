@@ -87,8 +87,8 @@ def main():
     args = ap.parse_args()
     key = os.environ.get("BUFFER_API_KEY", "").strip()
     now_ast = datetime.datetime.now(AST)
-    slot_h = 10 if now_ast.hour < 14 else 18
-    due_ast = now_ast.replace(hour=slot_h, minute=30 if slot_h == 10 else 0, second=0, microsecond=0)
+    # Rule 31 (User Directive 2026-12-23): ONLY 1 TOP Product Comparison per day at 05:30 AM AST
+    due_ast = now_ast.replace(hour=5, minute=30, second=0, microsecond=0)
     if due_ast <= now_ast + datetime.timedelta(minutes=5):
         due_ast += datetime.timedelta(days=1)
     due_utc = due_ast.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
@@ -97,9 +97,12 @@ def main():
     hist_txt = "\n".join((p.get("text") or "") for p in hist).lower()
     chosen = next((t for t in TOPICS if t[2].lower() not in hist_txt), TOPICS[0])
     title, dom, v1, d1, v2, d2, v3, d3, take, ref = chosen
-    cap = f"⚖️ {title}\n\n• {v1}: {d1}\n• {v2}: {d2}\n• {v3}: {d3}\n\n💡 Vinay's Take: {take}\n\nReference: {ref}\n\n@Cisco @Arista Networks @NVIDIA Networking
-
-#EnterpriseIT #NetworkArchitecture #VinaysTakeOnTech"
+    cap = (
+        f"⚖️ {title}\n\n• {v1}: {d1}\n• {v2}: {d2}\n• {v3}: {d3}\n\n"
+        f"💡 Vinay's Take: {take}\n\nReference: {ref}\n\n"
+        f"@Cisco @Arista Networks @NVIDIA Networking\n\n"
+        f"#EnterpriseIT #NetworkArchitecture #VinaysTakeOnTech"
+    )
     fc = f"Which of these three ({v1}, {v2}, or {v3}) fits your current architecture best?"
 
     out_dir = ROOT / "published_assets" / "comparator"

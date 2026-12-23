@@ -1,16 +1,16 @@
-name: VTT Technology & Cyber Intelligence 90-Minute Monitor
+name: VTT Cyber Attack (10:30 AM AST) & Outage News (04:30 PM AST) Monitor
 
 on:
   schedule:
-    # Exact 90-minute 24/7 cadence offset from :00/:30 to avoid GitHub Actions cron drops:
-    # 00:07, 01:37, 03:07, 04:37, 06:07, 07:37, 09:07, 10:37,
-    # 12:07, 13:37, 15:07, 16:37, 18:07, 19:37, 21:07, 22:37 UTC
-    - cron: '7 */3 * * *'
-    - cron: '37 1,4,7,10,13,16,19,22 * * *'
+    # Rule 31 (User Directive 2026-12-23): STRICTLY 2 conditional daily slots (last 24h, >=95/100 only):
+    # - 07:15 UTC = 10:15 AM AST -> ONLY 1 TOP Cyber Attack news of last 24h for 10:30 AM AST (if >=95%)
+    # - 13:15 UTC = 04:15 PM AST -> ONLY 1 TOP Service Outage / Breaking News of last 24h for 04:30 PM AST (if >=95%)
+    - cron: '15 7 * * *'
+    - cron: '15 13 * * *'
   workflow_dispatch:
     inputs:
       publish_mode:
-        description: 'Buffer ShareMode (shareNow recommended for 90m alerts, or addToQueue)'
+        description: 'Buffer ShareMode (shareNow or addToQueue)'
         required: false
         default: 'shareNow'
         type: choice
@@ -23,14 +23,14 @@ on:
         default: false
         type: boolean
       min_score:
-        description: 'Minimum VTT rubric score threshold (0-100)'
+        description: 'Minimum VTT rubric score threshold (Rule 31 floor: 95)'
         required: false
         default: '95'
         type: string
       initial_lookback_hours:
-        description: 'Lookback hours if ledger.json has no previous cutoff yet'
+        description: 'Lookback hours (Rule 31: strict last 24 hours)'
         required: false
-        default: '48'
+        default: '24'
         type: string
 
 permissions:
@@ -85,7 +85,7 @@ jobs:
           PUBLISH_LANE: 'cyber_intel'
           DRY_RUN: ${{ inputs.dry_run || false }}
           MIN_SCORE: ${{ inputs.min_score || '95' }}
-          INITIAL_LOOKBACK_HOURS: ${{ inputs.initial_lookback_hours || '48' }}
+          INITIAL_LOOKBACK_HOURS: ${{ inputs.initial_lookback_hours || '24' }}
         run: |
           ARGS="--mode ${PUBLISH_MODE} --lane ${PUBLISH_LANE} --min-score ${MIN_SCORE} --initial-lookback-hours ${INITIAL_LOOKBACK_HOURS}"
           if [ "${DRY_RUN}" = "true" ]; then

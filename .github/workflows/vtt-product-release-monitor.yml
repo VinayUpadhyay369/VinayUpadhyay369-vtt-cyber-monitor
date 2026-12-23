@@ -1,16 +1,13 @@
-name: VTT Tech Front Product Release 24/7 Monitor
+name: VTT Product Update Daily Monitor (10:30 PM AST)
 
 on:
   schedule:
-    # Every 2 hours 24/7 at :23 past even UTC hours (00:23, 02:23, ..., 22:23 UTC)
-    # Intentionally staggered away from vtt-cyber-monitor (:07/:37) and PM watchdog
-    # Exact 90-minute cadence, offset from the cyber monitor (:07/:37) to avoid cron drops
-    - cron: '22 */3 * * *'
-    - cron: '52 1,4,7,10,13,16,19,22 * * *'
+    # Rule 31 (User Directive 2026-12-23): ONLY 1 TOP Product Update per day at 10:30 PM AST (19:30 UTC), >=95/100
+    - cron: '15 19 * * *'
   workflow_dispatch:
     inputs:
       publish_mode:
-        description: 'Buffer ShareMode (shareNow with automatic DEFER_TO_SLOT fallback, or addToQueue)'
+        description: 'Buffer ShareMode (shareNow or addToQueue)'
         required: false
         default: 'shareNow'
         type: choice
@@ -23,14 +20,14 @@ on:
         default: false
         type: boolean
       min_score:
-        description: 'Minimum VTT Product Release rubric score (floor 90)'
+        description: 'Minimum VTT Product Release rubric score (Rule 31 floor: 95)'
         required: false
-        default: '90'
+        default: '95'
         type: string
       initial_lookback_hours:
-        description: 'Initial lookback hours when ledger has no previous cutoff'
+        description: 'Lookback hours (Rule 31: 24h)'
         required: false
-        default: '48'
+        default: '24'
         type: string
 
 permissions:
@@ -42,7 +39,7 @@ concurrency:
 
 jobs:
   monitor:
-    name: Continuous Tech Front Product Release Scan & Publish
+    name: Daily 10:30 PM AST Product Update Scan & Publish
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
@@ -74,7 +71,7 @@ jobs:
           git config user.name "VTT Product Release Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      - name: Run VTT 24/7 Tech Front Product Release Monitor
+      - name: Run VTT Daily 10:30 PM AST Product Update Monitor
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -84,8 +81,8 @@ jobs:
           PUBLISH_MODE: ${{ inputs.publish_mode || 'shareNow' }}
           PUBLISH_LANE: 'product_release'
           DRY_RUN: ${{ inputs.dry_run || false }}
-          MIN_SCORE: ${{ inputs.min_score || '90' }}
-          INITIAL_LOOKBACK_HOURS: ${{ inputs.initial_lookback_hours || '48' }}
+          MIN_SCORE: ${{ inputs.min_score || '95' }}
+          INITIAL_LOOKBACK_HOURS: ${{ inputs.initial_lookback_hours || '24' }}
         run: |
           ARGS="--mode ${PUBLISH_MODE} --lane ${PUBLISH_LANE} --min-score ${MIN_SCORE} --initial-lookback-hours ${INITIAL_LOOKBACK_HOURS}"
           if [ "${DRY_RUN}" = "true" ]; then

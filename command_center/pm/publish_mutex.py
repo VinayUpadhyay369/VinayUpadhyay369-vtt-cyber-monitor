@@ -57,14 +57,14 @@ PERSONAL_CHANNEL_ID = buffer_client.PERSONAL_CHANNEL_ID
 MAX_COMPANY_SHARE_NOW_PER_DAY = 3
 MIN_SHARE_NOW_SPACING_MINUTES = 240.0
 COMPARATOR_BLACKOUT_MINUTES = 90.0
-COMPARATOR_SLOTS_AST = ((10, 30), (18, 0))
+COMPARATOR_SLOTS_AST = ((5, 30),)
 DEDUPE_LOOKBACK_HOURS = 72.0
 JACCARD_BLOCK_THRESHOLD = 0.55
 JACCARD_MIN_INTERSECTION = 2
 SCHEDULED_SLOT_COLLISION_MINUTES = 30.0
 STATE_RETENTION_DAYS = 30
 
-# F19 Smart Lane Orchestration & Auto-Slot Fallback constants
+# F19 Smart Lane Orchestration & Auto-Slot Fallback constants (Rule 31: strict 4-slot Company Page cap)
 LANE_CYBER_INTEL = "cyber_intel"
 LANE_PRODUCT_RELEASE = "product_release"
 LANE_NETSEC_COMPARATOR = "netsec_comparator"
@@ -87,17 +87,17 @@ STORED_LANES = frozenset(
     }
 )
 COMPANY_LANE_DAILY_CAPS: dict[str, int] = {
-    LANE_CYBER_INTEL: 4,
-    LANE_PRODUCT_RELEASE: 2,
-    LANE_NETSEC_COMPARATOR: 2,
+    LANE_CYBER_INTEL: 2,         # 10:30 AM AST (1 Top Cyber Attack, last 24h, >=95%) + 04:30 PM AST (1 Top Outage/News, last 24h, >=95%)
+    LANE_PRODUCT_RELEASE: 1,     # 10:30 PM AST (1 Top Product Update, >=95%)
+    LANE_NETSEC_COMPARATOR: 1,   # 05:30 AM AST (1 Top Product Comparison, >=95%)
 }
-MAX_COMPANY_INTEL_COMBINED_PER_DAY = 4
-MAX_COMPANY_TOTAL_PER_DAY = 6
-LANE_SHARE_NOW_SPACING_MINUTES = 150.0
-DEFER_SLOT_MIN_SPACING_MINUTES = 150.0
+MAX_COMPANY_INTEL_COMBINED_PER_DAY = 3
+MAX_COMPANY_TOTAL_PER_DAY = 4
+LANE_SHARE_NOW_SPACING_MINUTES = 240.0
+DEFER_SLOT_MIN_SPACING_MINUTES = 240.0
 DEFER_SLOT_STEP_MINUTES = 15
-DEFER_WINDOW_START_HM = (7, 30)
-DEFER_WINDOW_END_HM = (23, 0)
+DEFER_WINDOW_START_HM = (5, 30)
+DEFER_WINDOW_END_HM = (22, 30)
 DEFER_MAX_DAYS_AHEAD = 7
 
 EXIT_ALLOWED = 0
@@ -232,15 +232,21 @@ def canonicalize_url(raw_url: str) -> str:
     return urlunsplit((scheme, netloc, path, query, ""))
 
 
+_RULE19_IGNORED_URLS = frozenset({
+    "https://linkedin.com/in/vinayupadhyay",
+    "https://linkedin.com/company/vinaystakeontech",
+})
+
+
 def extract_urls(text: str) -> list[str]:
-    """Extract and canonicalize all HTTP(S) URLs from a text body."""
+    """Extract and canonicalize all HTTP(S) URLs from a text body (excluding Rule 19 brand footers)."""
     if not text:
         return []
     seen: set[str] = set()
     urls: list[str] = []
     for match in URL_RE.findall(text):
         canon = canonicalize_url(match)
-        if canon and canon not in seen:
+        if canon and canon not in _RULE19_IGNORED_URLS and canon not in seen:
             seen.add(canon)
             urls.append(canon)
     return urls
