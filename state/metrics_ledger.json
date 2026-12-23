@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-22T09:19:03Z",
-  "generated_ast": "2026-12-22T12:19:03+03:00",
+  "generated_utc": "2026-12-23T08:57:24Z",
+  "generated_ast": "2026-12-23T11:57:24+03:00",
   "mode": "live",
-  "post_count": 349,
+  "post_count": 360,
   "harvested_count": 200,
   "channels": {
     "personal": {
@@ -10,61 +10,61 @@
       "name": "Vinay Upadhyay.",
       "post_count": 100,
       "totals": {
-        "impressions": 19285,
-        "reach": 8607,
-        "reactions": 260,
-        "comments": 94,
+        "impressions": 19706,
+        "reach": 8750,
+        "reactions": 261,
+        "comments": 98,
         "shares": 0,
-        "avg_engagement_rate": 1.9459
+        "avg_engagement_rate": 1.9432
       },
       "window_7d": {
-        "metricsUpdatedAt": "2026-12-21T21:44:38.858Z",
-        "postCount": 25,
-        "impressions": 5096,
-        "reach": 1932,
-        "reactions": 62,
-        "comments": 25,
+        "metricsUpdatedAt": "2026-12-22T21:07:18.534Z",
+        "postCount": 26,
+        "impressions": 5279,
+        "reach": 2067,
+        "reactions": 72,
+        "comments": 28,
         "shares": 0,
-        "engagementRate": 1.71,
-        "views": 184,
-        "totalTimeWatched": 56.0,
-        "viewers": 124,
+        "engagementRate": 1.89,
+        "views": 200,
+        "totalTimeWatched": 56.43,
+        "viewers": 136,
         "by_type": {
-          "postCount": 25,
-          "reactions": 62,
-          "comments": 25,
-          "engagementRate": 1.71,
-          "impressions": 5096,
+          "postCount": 26,
+          "reactions": 72,
+          "comments": 28,
+          "engagementRate": 1.89,
+          "impressions": 5279,
           "shares": 0,
-          "reach": 1932,
-          "views": 184,
-          "totalTimeWatched": 56.0,
-          "viewers": 124
+          "reach": 2067,
+          "views": 200,
+          "totalTimeWatched": 56.43,
+          "viewers": 136
         }
       },
       "window_30d": {
-        "metricsUpdatedAt": "2026-12-21T21:44:38.863Z",
-        "postCount": 114,
-        "impressions": 22730,
-        "reach": 10616,
-        "reactions": 310,
-        "comments": 100,
+        "metricsUpdatedAt": "2026-12-22T21:07:18.538Z",
+        "postCount": 117,
+        "impressions": 23540,
+        "reach": 10981,
+        "reactions": 317,
+        "comments": 104,
         "shares": 1,
-        "engagementRate": 1.8,
-        "views": 404,
-        "totalTimeWatched": 114.38,
-        "viewers": 278,
+        "engagementRate": 1.79,
+        "views": 438,
+        "totalTimeWatched": 119.7,
+        "viewers": 304,
         "by_type": {
-          "postCount": 114,
-          "reactions": 310,
-          "comments": 100,
-          "engagementRate": 1.8,
-          "impressions": 22730,
+          "postCount": 117,
+          "reactions": 317,
+          "comments": 104,
+          "engagementRate": 1.79,
+          "impressions": 23540,
           "shares": 1,
-          "reach": 10616,
-          "views": 404,
-          "totalTimeWatched": 114.38,
-          "viewers": 278
+          "reach": 10981,
+          "views": 438,
+          "totalTimeWatched": 119.7,
+          "viewers": 304
         }
       }
     },
@@ -73,116 +73,314 @@
       "name": "Vinay's Take on Tech",
       "post_count": 100,
       "totals": {
-        "impressions": 3370,
-        "reach": 570,
-        "reactions": 81,
-        "comments": 121,
+        "impressions": 3422,
+        "reach": 555,
+        "reactions": 79,
+        "comments": 114,
         "shares": 0,
-        "avg_engagement_rate": 10.3246
+        "avg_engagement_rate": 9.7133
       },
       "window_7d": {
-        "metricsUpdatedAt": "2026-12-22T00:11:27.108Z",
+        "metricsUpdatedAt": "2026-12-22T23:49:40.371Z",
         "postCount": 48,
-        "impressions": 1538,
-        "reach": 311,
-        "reactions": 27,
-        "comments": 57,
+        "impressions": 1489,
+        "reach": 281,
+        "reactions": 23,
+        "comments": 55,
         "shares": 0,
-        "engagementRate": 7.35,
-        "views": 47,
-        "totalTimeWatched": 28.5,
-        "viewers": 6,
+        "engagementRate": 7.45,
+        "views": 0,
+        "totalTimeWatched": 0.0,
+        "viewers": 0,
         "by_type": {
           "postCount": 48,
-          "reactions": 27,
-          "comments": 57,
-          "engagementRate": 7.35,
-          "impressions": 1538,
+          "reactions": 23,
+          "comments": 55,
+          "engagementRate": 7.45,
+          "impressions": 1489,
           "shares": 0,
-          "reach": 311,
-          "views": 47,
-          "totalTimeWatched": 28.5,
-          "viewers": 6
+          "reach": 281,
+          "views": 0,
+          "totalTimeWatched": 0.0,
+          "viewers": 0
         }
       },
       "window_30d": {
-        "metricsUpdatedAt": "2026-12-22T00:11:27.111Z",
-        "postCount": 137,
-        "impressions": 4680,
+        "metricsUpdatedAt": "2026-12-22T23:49:40.373Z",
+        "postCount": 141,
+        "impressions": 4758,
         "reach": 1144,
-        "reactions": 128,
-        "comments": 138,
+        "reactions": 131,
+        "comments": 143,
         "shares": 0,
-        "engagementRate": 8.31,
+        "engagementRate": 8.45,
         "views": 104,
-        "totalTimeWatched": 57.13,
+        "totalTimeWatched": 57.15,
         "viewers": 15,
         "by_type": {
-          "postCount": 137,
-          "reactions": 128,
-          "comments": 138,
-          "engagementRate": 8.31,
-          "impressions": 4680,
+          "postCount": 141,
+          "reactions": 131,
+          "comments": 143,
+          "engagementRate": 8.45,
+          "impressions": 4758,
           "shares": 0,
           "reach": 1144,
           "views": 104,
-          "totalTimeWatched": 57.13,
+          "totalTimeWatched": 57.15,
           "viewers": 15
         }
       }
     }
   },
   "aggregated_7d": {
-    "metricsUpdatedAt": "2026-12-22T00:11:27.108Z",
-    "postCount": 73,
-    "impressions": 6634,
-    "reach": 2243,
-    "reactions": 89,
-    "comments": 82,
+    "metricsUpdatedAt": "2026-12-22T23:49:40.371Z",
+    "postCount": 74,
+    "impressions": 6768,
+    "reach": 2348,
+    "reactions": 95,
+    "comments": 83,
     "shares": 0,
-    "engagementRate": 3.01,
-    "views": 231,
-    "totalTimeWatched": 84.5,
-    "viewers": 130,
+    "engagementRate": 3.12,
+    "views": 200,
+    "totalTimeWatched": 56.43,
+    "viewers": 136,
     "by_type": {
-      "postCount": 73,
-      "reactions": 89,
-      "comments": 82,
-      "engagementRate": 3.01,
-      "impressions": 6634,
+      "postCount": 74,
+      "reactions": 95,
+      "comments": 83,
+      "engagementRate": 3.12,
+      "impressions": 6768,
       "shares": 0,
-      "reach": 2243,
-      "views": 231,
-      "totalTimeWatched": 84.5,
-      "viewers": 130
+      "reach": 2348,
+      "views": 200,
+      "totalTimeWatched": 56.43,
+      "viewers": 136
     }
   },
   "aggregated_30d": {
-    "metricsUpdatedAt": "2026-12-22T00:11:27.111Z",
-    "postCount": 251,
-    "impressions": 27410,
-    "reach": 11760,
-    "reactions": 438,
-    "comments": 238,
+    "metricsUpdatedAt": "2026-12-22T23:49:40.373Z",
+    "postCount": 258,
+    "impressions": 28298,
+    "reach": 12125,
+    "reactions": 448,
+    "comments": 247,
     "shares": 1,
     "engagementRate": 2.91,
-    "views": 508,
-    "totalTimeWatched": 171.51,
-    "viewers": 293,
+    "views": 542,
+    "totalTimeWatched": 176.84,
+    "viewers": 319,
     "by_type": {
-      "postCount": 251,
-      "reactions": 438,
-      "comments": 238,
+      "postCount": 258,
+      "reactions": 448,
+      "comments": 247,
       "engagementRate": 2.91,
-      "impressions": 27410,
+      "impressions": 28298,
       "shares": 1,
-      "reach": 11760,
-      "views": 508,
-      "totalTimeWatched": 171.51,
-      "viewers": 293
+      "reach": 12125,
+      "views": 542,
+      "totalTimeWatched": 176.84,
+      "viewers": 319
     }
   },
   "posts": [
+    {
+      "post_id": "6b2b649b0e2d6912ecd8c7a7",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "status": "sent",
+      "share_mode": "customScheduled",
+      "shared_now": false,
+      "format": "png",
+      "pillar": "netsec_comparator",
+      "slot_ast": "10:30",
+      "headline": "🛡️ Audit fatigue is no longer a spreadsheet problem—in 2026, buyers demand continuous, API-verified proof across SOC 2, ISO 27001, DORA, and AI governance before signing a single e",
+      "document_title": "",
+      "hook_text": "🛡️ Audit fatigue is no longer a spreadsheet problem—in 2026, buyers demand continuous, API-verified proof across SOC 2, ISO 27001, DORA, and AI governance before signing a single enterprise contract.\n\nSecurity ",
+      "hook_style": "statement",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7541404874282921984",
+      "sent_at_utc": "2026-12-23T07:30:35Z",
+      "sent_at_ast": "2026-12-23T10:30:35+03:00",
+      "metrics_updated_at": "2026-12-23T06:05:15.133Z",
+      "metrics": {
+        "impressions": 0,
+        "reach": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagementRate": 0.0
+      },
+      "impressions": 0,
+      "reach": 0,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagementRate": 0.0
+    },
+    {
+      "post_id": "6b1ab4820160fbcee2031e88",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "status": "sent",
+      "share_mode": "customScheduled",
+      "shared_now": false,
+      "format": "video",
+      "pillar": "architect_to_cto",
+      "slot_ast": "08:30",
+      "headline": "🎬 60 seconds: passkeys, SSO and conditional access, three layers that make logins safer.",
+      "document_title": "",
+      "hook_text": "🎬 60 seconds: passkeys, SSO and conditional access, three layers that make logins safer.\n\nPasswords can be phished and reused. These three controls work together to prove who you are, carry that proof, and deci",
+      "hook_style": "statement",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541374731309051904",
+      "sent_at_utc": "2026-12-23T05:30:48Z",
+      "sent_at_ast": "2026-12-23T08:30:48+03:00",
+      "metrics_updated_at": "2026-12-10T14:17:38.071Z",
+      "metrics": {
+        "impressions": 0,
+        "reach": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagementRate": 0.0
+      },
+      "impressions": 0,
+      "reach": 0,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagementRate": 0.0
+    },
+    {
+      "post_id": "6b297224e9080671966f4bec",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "status": "sent",
+      "share_mode": "customScheduled",
+      "shared_now": false,
+      "format": "png",
+      "pillar": "netsec_comparator",
+      "slot_ast": "18:00",
+      "headline": "🔍 Attackers now exploit critical CVEs in 5 days—yet most enterprises still run vulnerability scanners built for 30-day patch cycles.",
+      "document_title": "",
+      "hook_text": "🔍 Attackers now exploit critical CVEs in 5 days—yet most enterprises still run vulnerability scanners built for 30-day patch cycles.\n\nIn 2026, CISOs are shifting from CVE lists to Exposure Management. Compare t",
+      "hook_style": "news",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7541156453928071168",
+      "sent_at_utc": "2026-12-22T15:03:27Z",
+      "sent_at_ast": "2026-12-22T18:03:27+03:00",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
+      "metrics": {
+        "impressions": 11,
+        "reach": 2,
+        "reactions": 0,
+        "comments": 1,
+        "shares": 0,
+        "engagementRate": 9.0909
+      },
+      "impressions": 11,
+      "reach": 2,
+      "reactions": 0,
+      "comments": 1,
+      "shares": 0,
+      "engagementRate": 9.0909
+    },
+    {
+      "post_id": "6b2a663f25c10d342ee79dd9",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "status": "sent",
+      "share_mode": "shareNow",
+      "shared_now": true,
+      "format": "png",
+      "pillar": "breaking_intel",
+      "slot_ast": "14:59",
+      "headline": "🚨 ZERO-DAY ALERT: Exploited iPhone Zero-Day Could Allow Attackers to Take Control of Devices",
+      "document_title": "",
+      "hook_text": "🚨 ZERO-DAY ALERT: Exploited iPhone Zero-Day Could Allow Attackers to Take Control of Devices\n\nIndustrial control environments cannot afford unauthenticated remote code execution. Verification Status: Confirmed ",
+      "hook_style": "news",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7541110379762864128",
+      "sent_at_utc": "2026-12-22T12:00:22Z",
+      "sent_at_ast": "2026-12-22T15:00:22+03:00",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
+      "metrics": {
+        "impressions": 10,
+        "reach": 3,
+        "reactions": 0,
+        "comments": 1,
+        "shares": 0,
+        "engagementRate": 20.0
+      },
+      "impressions": 10,
+      "reach": 3,
+      "reactions": 0,
+      "comments": 1,
+      "shares": 0,
+      "engagementRate": 20.0
+    },
+    {
+      "post_id": "6b2a48ad7cab13b1f2d4280a",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "status": "sent",
+      "share_mode": "customScheduled",
+      "shared_now": false,
+      "format": "text",
+      "pillar": "netsec_comparator",
+      "slot_ast": "09:58",
+      "headline": "Legacy Hub-and-Spoke VPNs were built for a world where every user and application sat inside the corporate data center.",
+      "document_title": "",
+      "hook_text": "Legacy Hub-and-Spoke VPNs were built for a world where every user and application sat inside the corporate data center.\n\nToday, they are one of the biggest performance bottlenecks—and security liabilities—in en",
+      "hook_style": "statement",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541034387216277504",
+      "sent_at_utc": "2026-12-22T06:58:23Z",
+      "sent_at_ast": "2026-12-22T09:58:23+03:00",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
+      "metrics": {
+        "impressions": 41,
+        "reach": 6,
+        "reactions": 2,
+        "comments": 1,
+        "shares": 0,
+        "engagementRate": 17.0732
+      },
+      "impressions": 41,
+      "reach": 6,
+      "reactions": 2,
+      "comments": 1,
+      "shares": 0,
+      "engagementRate": 17.0732
+    },
+    {
+      "post_id": "6b2a48ac7cab13b1f2d42809",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "status": "sent",
+      "share_mode": "customScheduled",
+      "shared_now": false,
+      "format": "png",
+      "pillar": "netsec_comparator",
+      "slot_ast": "09:00",
+      "headline": "🔎 Which resource should you scale to improve service?",
+      "document_title": "",
+      "hook_text": "🔎 Which resource should you scale to improve service?\n\n📋 This field guide groups 100 ai infrastructure concepts into ten areas. Measure a representative request at each stage. Check arrival rate, queue time and",
+      "hook_style": "question",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537946985677385728",
+      "sent_at_utc": "2026-12-22T06:00:21Z",
+      "sent_at_ast": "2026-12-22T09:00:21+03:00",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
+      "metrics": {
+        "impressions": 21,
+        "reach": 2,
+        "reactions": 0,
+        "comments": 1,
+        "shares": 0,
+        "engagementRate": 9.5238
+      },
+      "impressions": 21,
+      "reach": 2,
+      "reactions": 0,
+      "comments": 1,
+      "shares": 0,
+      "engagementRate": 9.5238
+    },
     {
       "post_id": "6b1ab47dad261314e4860a36",
       "channel": "personal",
@@ -200,17 +398,83 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541012345884532736",
       "sent_at_utc": "2026-12-22T05:30:49Z",
       "sent_at_ast": "2026-12-22T08:30:49+03:00",
-      "metrics_updated_at": "2026-12-10T14:17:33.887Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.532Z",
       "metrics": {
-        "impressions": 0,
-        "reach": 0,
+        "impressions": 122,
+        "reach": 44,
+        "reactions": 3,
+        "comments": 1,
+        "shares": 0,
+        "engagementRate": 3.28
+      },
+      "impressions": 122,
+      "reach": 44,
+      "reactions": 3,
+      "comments": 1,
+      "shares": 0,
+      "engagementRate": 3.28
+    },
+    {
+      "post_id": "6b2a52aca20c81eb3cfe2bf7",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "status": "sent",
+      "share_mode": "customScheduled",
+      "shared_now": false,
+      "format": "text",
+      "pillar": "other",
+      "slot_ast": "06:00",
+      "headline": "𝗪𝗼𝘂𝗹𝗱 𝗮 𝗻𝗲𝘄 𝗻𝗲𝘁𝘄𝗼𝗿𝗸 𝗳𝗶𝘅 𝗮 𝘁𝘄𝗼-𝘄𝗲𝗲𝗸 𝘄𝗮𝗶𝘁?",
+      "document_title": "",
+      "hook_text": "𝗪𝗼𝘂𝗹𝗱 𝗮 𝗻𝗲𝘄 𝗻𝗲𝘁𝘄𝗼𝗿𝗸 𝗳𝗶𝘅 𝗮 𝘁𝘄𝗼-𝘄𝗲𝗲𝗸 𝘄𝗮𝗶𝘁?\n\nAn application team needs an isolated environment. The request takes a fortnight. Before approving a data centre redesign, I’d ask where those days went.\n\nIf approvals ",
+      "hook_style": "question",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539435859461345281",
+      "sent_at_utc": "2026-12-22T03:00:02Z",
+      "sent_at_ast": "2026-12-22T06:00:02+03:00",
+      "metrics_updated_at": "2026-12-22T21:07:18.532Z",
+      "metrics": {
+        "impressions": 128,
+        "reach": 51,
+        "reactions": 3,
+        "comments": 2,
+        "shares": 0,
+        "engagementRate": 3.91
+      },
+      "impressions": 128,
+      "reach": 51,
+      "reactions": 3,
+      "comments": 2,
+      "shares": 0,
+      "engagementRate": 3.91
+    },
+    {
+      "post_id": "6b2a52aca20c81eb3cfe2bf5",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "status": "sent",
+      "share_mode": "customScheduled",
+      "shared_now": false,
+      "format": "png",
+      "pillar": "other",
+      "slot_ast": "03:00",
+      "headline": "🔎 𝗪𝗼𝘂𝗹𝗱 𝗺𝗼𝗿𝗲 𝗯𝗮𝗻𝗱𝘄𝗶𝗱𝘁𝗵 𝗳𝗶𝘅 𝗮 𝘀𝗹𝗼𝘄 𝗰𝗵𝗲𝗰𝗸𝗼𝘂𝘁?",
+      "document_title": "",
+      "hook_text": "🔎 𝗪𝗼𝘂𝗹𝗱 𝗺𝗼𝗿𝗲 𝗯𝗮𝗻𝗱𝘄𝗶𝗱𝘁𝗵 𝗳𝗶𝘅 𝗮 𝘀𝗹𝗼𝘄 𝗰𝗵𝗲𝗰𝗸𝗼𝘂𝘁?\nA network operations center (NOC) gets a request for a faster circuit. I’d use the approach @Cisco describes for AI-assisted operations to investigate where checkout ",
+      "hook_style": "question",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538324375431704577",
+      "sent_at_utc": "2026-12-22T00:00:00Z",
+      "sent_at_ast": "2026-12-22T03:00:00+03:00",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
+      "metrics": {
+        "impressions": 151,
+        "reach": 75,
         "reactions": 0,
         "comments": 0,
         "shares": 0,
         "engagementRate": 0.0
       },
-      "impressions": 0,
-      "reach": 0,
+      "impressions": 151,
+      "reach": 75,
       "reactions": 0,
       "comments": 0,
       "shares": 0,
@@ -283,6 +547,105 @@
       "engagementRate": 0.0
     },
     {
+      "post_id": "6b2a52aca20c81eb3cfe2bf6",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "status": "sent",
+      "share_mode": "customScheduled",
+      "shared_now": false,
+      "format": "text",
+      "pillar": "ccde_architecture",
+      "slot_ast": "20:30",
+      "headline": "𝗗𝗮𝘆 𝟭𝟴 𝗼𝗳 𝟯𝟬 — 𝗩𝗧𝗧 | 𝗖𝗖𝗗𝗘: 𝗔𝗜 𝗡𝗲𝘁𝘄𝗼𝗿𝗸 𝗗𝗲𝘀𝗶𝗴𝗻 𝗨𝘀𝗲 𝗖𝗮𝘀𝗲𝘀",
+      "document_title": "",
+      "hook_text": "𝗗𝗮𝘆 𝟭𝟴 𝗼𝗳 𝟯𝟬 — 𝗩𝗧𝗧 | 𝗖𝗖𝗗𝗘: 𝗔𝗜 𝗡𝗲𝘁𝘄𝗼𝗿𝗸 𝗗𝗲𝘀𝗶𝗴𝗻 𝗨𝘀𝗲 𝗖𝗮𝘀𝗲𝘀\n\n𝗔𝗜 𝗶𝘀 𝗻𝗼 𝗹𝗼𝗻𝗴𝗲𝗿 𝗷𝘂𝘀𝘁 𝗮 𝗰𝗼𝗺𝗽𝘂𝘁𝗲 𝗮𝗻𝗱 𝗚𝗣𝗨 𝗽𝗿𝗼𝗯𝗹𝗲𝗺—𝗶𝘁 𝗶𝘀 𝗮 𝗻𝗲𝘁𝘄𝗼𝗿𝗸 𝗮𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗲 𝗱𝗲𝗰𝗶𝘀𝗶𝗼𝗻. 🤖🌐\n\nIn the #CCDE v3.1 blueprint (Topic 3.2), senior network architec",
+      "hook_style": "framework",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540424606579515393",
+      "sent_at_utc": "2026-12-21T17:30:41Z",
+      "sent_at_ast": "2026-12-21T20:30:41+03:00",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
+      "metrics": {
+        "impressions": 162,
+        "reach": 67,
+        "reactions": 4,
+        "comments": 1,
+        "shares": 0,
+        "engagementRate": 3.09
+      },
+      "impressions": 162,
+      "reach": 67,
+      "reactions": 4,
+      "comments": 1,
+      "shares": 0,
+      "engagementRate": 3.09
+    },
+    {
+      "post_id": "6b2a52aca20c81eb3cfe2bf8",
+      "channel": "personal",
+      "channel_id": "6a244779c687a22dd469cdc4",
+      "status": "sent",
+      "share_mode": "customScheduled",
+      "shared_now": false,
+      "format": "text",
+      "pillar": "daily_tech_learning",
+      "slot_ast": "14:30",
+      "headline": "Cybersecurity — Governance Is the Blueprint Before the Firewall 🛡️📋",
+      "document_title": "",
+      "hook_text": "Cybersecurity — Governance Is the Blueprint Before the Firewall 🛡️📋\n\nMost people jump straight into tools and configurations when learning cybersecurity. On Day 2 of this Certified Information Systems Security ",
+      "hook_style": "framework",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540346280288542720",
+      "sent_at_utc": "2026-12-21T11:30:29Z",
+      "sent_at_ast": "2026-12-21T14:30:29+03:00",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
+      "metrics": {
+        "impressions": 148,
+        "reach": 65,
+        "reactions": 5,
+        "comments": 2,
+        "shares": 0,
+        "engagementRate": 4.73
+      },
+      "impressions": 148,
+      "reach": 65,
+      "reactions": 5,
+      "comments": 2,
+      "shares": 0,
+      "engagementRate": 4.73
+    },
+    {
+      "post_id": "6b2a48ad7cab13b1f2d4280b",
+      "channel": "company",
+      "channel_id": "6adddd022f1f5ed648c718d5",
+      "status": "sent",
+      "share_mode": "customScheduled",
+      "shared_now": false,
+      "format": "png",
+      "pillar": "netsec_comparator",
+      "slot_ast": "13:31",
+      "headline": "𝗪𝗼𝘂𝗹𝗱 𝘆𝗼𝘂 𝗮𝗽𝗽𝗿𝗼𝘃𝗲 𝗤𝗔𝗥 1.2 𝗺𝗶𝗹𝗹𝗶𝗼𝗻 𝗳𝗼𝗿 𝗻𝗲𝘄 𝗪𝗶-𝗙𝗶 𝘄𝗶𝘁𝗵 𝗤𝗔𝗥 720,000 𝘀𝘁𝗶𝗹𝗹 𝘁𝗼 𝗷𝘂𝘀𝘁𝗶𝗳𝘆?",
+      "document_title": "",
+      "hook_text": "𝗪𝗼𝘂𝗹𝗱 𝘆𝗼𝘂 𝗮𝗽𝗽𝗿𝗼𝘃𝗲 𝗤𝗔𝗥 1.2 𝗺𝗶𝗹𝗹𝗶𝗼𝗻 𝗳𝗼𝗿 𝗻𝗲𝘄 𝗪𝗶-𝗙𝗶 𝘄𝗶𝘁𝗵 𝗤𝗔𝗥 720,000 𝘀𝘁𝗶𝗹𝗹 𝘁𝗼 𝗷𝘂𝘀𝘁𝗶𝗳𝘆?\n\n𝗧𝗵𝗲 𝗧𝗲𝗻𝗱𝗲𝗿𝗶𝗻𝗴 𝗣𝗹𝗮𝘆𝗯𝗼𝗼𝗸 | 𝗕𝘂𝗶𝗹𝗱𝗶𝗻𝗴 𝗮 𝗯𝘂𝘀𝗶𝗻𝗲𝘀𝘀 𝗰𝗮𝘀𝗲\n\nAt half-time, 100 stadium tills stop taking payments for 15 minutes. A supp",
+      "hook_style": "question",
+      "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538919709115650048",
+      "sent_at_utc": "2026-12-21T10:31:37Z",
+      "sent_at_ast": "2026-12-21T13:31:37+03:00",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
+      "metrics": {
+        "impressions": 44,
+        "reach": 1,
+        "reactions": 1,
+        "comments": 1,
+        "shares": 0,
+        "engagementRate": 9.0909
+      },
+      "impressions": 44,
+      "reach": 1,
+      "reactions": 1,
+      "comments": 1,
+      "shares": 0,
+      "engagementRate": 9.0909
+    },
+    {
       "post_id": "6b2901217750ee8c32e9a12c",
       "channel": "personal",
       "channel_id": "6a244779c687a22dd469cdc4",
@@ -299,21 +662,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539742919264669696",
       "sent_at_utc": "2026-12-21T06:00:09Z",
       "sent_at_ast": "2026-12-21T09:00:09+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.856Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 153,
+        "impressions": 160,
         "reach": 79,
         "reactions": 2,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 1.96
+        "engagementRate": 1.88
       },
-      "impressions": 153,
+      "impressions": 160,
       "reach": 79,
       "reactions": 2,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 1.96
+      "engagementRate": 1.88
     },
     {
       "post_id": "6b28f721495190d1c1919bac",
@@ -332,21 +695,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537946874495025153",
       "sent_at_utc": "2026-12-21T06:00:09Z",
       "sent_at_ast": "2026-12-21T09:00:09+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
-        "impressions": 25,
+        "impressions": 33,
         "reach": 1,
         "reactions": 0,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 8.0
+        "engagementRate": 6.0606
       },
-      "impressions": 25,
+      "impressions": 33,
       "reach": 1,
       "reactions": 0,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 8.0
+      "engagementRate": 6.0606
     },
     {
       "post_id": "6b1abff6a40cefe7b8d4eed6",
@@ -365,21 +728,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540649964209803265",
       "sent_at_utc": "2026-12-21T05:30:51Z",
       "sent_at_ast": "2026-12-21T08:30:51+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.857Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 66,
-        "reach": 29,
+        "impressions": 83,
+        "reach": 39,
         "reactions": 1,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 3.03
+        "engagementRate": 2.41
       },
-      "impressions": 66,
-      "reach": 29,
+      "impressions": 83,
+      "reach": 39,
       "reactions": 1,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 3.03
+      "engagementRate": 2.41
     },
     {
       "post_id": "6b2901217750ee8c32e9a12f",
@@ -398,21 +761,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539420485571387392",
       "sent_at_utc": "2026-12-21T00:00:00Z",
       "sent_at_ast": "2026-12-21T03:00:00+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.857Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 150,
-        "reach": 64,
+        "impressions": 160,
+        "reach": 70,
         "reactions": 2,
         "comments": 0,
         "shares": 0,
-        "engagementRate": 1.33
+        "engagementRate": 1.25
       },
-      "impressions": 150,
-      "reach": 64,
+      "impressions": 160,
+      "reach": 70,
       "reactions": 2,
       "comments": 0,
       "shares": 0,
-      "engagementRate": 1.33
+      "engagementRate": 1.25
     },
     {
       "post_id": "6b2901217750ee8c32e9a12d",
@@ -431,21 +794,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540400094219485184",
       "sent_at_utc": "2026-12-20T17:30:07Z",
       "sent_at_ast": "2026-12-20T20:30:07+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.857Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 197,
-        "reach": 69,
+        "impressions": 220,
+        "reach": 81,
         "reactions": 1,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 1.02
+        "engagementRate": 0.91
       },
-      "impressions": 197,
-      "reach": 69,
+      "impressions": 220,
+      "reach": 81,
       "reactions": 1,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 1.02
+      "engagementRate": 0.91
     },
     {
       "post_id": "6b28f721495190d1c1919bab",
@@ -464,21 +827,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538293502456172544",
       "sent_at_utc": "2026-12-20T13:30:03Z",
       "sent_at_ast": "2026-12-20T16:30:03+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
-        "impressions": 43,
+        "impressions": 52,
         "reach": 1,
         "reactions": 0,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 4.6512
+        "engagementRate": 3.8462
       },
-      "impressions": 43,
+      "impressions": 52,
       "reach": 1,
       "reactions": 0,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 4.6512
+      "engagementRate": 3.8462
     },
     {
       "post_id": "6b2901217750ee8c32e9a12e",
@@ -497,21 +860,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540344584678199296",
       "sent_at_utc": "2026-12-20T11:30:01Z",
       "sent_at_ast": "2026-12-20T14:30:01+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.857Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 150,
-        "reach": 43,
+        "impressions": 154,
+        "reach": 44,
         "reactions": 2,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 2.0
+        "engagementRate": 1.95
       },
-      "impressions": 150,
-      "reach": 43,
+      "impressions": 154,
+      "reach": 44,
       "reactions": 2,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 2.0
+      "engagementRate": 1.95
     },
     {
       "post_id": "6b28f721495190d1c1919bad",
@@ -530,21 +893,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537820129854885889",
       "sent_at_utc": "2026-12-20T10:00:05Z",
       "sent_at_ast": "2026-12-20T13:00:05+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.106Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
-        "impressions": 65,
+        "impressions": 66,
         "reach": 4,
         "reactions": 2,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 9.2308
+        "engagementRate": 9.0909
       },
-      "impressions": 65,
+      "impressions": 66,
       "reach": 4,
       "reactions": 2,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 9.2308
+      "engagementRate": 9.0909
     },
     {
       "post_id": "6b27a5951ff9fa4a67360a55",
@@ -563,7 +926,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537946702188822528",
       "sent_at_utc": "2026-12-20T06:00:01Z",
       "sent_at_ast": "2026-12-20T09:00:01+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 42,
         "reach": 2,
@@ -596,21 +959,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540287526779953152",
       "sent_at_utc": "2026-12-20T05:30:38Z",
       "sent_at_ast": "2026-12-20T08:30:38+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.857Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 145,
+        "impressions": 150,
         "reach": 27,
         "reactions": 2,
         "comments": 6,
         "shares": 0,
-        "engagementRate": 5.52
+        "engagementRate": 5.33
       },
-      "impressions": 145,
+      "impressions": 150,
       "reach": 27,
       "reactions": 2,
       "comments": 6,
       "shares": 0,
-      "engagementRate": 5.52
+      "engagementRate": 5.33
     },
     {
       "post_id": "6b27af942d5936cc79746614",
@@ -629,21 +992,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539435496716984320",
       "sent_at_utc": "2026-12-20T03:00:35Z",
       "sent_at_ast": "2026-12-20T06:00:35+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.857Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 186,
-        "reach": 62,
+        "impressions": 189,
+        "reach": 63,
         "reactions": 2,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 1.61
+        "engagementRate": 1.59
       },
-      "impressions": 186,
-      "reach": 62,
+      "impressions": 189,
+      "reach": 63,
       "reactions": 2,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 1.61
+      "engagementRate": 1.59
     },
     {
       "post_id": "6b27af942d5936cc79746613",
@@ -662,21 +1025,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539419584219611138",
       "sent_at_utc": "2026-12-20T00:00:01Z",
       "sent_at_ast": "2026-12-20T03:00:01+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.857Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 316,
-        "reach": 177,
+        "impressions": 330,
+        "reach": 187,
         "reactions": 1,
         "comments": 0,
         "shares": 0,
-        "engagementRate": 0.32
+        "engagementRate": 0.3
       },
-      "impressions": 316,
-      "reach": 177,
+      "impressions": 330,
+      "reach": 187,
       "reactions": 1,
       "comments": 0,
       "shares": 0,
-      "engagementRate": 0.32
+      "engagementRate": 0.3
     },
     {
       "post_id": "6b27a5951ff9fa4a67360a54",
@@ -695,7 +1058,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538293180975386624",
       "sent_at_utc": "2026-12-19T13:30:27Z",
       "sent_at_ast": "2026-12-19T16:30:27+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 54,
         "reach": 6,
@@ -728,21 +1091,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538699519593574400",
       "sent_at_utc": "2026-12-19T06:00:00Z",
       "sent_at_ast": "2026-12-19T09:00:00+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
-        "impressions": 55,
+        "impressions": 56,
         "reach": 5,
         "reactions": 1,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 7.2727
+        "engagementRate": 7.1429
       },
-      "impressions": 55,
+      "impressions": 56,
       "reach": 5,
       "reactions": 1,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 7.2727
+      "engagementRate": 7.1429
     },
     {
       "post_id": "6b1ab4750160fbcee2031a38",
@@ -761,21 +1124,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539925205012447233",
       "sent_at_utc": "2026-12-19T05:30:55Z",
       "sent_at_ast": "2026-12-19T08:30:55+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.857Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 169,
+        "impressions": 171,
         "reach": 32,
         "reactions": 3,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 2.37
+        "engagementRate": 2.34
       },
-      "impressions": 169,
+      "impressions": 171,
       "reach": 32,
       "reactions": 3,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 2.37
+      "engagementRate": 2.34
     },
     {
       "post_id": "6b265409b10173d214d2f0bd",
@@ -794,21 +1157,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539920702385070080",
       "sent_at_utc": "2026-12-19T05:13:00Z",
       "sent_at_ast": "2026-12-19T08:13:00+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
-        "impressions": 41,
+        "impressions": 43,
         "reach": 2,
         "reactions": 3,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 12.1951
+        "engagementRate": 11.6279
       },
-      "impressions": 41,
+      "impressions": 43,
       "reach": 2,
       "reactions": 3,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 12.1951
+      "engagementRate": 11.6279
     },
     {
       "post_id": "6b265409b10173d214d2f0b4",
@@ -827,21 +1190,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539918399783649280",
       "sent_at_utc": "2026-12-19T05:03:51Z",
       "sent_at_ast": "2026-12-19T08:03:51+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
-        "impressions": 40,
+        "impressions": 43,
         "reach": 2,
         "reactions": 0,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 2.5
+        "engagementRate": 2.3256
       },
-      "impressions": 40,
+      "impressions": 43,
       "reach": 2,
       "reactions": 0,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 2.5
+      "engagementRate": 2.3256
     },
     {
       "post_id": "6b265409b10173d214d2f0b5",
@@ -860,21 +1223,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539890737249931264",
       "sent_at_utc": "2026-12-19T03:13:56Z",
       "sent_at_ast": "2026-12-19T06:13:56+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
-        "impressions": 32,
+        "impressions": 33,
         "reach": 3,
         "reactions": 0,
         "comments": 2,
         "shares": 0,
-        "engagementRate": 6.25
+        "engagementRate": 6.0606
       },
-      "impressions": 32,
+      "impressions": 33,
       "reach": 3,
       "reactions": 0,
       "comments": 2,
       "shares": 0,
-      "engagementRate": 6.25
+      "engagementRate": 6.0606
     },
     {
       "post_id": "6b265409b10173d214d2f0bc",
@@ -893,21 +1256,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539888502482690048",
       "sent_at_utc": "2026-12-19T03:05:03Z",
       "sent_at_ast": "2026-12-19T06:05:03+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
-        "impressions": 27,
+        "impressions": 29,
         "reach": 2,
         "reactions": 0,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 3.7037
+        "engagementRate": 3.4483
       },
-      "impressions": 27,
+      "impressions": 29,
       "reach": 2,
       "reactions": 0,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 3.7037
+      "engagementRate": 3.4483
     },
     {
       "post_id": "6b265409b10173d214d2f0b2",
@@ -926,7 +1289,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539860478987247616",
       "sent_at_utc": "2026-12-19T01:13:42Z",
       "sent_at_ast": "2026-12-19T04:13:42+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.106Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 30,
         "reach": 2,
@@ -959,21 +1322,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539419264764710913",
       "sent_at_utc": "2026-12-19T00:00:04Z",
       "sent_at_ast": "2026-12-19T03:00:04+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.857Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 223,
-        "reach": 78,
+        "impressions": 230,
+        "reach": 82,
         "reactions": 3,
         "comments": 0,
         "shares": 0,
-        "engagementRate": 1.35
+        "engagementRate": 1.3
       },
-      "impressions": 223,
-      "reach": 78,
+      "impressions": 230,
+      "reach": 82,
       "reactions": 3,
       "comments": 0,
       "shares": 0,
-      "engagementRate": 1.35
+      "engagementRate": 1.3
     },
     {
       "post_id": "6b265409b10173d214d2f0bf",
@@ -992,7 +1355,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539829913672060928",
       "sent_at_utc": "2026-12-18T23:12:15Z",
       "sent_at_ast": "2026-12-19T02:12:15+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 37,
         "reach": 2,
@@ -1025,7 +1388,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539815649242509312",
       "sent_at_utc": "2026-12-18T22:15:34Z",
       "sent_at_ast": "2026-12-19T01:15:34+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 28,
         "reach": 2,
@@ -1058,21 +1421,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539813879447494656",
       "sent_at_utc": "2026-12-18T22:08:32Z",
       "sent_at_ast": "2026-12-19T01:08:32+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 18,
         "reach": 1,
-        "reactions": 0,
+        "reactions": 1,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 5.5556
+        "engagementRate": 11.1111
       },
       "impressions": 18,
       "reach": 1,
-      "reactions": 0,
+      "reactions": 1,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 5.5556
+      "engagementRate": 11.1111
     },
     {
       "post_id": "6b265409b10173d214d2f0b7",
@@ -1091,7 +1454,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539811567891173376",
       "sent_at_utc": "2026-12-18T21:59:21Z",
       "sent_at_ast": "2026-12-19T00:59:21+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 17,
         "reach": 1,
@@ -1124,7 +1487,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539808871717064705",
       "sent_at_utc": "2026-12-18T21:48:38Z",
       "sent_at_ast": "2026-12-19T00:48:38+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 21,
         "reach": 1,
@@ -1157,21 +1520,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539803860324835328",
       "sent_at_utc": "2026-12-18T21:28:43Z",
       "sent_at_ast": "2026-12-19T00:28:43+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
-        "impressions": 20,
+        "impressions": 22,
         "reach": 1,
         "reactions": 0,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 5.0
+        "engagementRate": 4.5455
       },
-      "impressions": 20,
+      "impressions": 22,
       "reach": 1,
       "reactions": 0,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 5.0
+      "engagementRate": 4.5455
     },
     {
       "post_id": "6b265409b10173d214d2f0ba",
@@ -1190,21 +1553,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539800466956779520",
       "sent_at_utc": "2026-12-18T21:15:14Z",
       "sent_at_ast": "2026-12-19T00:15:14+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
-        "impressions": 26,
+        "impressions": 28,
         "reach": 3,
         "reactions": 1,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 7.6923
+        "engagementRate": 7.1429
       },
-      "impressions": 26,
+      "impressions": 28,
       "reach": 3,
       "reactions": 1,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 7.6923
+      "engagementRate": 7.1429
     },
     {
       "post_id": "6b265409b10173d214d2f0b9",
@@ -1223,7 +1586,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539739983377666048",
       "sent_at_utc": "2026-12-18T17:14:53Z",
       "sent_at_ast": "2026-12-18T20:14:53+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 20,
         "reach": 1,
@@ -1256,7 +1619,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539708643382882304",
       "sent_at_utc": "2026-12-18T15:10:21Z",
       "sent_at_ast": "2026-12-18T18:10:21+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 23,
         "reach": 2,
@@ -1289,7 +1652,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538293105779765248",
       "sent_at_utc": "2026-12-18T13:33:18Z",
       "sent_at_ast": "2026-12-18T16:33:18+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 34,
         "reach": 1,
@@ -1322,7 +1685,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539622026106343424",
       "sent_at_utc": "2026-12-18T09:26:10Z",
       "sent_at_ast": "2026-12-18T12:26:10+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 20,
         "reach": 1,
@@ -1355,7 +1718,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539618032311140353",
       "sent_at_utc": "2026-12-18T09:10:18Z",
       "sent_at_ast": "2026-12-18T12:10:18+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 20,
         "reach": 1,
@@ -1388,7 +1751,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539612744375746560",
       "sent_at_utc": "2026-12-18T08:49:17Z",
       "sent_at_ast": "2026-12-18T11:49:17+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 21,
         "reach": 3,
@@ -1421,21 +1784,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539610835027914754",
       "sent_at_utc": "2026-12-18T08:41:43Z",
       "sent_at_ast": "2026-12-18T11:41:43+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.857Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 264,
-        "reach": 105,
+        "impressions": 268,
+        "reach": 107,
         "reactions": 4,
         "comments": 0,
         "shares": 0,
-        "engagementRate": 1.52
+        "engagementRate": 1.49
       },
-      "impressions": 264,
-      "reach": 105,
+      "impressions": 268,
+      "reach": 107,
       "reactions": 4,
       "comments": 0,
       "shares": 0,
-      "engagementRate": 1.52
+      "engagementRate": 1.49
     },
     {
       "post_id": "6b250c7d572cc94fed2e7dcd",
@@ -1454,21 +1817,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537595829008891904",
       "sent_at_utc": "2026-12-18T07:30:24Z",
       "sent_at_ast": "2026-12-18T10:30:24+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.857Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 90,
+        "impressions": 92,
         "reach": 1,
         "reactions": 1,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 2.22
+        "engagementRate": 2.17
       },
-      "impressions": 90,
+      "impressions": 92,
       "reach": 1,
       "reactions": 1,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 2.22
+      "engagementRate": 2.17
     },
     {
       "post_id": "6b25027e52b13eaf0e2d3b3e",
@@ -1487,7 +1850,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538699247748214784",
       "sent_at_utc": "2026-12-18T06:00:24Z",
       "sent_at_ast": "2026-12-18T09:00:24+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 58,
         "reach": 31,
@@ -1520,21 +1883,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539562789749739520",
       "sent_at_utc": "2026-12-18T05:30:48Z",
       "sent_at_ast": "2026-12-18T08:30:48+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.857Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 115,
+        "impressions": 116,
         "reach": 12,
         "reactions": 1,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 1.74
+        "engagementRate": 1.72
       },
-      "impressions": 115,
+      "impressions": 116,
       "reach": 12,
       "reactions": 1,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 1.74
+      "engagementRate": 1.72
     },
     {
       "post_id": "6b25027e52b13eaf0e2d3b3b",
@@ -1553,7 +1916,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539557564552798208",
       "sent_at_utc": "2026-12-18T05:10:02Z",
       "sent_at_ast": "2026-12-18T08:10:02+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 14,
         "reach": 1,
@@ -1586,7 +1949,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539527389920358401",
       "sent_at_utc": "2026-12-18T03:10:08Z",
       "sent_at_ast": "2026-12-18T06:10:08+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 27,
         "reach": 13,
@@ -1619,7 +1982,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539497437049196544",
       "sent_at_utc": "2026-12-18T01:11:06Z",
       "sent_at_ast": "2026-12-18T04:11:06+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.106Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 19,
         "reach": 1,
@@ -1652,21 +2015,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539418473693593600",
       "sent_at_utc": "2026-12-18T00:00:02Z",
       "sent_at_ast": "2026-12-18T03:00:02+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 169,
-        "reach": 42,
+        "impressions": 172,
+        "reach": 44,
         "reactions": 1,
         "comments": 0,
         "shares": 0,
-        "engagementRate": 0.59
+        "engagementRate": 0.58
       },
-      "impressions": 169,
-      "reach": 42,
+      "impressions": 172,
+      "reach": 44,
       "reactions": 1,
       "comments": 0,
       "shares": 0,
-      "engagementRate": 0.59
+      "engagementRate": 0.58
     },
     {
       "post_id": "6b25027e52b13eaf0e2d3b48",
@@ -1685,7 +2048,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539466330685628417",
       "sent_at_utc": "2026-12-17T23:07:29Z",
       "sent_at_ast": "2026-12-18T02:07:29+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 18,
         "reach": 3,
@@ -1718,7 +2081,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539367454368628736",
       "sent_at_utc": "2026-12-17T16:34:36Z",
       "sent_at_ast": "2026-12-17T19:34:36+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 124,
         "reach": 80,
@@ -1751,7 +2114,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539365823950249984",
       "sent_at_utc": "2026-12-17T16:28:07Z",
       "sent_at_ast": "2026-12-17T19:28:07+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.106Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 13,
         "reach": 1,
@@ -1784,7 +2147,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539363684201148416",
       "sent_at_utc": "2026-12-17T16:19:37Z",
       "sent_at_ast": "2026-12-17T19:19:37+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 19,
         "reach": 3,
@@ -1817,7 +2180,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539362380527562752",
       "sent_at_utc": "2026-12-17T16:14:26Z",
       "sent_at_ast": "2026-12-17T19:14:26+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.106Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.369Z",
       "metrics": {
         "impressions": 30,
         "reach": 14,
@@ -1850,7 +2213,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539360557720637440",
       "sent_at_utc": "2026-12-17T16:07:11Z",
       "sent_at_ast": "2026-12-17T19:07:11+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 7,
         "reach": 4,
@@ -1883,7 +2246,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539358447272845312",
       "sent_at_utc": "2026-12-17T15:58:48Z",
       "sent_at_ast": "2026-12-17T18:58:48+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 15,
         "reach": 6,
@@ -1916,7 +2279,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539357097054990337",
       "sent_at_utc": "2026-12-17T15:53:26Z",
       "sent_at_ast": "2026-12-17T18:53:26+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 4,
         "reach": 1,
@@ -1949,7 +2312,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539355145609031680",
       "sent_at_utc": "2026-12-17T15:45:41Z",
       "sent_at_ast": "2026-12-17T18:45:41+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 5,
         "reach": 2,
@@ -1982,7 +2345,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538293013761110017",
       "sent_at_utc": "2026-12-17T13:31:03Z",
       "sent_at_ast": "2026-12-17T16:31:03+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.106Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.369Z",
       "metrics": {
         "impressions": 10,
         "reach": 2,
@@ -2048,21 +2411,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538178329388937216",
       "sent_at_utc": "2026-12-17T09:30:23Z",
       "sent_at_ast": "2026-12-17T12:30:23+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.533Z",
       "metrics": {
-        "impressions": 160,
-        "reach": 49,
+        "impressions": 166,
+        "reach": 51,
         "reactions": 1,
         "comments": 0,
         "shares": 0,
-        "engagementRate": 0.63
+        "engagementRate": 0.6
       },
-      "impressions": 160,
-      "reach": 49,
+      "impressions": 166,
+      "reach": 51,
       "reactions": 1,
       "comments": 0,
       "shares": 0,
-      "engagementRate": 0.63
+      "engagementRate": 0.6
     },
     {
       "post_id": "6b23b0f1aa20561b2f4fefdc",
@@ -2081,7 +2444,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538167331965923329",
       "sent_at_utc": "2026-12-17T08:30:27Z",
       "sent_at_ast": "2026-12-17T11:30:27+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.106Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.369Z",
       "metrics": {
         "impressions": 27,
         "reach": 11,
@@ -2114,21 +2477,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539200396607578112",
       "sent_at_utc": "2026-12-17T05:30:47Z",
       "sent_at_ast": "2026-12-17T08:30:47+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 247,
-        "reach": 95,
+        "impressions": 263,
+        "reach": 107,
         "reactions": 2,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 1.21
+        "engagementRate": 1.14
       },
-      "impressions": 247,
-      "reach": 95,
+      "impressions": 263,
+      "reach": 107,
       "reactions": 2,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 1.21
+      "engagementRate": 1.14
     },
     {
       "post_id": "6b23c8fc7af8b9681305739b",
@@ -2147,21 +2510,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538037344403099648",
       "sent_at_utc": "2026-12-17T00:00:01Z",
       "sent_at_ast": "2026-12-17T03:00:01+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 158,
-        "reach": 37,
+        "impressions": 160,
+        "reach": 38,
         "reactions": 2,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 1.9
+        "engagementRate": 1.88
       },
-      "impressions": 158,
-      "reach": 37,
+      "impressions": 160,
+      "reach": 38,
       "reactions": 2,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 1.9
+      "engagementRate": 1.88
     },
     {
       "post_id": "6b23c8fc7af8b9681305739d",
@@ -2180,21 +2543,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7539057282429612032",
       "sent_at_utc": "2026-12-16T20:02:05Z",
       "sent_at_ast": "2026-12-16T23:02:05+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 800,
-        "reach": 470,
+        "impressions": 828,
+        "reach": 490,
         "reactions": 20,
         "comments": 3,
         "shares": 0,
-        "engagementRate": 2.88
+        "engagementRate": 2.78
       },
-      "impressions": 800,
-      "reach": 470,
+      "impressions": 828,
+      "reach": 490,
       "reactions": 20,
       "comments": 3,
       "shares": 0,
-      "engagementRate": 2.88
+      "engagementRate": 2.78
     },
     {
       "post_id": "6b1ae984cec301559f5ffc4e",
@@ -2246,7 +2609,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538292914590736384",
       "sent_at_utc": "2026-12-16T13:33:50Z",
       "sent_at_ast": "2026-12-16T16:33:50+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 45,
         "reach": 12,
@@ -2279,7 +2642,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538928926430212111",
       "sent_at_utc": "2026-12-16T11:32:03Z",
       "sent_at_ast": "2026-12-16T14:32:03+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 39,
         "reach": 4,
@@ -2312,7 +2675,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538926985230573569",
       "sent_at_utc": "2026-12-16T11:24:20Z",
       "sent_at_ast": "2026-12-16T14:24:20+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 39,
         "reach": 4,
@@ -2345,21 +2708,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538922180999389184",
       "sent_at_utc": "2026-12-16T11:05:14Z",
       "sent_at_ast": "2026-12-16T14:05:14+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
-        "impressions": 58,
-        "reach": 23,
+        "impressions": 59,
+        "reach": 24,
         "reactions": 2,
         "comments": 3,
         "shares": 0,
-        "engagementRate": 12.069
+        "engagementRate": 11.8644
       },
-      "impressions": 58,
-      "reach": 23,
+      "impressions": 59,
+      "reach": 24,
       "reactions": 2,
       "comments": 3,
       "shares": 0,
-      "engagementRate": 12.069
+      "engagementRate": 11.8644
     },
     {
       "post_id": "6b22bf393fade5cb271ce3bb",
@@ -2411,21 +2774,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538166485060382720",
       "sent_at_utc": "2026-12-16T09:00:24Z",
       "sent_at_ast": "2026-12-16T12:00:24+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 300,
-        "reach": 120,
+        "impressions": 308,
+        "reach": 125,
         "reactions": 2,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 1.0
+        "engagementRate": 0.97
       },
-      "impressions": 300,
-      "reach": 120,
+      "impressions": 308,
+      "reach": 125,
       "reactions": 2,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 1.0
+      "engagementRate": 0.97
     },
     {
       "post_id": "6b1674d39fd0bff1fc84e546",
@@ -2444,7 +2807,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538868297484644352",
       "sent_at_utc": "2026-12-16T07:31:08Z",
       "sent_at_ast": "2026-12-16T10:31:08+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.370Z",
       "metrics": {
         "impressions": 47,
         "reach": 5,
@@ -2477,7 +2840,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538862150770094080",
       "sent_at_utc": "2026-12-16T07:30:01Z",
       "sent_at_ast": "2026-12-16T10:30:01+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 28,
         "reach": 8,
@@ -2510,21 +2873,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538838026064502784",
       "sent_at_utc": "2026-12-16T05:30:51Z",
       "sent_at_ast": "2026-12-16T08:30:51+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 128,
-        "reach": 37,
+        "impressions": 130,
+        "reach": 38,
         "reactions": 1,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 1.56
+        "engagementRate": 1.54
       },
-      "impressions": 128,
-      "reach": 37,
+      "impressions": 130,
+      "reach": 38,
       "reactions": 1,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 1.56
+      "engagementRate": 1.54
     },
     {
       "post_id": "6b22bf393fade5cb271ce3b9",
@@ -2543,21 +2906,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537948077278642176",
       "sent_at_utc": "2026-12-16T00:00:01Z",
       "sent_at_ast": "2026-12-16T03:00:01+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 190,
-        "reach": 77,
+        "impressions": 191,
+        "reach": 78,
         "reactions": 1,
         "comments": 0,
         "shares": 0,
-        "engagementRate": 0.53
+        "engagementRate": 0.52
       },
-      "impressions": 190,
-      "reach": 77,
+      "impressions": 191,
+      "reach": 78,
       "reactions": 1,
       "comments": 0,
       "shares": 0,
-      "engagementRate": 0.53
+      "engagementRate": 0.52
     },
     {
       "post_id": "6b1ae956cec301559f5ff161",
@@ -2609,21 +2972,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538124308225871872",
       "sent_at_utc": "2026-12-15T17:30:17Z",
       "sent_at_ast": "2026-12-15T20:30:17+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 229,
-        "reach": 94,
+        "impressions": 232,
+        "reach": 97,
         "reactions": 2,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 1.31
+        "engagementRate": 1.29
       },
-      "impressions": 229,
-      "reach": 94,
+      "impressions": 232,
+      "reach": 97,
       "reactions": 2,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 1.31
+      "engagementRate": 1.29
     },
     {
       "post_id": "6b225f65a2cef3fc076d571a",
@@ -2642,7 +3005,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538523039215280128",
       "sent_at_utc": "2026-12-15T15:30:28Z",
       "sent_at_ast": "2026-12-15T18:30:28+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 59,
         "reach": 3,
@@ -2675,7 +3038,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538292646356709376",
       "sent_at_utc": "2026-12-15T13:30:08Z",
       "sent_at_ast": "2026-12-15T16:30:08+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 56,
         "reach": 24,
@@ -2708,7 +3071,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538566531329351681",
       "sent_at_utc": "2026-12-15T11:32:01Z",
       "sent_at_ast": "2026-12-15T14:32:01+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 18,
         "reach": 5,
@@ -2774,7 +3137,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538505941697224704",
       "sent_at_utc": "2026-12-15T07:31:16Z",
       "sent_at_ast": "2026-12-15T10:31:16+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.107Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 69,
         "reach": 23,
@@ -2807,21 +3170,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538475632830148609",
       "sent_at_utc": "2026-12-15T05:30:50Z",
       "sent_at_ast": "2026-12-15T08:30:50+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 169,
-        "reach": 36,
+        "impressions": 170,
+        "reach": 37,
         "reactions": 4,
         "comments": 2,
         "shares": 0,
-        "engagementRate": 3.55
+        "engagementRate": 3.53
       },
-      "impressions": 169,
-      "reach": 36,
+      "impressions": 170,
+      "reach": 37,
       "reactions": 4,
       "comments": 2,
       "shares": 0,
-      "engagementRate": 3.55
+      "engagementRate": 3.53
     },
     {
       "post_id": "6b216d80aa5e80f5db0b9898",
@@ -2840,21 +3203,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537818223220756481",
       "sent_at_utc": "2026-12-15T00:00:03Z",
       "sent_at_ast": "2026-12-15T03:00:03+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 304,
-        "reach": 162,
+        "impressions": 306,
+        "reach": 164,
         "reactions": 3,
         "comments": 2,
         "shares": 0,
-        "engagementRate": 1.64
+        "engagementRate": 1.63
       },
-      "impressions": 304,
-      "reach": 162,
+      "impressions": 306,
+      "reach": 164,
       "reactions": 3,
       "comments": 2,
       "shares": 0,
-      "engagementRate": 1.64
+      "engagementRate": 1.63
     },
     {
       "post_id": "6b17d663bd0c3ba47c0f11b6",
@@ -2873,7 +3236,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538325072596467713",
       "sent_at_utc": "2026-12-14T19:32:33Z",
       "sent_at_ast": "2026-12-14T22:32:33+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 40,
         "reach": 3,
@@ -2939,21 +3302,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537968150844329984",
       "sent_at_utc": "2026-12-14T17:30:04Z",
       "sent_at_ast": "2026-12-14T20:30:04+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 375,
-        "reach": 174,
+        "impressions": 378,
+        "reach": 177,
         "reactions": 2,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 0.8
+        "engagementRate": 0.79
       },
-      "impressions": 375,
-      "reach": 174,
+      "impressions": 378,
+      "reach": 177,
       "reactions": 2,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 0.8
+      "engagementRate": 0.79
     },
     {
       "post_id": "6b17d6624f35e057210bc2eb",
@@ -2972,7 +3335,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538264686820073472",
       "sent_at_utc": "2026-12-14T15:32:36Z",
       "sent_at_ast": "2026-12-14T18:32:36+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 39,
         "reach": 3,
@@ -3005,7 +3368,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538252079501402112",
       "sent_at_utc": "2026-12-14T14:42:30Z",
       "sent_at_ast": "2026-12-14T17:42:30+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 47,
         "reach": 4,
@@ -3104,7 +3467,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7538168528034660353",
       "sent_at_utc": "2026-12-14T09:10:29Z",
       "sent_at_ast": "2026-12-14T12:10:29+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 60,
         "reach": 5,
@@ -3137,7 +3500,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7538113267156664320",
       "sent_at_utc": "2026-12-14T05:30:55Z",
       "sent_at_ast": "2026-12-14T08:30:55+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
         "impressions": 252,
         "reach": 74,
@@ -3170,17 +3533,17 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537815182111100928",
       "sent_at_utc": "2026-12-14T00:00:01Z",
       "sent_at_ast": "2026-12-14T03:00:01+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 324,
-        "reach": 142,
+        "impressions": 325,
+        "reach": 143,
         "reactions": 3,
         "comments": 1,
         "shares": 0,
         "engagementRate": 1.23
       },
-      "impressions": 324,
-      "reach": 142,
+      "impressions": 325,
+      "reach": 143,
       "reactions": 3,
       "comments": 1,
       "shares": 0,
@@ -3203,7 +3566,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537986998863740928",
       "sent_at_utc": "2026-12-13T21:09:09Z",
       "sent_at_ast": "2026-12-14T00:09:09+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 81,
         "reach": 4,
@@ -3236,21 +3599,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537965345463136256",
       "sent_at_utc": "2026-12-13T19:43:07Z",
       "sent_at_ast": "2026-12-13T22:43:07+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 2078,
-        "reach": 1289,
+        "impressions": 2099,
+        "reach": 1301,
         "reactions": 41,
         "comments": 6,
         "shares": 0,
-        "engagementRate": 2.26
+        "engagementRate": 2.24
       },
-      "impressions": 2078,
-      "reach": 1289,
+      "impressions": 2099,
+      "reach": 1301,
       "reactions": 41,
       "comments": 6,
       "shares": 0,
-      "engagementRate": 2.26
+      "engagementRate": 2.24
     },
     {
       "post_id": "6b1ae944357d552c98db9f8c",
@@ -3302,7 +3665,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537888712362491904",
       "sent_at_utc": "2026-12-13T14:38:36Z",
       "sent_at_ast": "2026-12-13T17:38:36+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 72,
         "reach": 18,
@@ -3335,7 +3698,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537871854103891968",
       "sent_at_utc": "2026-12-13T13:31:37Z",
       "sent_at_ast": "2026-12-13T16:31:37+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
         "impressions": 148,
         "reach": 32,
@@ -3368,7 +3731,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537776625543999488",
       "sent_at_utc": "2026-12-13T10:00:05Z",
       "sent_at_ast": "2026-12-13T13:00:05+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 53,
         "reach": 6,
@@ -3401,7 +3764,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537561169419763712",
       "sent_at_utc": "2026-12-13T08:04:28Z",
       "sent_at_ast": "2026-12-13T11:04:28+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 51,
         "reach": 5,
@@ -3434,21 +3797,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537750769794478080",
       "sent_at_utc": "2026-12-13T05:30:28Z",
       "sent_at_ast": "2026-12-13T08:30:28+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 275,
-        "reach": 85,
+        "impressions": 278,
+        "reach": 86,
         "reactions": 3,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 1.45
+        "engagementRate": 1.44
       },
-      "impressions": 275,
-      "reach": 85,
+      "impressions": 278,
+      "reach": 86,
       "reactions": 3,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 1.45
+      "engagementRate": 1.44
     },
     {
       "post_id": "6b1ae93bcec301559f5fec0f",
@@ -3467,7 +3830,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537569897241890817",
       "sent_at_utc": "2026-12-12T17:31:46Z",
       "sent_at_ast": "2026-12-12T20:31:46+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.858Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
         "impressions": 412,
         "reach": 196,
@@ -3500,7 +3863,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537532601629229056",
       "sent_at_utc": "2026-12-12T15:03:33Z",
       "sent_at_ast": "2026-12-12T18:03:33+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 79,
         "reach": 6,
@@ -3533,21 +3896,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537509412593106944",
       "sent_at_utc": "2026-12-12T13:31:25Z",
       "sent_at_ast": "2026-12-12T16:31:25+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 174,
-        "reach": 43,
+        "impressions": 175,
+        "reach": 44,
         "reactions": 1,
         "comments": 3,
         "shares": 0,
-        "engagementRate": 2.3
+        "engagementRate": 2.29
       },
-      "impressions": 174,
-      "reach": 43,
+      "impressions": 175,
+      "reach": 44,
       "reactions": 1,
       "comments": 3,
       "shares": 0,
-      "engagementRate": 2.3
+      "engagementRate": 2.29
     },
     {
       "post_id": "6b198ae50db49ed3d3fe88c1",
@@ -3566,7 +3929,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537456815769366528",
       "sent_at_utc": "2026-12-12T10:02:24Z",
       "sent_at_ast": "2026-12-12T13:02:24+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 86,
         "reach": 8,
@@ -3599,7 +3962,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537418674199203841",
       "sent_at_utc": "2026-12-12T07:30:51Z",
       "sent_at_ast": "2026-12-12T10:30:51+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 68,
         "reach": 10,
@@ -3632,7 +3995,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537388436626919424",
       "sent_at_utc": "2026-12-12T05:30:42Z",
       "sent_at_ast": "2026-12-12T08:30:42+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
         "impressions": 185,
         "reach": 37,
@@ -3665,7 +4028,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537365977202593792",
       "sent_at_utc": "2026-12-12T04:01:27Z",
       "sent_at_ast": "2026-12-12T07:01:27+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 43,
         "reach": 3,
@@ -3698,7 +4061,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537324219643166720",
       "sent_at_utc": "2026-12-12T01:15:31Z",
       "sent_at_ast": "2026-12-12T04:15:31+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 35,
         "reach": 3,
@@ -3731,7 +4094,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537282839663542272",
       "sent_at_utc": "2026-12-11T22:31:05Z",
       "sent_at_ast": "2026-12-12T01:31:05+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 32,
         "reach": 3,
@@ -3764,7 +4127,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537237794595733504",
       "sent_at_utc": "2026-12-11T19:32:06Z",
       "sent_at_ast": "2026-12-11T22:32:06+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 33,
         "reach": 3,
@@ -3797,7 +4160,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537207545887911936",
       "sent_at_utc": "2026-12-11T17:31:54Z",
       "sent_at_ast": "2026-12-11T20:31:54+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
         "impressions": 256,
         "reach": 89,
@@ -3830,7 +4193,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537177332273418241",
       "sent_at_utc": "2026-12-11T15:31:50Z",
       "sent_at_ast": "2026-12-11T18:31:50+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 25,
         "reach": 2,
@@ -3896,7 +4259,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537116814326083586",
       "sent_at_utc": "2026-12-11T11:31:22Z",
       "sent_at_ast": "2026-12-11T14:31:22+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 19,
         "reach": 2,
@@ -3929,21 +4292,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537086748783210499",
       "sent_at_utc": "2026-12-11T09:31:53Z",
       "sent_at_ast": "2026-12-11T12:31:53+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.534Z",
       "metrics": {
-        "impressions": 316,
-        "reach": 135,
+        "impressions": 323,
+        "reach": 141,
         "reactions": 1,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 0.63
+        "engagementRate": 0.62
       },
-      "impressions": 316,
-      "reach": 135,
+      "impressions": 323,
+      "reach": 141,
       "reactions": 1,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 0.63
+      "engagementRate": 0.62
     },
     {
       "post_id": "6b1b14cf699ba699247cf70f",
@@ -3962,7 +4325,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537056231811616768",
       "sent_at_utc": "2026-12-11T07:30:38Z",
       "sent_at_ast": "2026-12-11T10:30:38+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 34,
         "reach": 6,
@@ -3995,7 +4358,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7537026083863375872",
       "sent_at_utc": "2026-12-11T05:30:50Z",
       "sent_at_ast": "2026-12-11T08:30:50+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
         "impressions": 178,
         "reach": 55,
@@ -4028,21 +4391,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7537018593578778624",
       "sent_at_utc": "2026-12-11T05:01:04Z",
       "sent_at_ast": "2026-12-11T08:01:04+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
-        "impressions": 146,
-        "reach": 41,
+        "impressions": 147,
+        "reach": 42,
         "reactions": 4,
         "comments": 2,
         "shares": 0,
-        "engagementRate": 4.11
+        "engagementRate": 4.08
       },
-      "impressions": 146,
-      "reach": 41,
+      "impressions": 147,
+      "reach": 42,
       "reactions": 4,
       "comments": 2,
       "shares": 0,
-      "engagementRate": 4.11
+      "engagementRate": 4.08
     },
     {
       "post_id": "6b1b226257318229817e7fa0",
@@ -4061,7 +4424,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536997035074523136",
       "sent_at_utc": "2026-12-11T03:35:24Z",
       "sent_at_ast": "2026-12-11T06:35:24+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 31,
         "reach": 4,
@@ -4094,7 +4457,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536958156648730626",
       "sent_at_utc": "2026-12-11T01:00:55Z",
       "sent_at_ast": "2026-12-11T04:00:55+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 31,
         "reach": 1,
@@ -4127,21 +4490,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536935392906989568",
       "sent_at_utc": "2026-12-10T23:30:27Z",
       "sent_at_ast": "2026-12-11T02:30:27+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
-        "impressions": 215,
-        "reach": 105,
+        "impressions": 217,
+        "reach": 107,
         "reactions": 1,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 0.93
+        "engagementRate": 0.92
       },
-      "impressions": 215,
-      "reach": 105,
+      "impressions": 217,
+      "reach": 107,
       "reactions": 1,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 0.93
+      "engagementRate": 0.92
     },
     {
       "post_id": "6b1b01daaffe20aa213c040e",
@@ -4160,7 +4523,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536879410440761344",
       "sent_at_utc": "2026-12-10T19:48:00Z",
       "sent_at_ast": "2026-12-10T22:48:00+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 28,
         "reach": 2,
@@ -4193,7 +4556,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536878140992978945",
       "sent_at_utc": "2026-12-10T19:42:58Z",
       "sent_at_ast": "2026-12-10T22:42:58+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 38,
         "reach": 5,
@@ -4226,21 +4589,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536846048800165889",
       "sent_at_utc": "2026-12-10T17:35:26Z",
       "sent_at_ast": "2026-12-10T20:35:26+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
-        "impressions": 147,
-        "reach": 52,
+        "impressions": 149,
+        "reach": 53,
         "reactions": 1,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 1.36
+        "engagementRate": 1.34
       },
-      "impressions": 147,
-      "reach": 52,
+      "impressions": 149,
+      "reach": 53,
       "reactions": 1,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 1.36
+      "engagementRate": 1.34
     },
     {
       "post_id": "6b1ade8210c53f55dea5e686",
@@ -4292,7 +4655,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536814826233348096",
       "sent_at_utc": "2026-12-10T15:31:22Z",
       "sent_at_ast": "2026-12-10T18:31:22+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 39,
         "reach": 3,
@@ -4358,7 +4721,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536754265675956225",
       "sent_at_utc": "2026-12-10T11:30:43Z",
       "sent_at_ast": "2026-12-10T14:30:43+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 32,
         "reach": 2,
@@ -4391,21 +4754,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536724128930779137",
       "sent_at_utc": "2026-12-10T09:30:58Z",
       "sent_at_ast": "2026-12-10T12:30:58+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
-        "impressions": 157,
-        "reach": 29,
+        "impressions": 158,
+        "reach": 30,
         "reactions": 2,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 1.91
+        "engagementRate": 1.9
       },
-      "impressions": 157,
-      "reach": 29,
+      "impressions": 158,
+      "reach": 30,
       "reactions": 2,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 1.91
+      "engagementRate": 1.9
     },
     {
       "post_id": "6b19b6670fc1e806a4768765",
@@ -4424,7 +4787,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536693832256540672",
       "sent_at_utc": "2026-12-10T07:30:35Z",
       "sent_at_ast": "2026-12-10T10:30:35+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 28,
         "reach": 3,
@@ -4457,7 +4820,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536663671700373504",
       "sent_at_utc": "2026-12-10T05:30:44Z",
       "sent_at_ast": "2026-12-10T08:30:44+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
         "impressions": 243,
         "reach": 68,
@@ -4490,7 +4853,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536648341674217472",
       "sent_at_utc": "2026-12-10T04:29:49Z",
       "sent_at_ast": "2026-12-10T07:29:49+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 40,
         "reach": 3,
@@ -4523,7 +4886,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536641083695476736",
       "sent_at_utc": "2026-12-10T04:00:59Z",
       "sent_at_ast": "2026-12-10T07:00:59+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 29,
         "reach": 5,
@@ -4556,7 +4919,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536622262792241152",
       "sent_at_utc": "2026-12-10T02:46:11Z",
       "sent_at_ast": "2026-12-10T05:46:11+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 29,
         "reach": 2,
@@ -4589,7 +4952,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536597067574722561",
       "sent_at_utc": "2026-12-10T01:06:04Z",
       "sent_at_ast": "2026-12-10T04:06:04+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 35,
         "reach": 2,
@@ -4622,7 +4985,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536527968131629057",
       "sent_at_utc": "2026-12-09T20:31:30Z",
       "sent_at_ast": "2026-12-09T23:31:30+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 18,
         "reach": 1,
@@ -4655,7 +5018,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536482913169862659",
       "sent_at_utc": "2026-12-09T17:32:28Z",
       "sent_at_ast": "2026-12-09T20:32:28+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
         "impressions": 240,
         "reach": 77,
@@ -4688,7 +5051,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536456065958408193",
       "sent_at_utc": "2026-12-09T15:45:47Z",
       "sent_at_ast": "2026-12-09T18:45:47+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 32,
         "reach": 5,
@@ -4721,7 +5084,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536437509031915520",
       "sent_at_utc": "2026-12-09T14:32:03Z",
       "sent_at_ast": "2026-12-09T17:32:03+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 26,
         "reach": 7,
@@ -4754,21 +5117,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536422204960542720",
       "sent_at_utc": "2026-12-09T13:31:14Z",
       "sent_at_ast": "2026-12-09T16:31:14+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
-        "impressions": 217,
-        "reach": 116,
+        "impressions": 220,
+        "reach": 118,
         "reactions": 3,
         "comments": 1,
         "shares": 0,
-        "engagementRate": 1.84
+        "engagementRate": 1.82
       },
-      "impressions": 217,
-      "reach": 116,
+      "impressions": 220,
+      "reach": 118,
       "reactions": 3,
       "comments": 1,
       "shares": 0,
-      "engagementRate": 1.84
+      "engagementRate": 1.82
     },
     {
       "post_id": "6b19316ad0d70e13138dc2c2",
@@ -4787,7 +5150,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536380724007006208",
       "sent_at_utc": "2026-12-09T10:46:24Z",
       "sent_at_ast": "2026-12-09T13:46:24+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 41,
         "reach": 12,
@@ -4820,7 +5183,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536365388385648640",
       "sent_at_utc": "2026-12-09T09:45:28Z",
       "sent_at_ast": "2026-12-09T12:45:28+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 18,
         "reach": 2,
@@ -4853,21 +5216,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536361708446068737",
       "sent_at_utc": "2026-12-09T09:30:51Z",
       "sent_at_ast": "2026-12-09T12:30:51+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
-        "impressions": 118,
-        "reach": 35,
+        "impressions": 119,
+        "reach": 36,
         "reactions": 2,
         "comments": 3,
         "shares": 0,
-        "engagementRate": 4.24
+        "engagementRate": 4.2
       },
-      "impressions": 118,
-      "reach": 35,
+      "impressions": 119,
+      "reach": 36,
       "reactions": 2,
       "comments": 3,
       "shares": 0,
-      "engagementRate": 4.24
+      "engagementRate": 4.2
     },
     {
       "post_id": "6b15bb290b3f568c37d66c19",
@@ -4886,7 +5249,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536316378572771328",
       "sent_at_utc": "2026-12-09T06:30:43Z",
       "sent_at_ast": "2026-12-09T09:30:43+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 33,
         "reach": 5,
@@ -4919,21 +5282,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536301222719426560",
       "sent_at_utc": "2026-12-09T05:30:29Z",
       "sent_at_ast": "2026-12-09T08:30:29+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
-        "impressions": 75,
-        "reach": 26,
+        "impressions": 76,
+        "reach": 27,
         "reactions": 1,
         "comments": 0,
         "shares": 0,
-        "engagementRate": 1.33
+        "engagementRate": 1.32
       },
-      "impressions": 75,
-      "reach": 26,
+      "impressions": 76,
+      "reach": 27,
       "reactions": 1,
       "comments": 0,
       "shares": 0,
-      "engagementRate": 1.33
+      "engagementRate": 1.32
     },
     {
       "post_id": "6b15bb271c3199c0f2c894b0",
@@ -4952,7 +5315,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536165515514540032",
       "sent_at_utc": "2026-12-08T20:31:15Z",
       "sent_at_ast": "2026-12-08T23:31:15+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 34,
         "reach": 5,
@@ -4985,7 +5348,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536120278788046848",
       "sent_at_utc": "2026-12-08T17:31:29Z",
       "sent_at_ast": "2026-12-08T20:31:29+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
         "impressions": 323,
         "reach": 135,
@@ -5018,7 +5381,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536083266819301376",
       "sent_at_utc": "2026-12-08T15:04:25Z",
       "sent_at_ast": "2026-12-08T18:04:25+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 26,
         "reach": 4,
@@ -5051,7 +5414,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536074975263387648",
       "sent_at_utc": "2026-12-08T14:31:28Z",
       "sent_at_ast": "2026-12-08T17:31:28+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.109Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.372Z",
       "metrics": {
         "impressions": 26,
         "reach": 5,
@@ -5084,7 +5447,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536059802603671554",
       "sent_at_utc": "2026-12-08T13:31:11Z",
       "sent_at_ast": "2026-12-08T16:31:11+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
         "impressions": 58,
         "reach": 1,
@@ -5117,7 +5480,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7536041722200481793",
       "sent_at_utc": "2026-12-08T12:19:19Z",
       "sent_at_ast": "2026-12-08T15:19:19+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 35,
         "reach": 10,
@@ -5150,7 +5513,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535999303824146432",
       "sent_at_utc": "2026-12-08T09:30:46Z",
       "sent_at_ast": "2026-12-08T12:30:46+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.859Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
         "impressions": 193,
         "reach": 74,
@@ -5216,7 +5579,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7535969141975908353",
       "sent_at_utc": "2026-12-08T07:30:55Z",
       "sent_at_ast": "2026-12-08T10:30:55+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 32,
         "reach": 5,
@@ -5249,7 +5612,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7535965827871707136",
       "sent_at_utc": "2026-12-08T07:17:45Z",
       "sent_at_ast": "2026-12-08T10:17:45+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 27,
         "reach": 5,
@@ -5282,7 +5645,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7535964507165093888",
       "sent_at_utc": "2026-12-08T07:12:30Z",
       "sent_at_ast": "2026-12-08T10:12:30+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 30,
         "reach": 12,
@@ -5315,7 +5678,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535011678275530753",
       "sent_at_utc": "2026-12-08T05:30:49Z",
       "sent_at_ast": "2026-12-08T08:30:49+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
         "impressions": 87,
         "reach": 21,
@@ -5348,7 +5711,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7535796317130903552",
       "sent_at_utc": "2026-12-07T20:04:10Z",
       "sent_at_ast": "2026-12-07T23:04:10+03:00",
-      "metrics_updated_at": "2026-12-22T00:11:27.108Z",
+      "metrics_updated_at": "2026-12-22T23:49:40.371Z",
       "metrics": {
         "impressions": 21,
         "reach": 2,
@@ -5513,21 +5876,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535734987082575872",
       "sent_at_utc": "2026-12-07T16:00:28Z",
       "sent_at_ast": "2026-12-07T19:00:28+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
-        "impressions": 357,
+        "impressions": 359,
         "reach": 147,
         "reactions": 3,
         "comments": 2,
         "shares": 0,
-        "engagementRate": 1.4
+        "engagementRate": 1.39
       },
-      "impressions": 357,
+      "impressions": 359,
       "reach": 147,
       "reactions": 3,
       "comments": 2,
       "shares": 0,
-      "engagementRate": 1.4
+      "engagementRate": 1.39
     },
     {
       "post_id": "6b15b34653f3e69d92e249b9",
@@ -5579,7 +5942,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534992770508423169",
       "sent_at_utc": "2026-12-07T13:31:06Z",
       "sent_at_ast": "2026-12-07T16:31:06+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
         "impressions": 145,
         "reach": 46,
@@ -5711,7 +6074,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7535667097339883520",
       "sent_at_utc": "2026-12-07T11:30:42Z",
       "sent_at_ast": "2026-12-07T14:30:42+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
         "impressions": 296,
         "reach": 171,
@@ -5744,16 +6107,16 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7535268443365924864",
       "sent_at_utc": "2026-12-07T11:30:39Z",
       "sent_at_ast": "2026-12-07T14:30:39+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
-        "impressions": 117,
+        "impressions": 118,
         "reach": 48,
         "reactions": 1,
         "comments": 0,
         "shares": 0,
         "engagementRate": 0.85
       },
-      "impressions": 117,
+      "impressions": 118,
       "reach": 48,
       "reactions": 1,
       "comments": 0,
@@ -6074,7 +6437,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534991642299162624",
       "sent_at_utc": "2026-12-07T05:30:01Z",
       "sent_at_ast": "2026-12-07T08:30:01+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
         "impressions": 113,
         "reach": 48,
@@ -6140,7 +6503,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7535569109338521600",
       "sent_at_utc": "2026-12-07T05:01:20Z",
       "sent_at_ast": "2026-12-07T08:01:20+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.535Z",
       "metrics": {
         "impressions": 82,
         "reach": 38,
@@ -6371,7 +6734,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534980924686594049",
       "sent_at_utc": "2026-12-06T16:00:08Z",
       "sent_at_ast": "2026-12-06T19:00:08+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.536Z",
       "metrics": {
         "impressions": 128,
         "reach": 51,
@@ -6404,7 +6767,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534985164213387264",
       "sent_at_utc": "2026-12-06T13:30:02Z",
       "sent_at_ast": "2026-12-06T16:30:02+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.536Z",
       "metrics": {
         "impressions": 75,
         "reach": 25,
@@ -6536,7 +6899,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534988530012348416",
       "sent_at_utc": "2026-12-06T09:30:06Z",
       "sent_at_ast": "2026-12-06T12:30:06+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.536Z",
       "metrics": {
         "impressions": 76,
         "reach": 31,
@@ -6602,7 +6965,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534987846462504961",
       "sent_at_utc": "2026-12-06T05:30:03Z",
       "sent_at_ast": "2026-12-06T08:30:03+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.536Z",
       "metrics": {
         "impressions": 128,
         "reach": 66,
@@ -6635,7 +6998,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7535206681559986176",
       "sent_at_utc": "2026-12-06T05:01:11Z",
       "sent_at_ast": "2026-12-06T08:01:11+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.536Z",
       "metrics": {
         "impressions": 76,
         "reach": 46,
@@ -6668,7 +7031,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533509264297062402",
       "sent_at_utc": "2026-12-05T16:00:09Z",
       "sent_at_ast": "2026-12-05T19:00:09+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.536Z",
       "metrics": {
         "impressions": 551,
         "reach": 344,
@@ -6767,7 +7130,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7533862945915723777",
       "sent_at_utc": "2026-12-05T05:31:50Z",
       "sent_at_ast": "2026-12-05T08:31:50+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.536Z",
       "metrics": {
         "impressions": 84,
         "reach": 24,
@@ -6800,7 +7163,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7534844323104755712",
       "sent_at_utc": "2026-12-05T05:01:18Z",
       "sent_at_ast": "2026-12-05T08:01:18+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.536Z",
       "metrics": {
         "impressions": 80,
         "reach": 31,
@@ -6866,7 +7229,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533485957363429377",
       "sent_at_utc": "2026-12-04T16:00:14Z",
       "sent_at_ast": "2026-12-04T19:00:14+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.536Z",
       "metrics": {
         "impressions": 520,
         "reach": 281,
@@ -6899,7 +7262,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533618120750473216",
       "sent_at_utc": "2026-12-04T09:30:02Z",
       "sent_at_ast": "2026-12-04T12:30:02+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.536Z",
       "metrics": {
         "impressions": 266,
         "reach": 166,
@@ -6932,7 +7295,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7533457795296276481",
       "sent_at_utc": "2026-12-04T05:32:06Z",
       "sent_at_ast": "2026-12-04T08:32:06+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.860Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.536Z",
       "metrics": {
         "impressions": 102,
         "reach": 57,
@@ -6965,7 +7328,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533251435132719104",
       "sent_at_utc": "2026-12-03T16:00:09Z",
       "sent_at_ast": "2026-12-03T19:00:09+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.536Z",
       "metrics": {
         "impressions": 230,
         "reach": 137,
@@ -6998,7 +7361,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7534224690664325120",
       "sent_at_utc": "2026-12-03T13:31:32Z",
       "sent_at_ast": "2026-12-03T16:31:32+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.536Z",
       "metrics": {
         "impressions": 382,
         "reach": 221,
@@ -7031,21 +7394,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533411775128670208",
       "sent_at_utc": "2026-12-03T09:30:09Z",
       "sent_at_ast": "2026-12-03T12:30:09+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.537Z",
       "metrics": {
-        "impressions": 294,
-        "reach": 167,
+        "impressions": 301,
+        "reach": 170,
         "reactions": 2,
         "comments": 5,
         "shares": 0,
-        "engagementRate": 2.38
+        "engagementRate": 2.33
       },
-      "impressions": 294,
-      "reach": 167,
+      "impressions": 301,
+      "reach": 170,
       "reactions": 2,
       "comments": 5,
       "shares": 0,
-      "engagementRate": 2.38
+      "engagementRate": 2.33
     },
     {
       "post_id": "6b113b4946d4da6568feb8e8",
@@ -7130,7 +7493,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7533409069827760128",
       "sent_at_utc": "2026-12-03T05:30:05Z",
       "sent_at_ast": "2026-12-03T08:30:05+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.537Z",
       "metrics": {
         "impressions": 93,
         "reach": 34,
@@ -7163,7 +7526,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533178601626693632",
       "sent_at_utc": "2026-12-02T16:02:44Z",
       "sent_at_ast": "2026-12-02T19:02:44+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.537Z",
       "metrics": {
         "impressions": 139,
         "reach": 61,
@@ -7229,7 +7592,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7532930626316857344",
       "sent_at_utc": "2026-12-02T13:30:25Z",
       "sent_at_ast": "2026-12-02T16:30:25+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.537Z",
       "metrics": {
         "impressions": 60,
         "reach": 25,
@@ -7295,21 +7658,21 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533539388958527488",
       "sent_at_utc": "2026-12-02T09:31:57Z",
       "sent_at_ast": "2026-12-02T12:31:57+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.537Z",
       "metrics": {
-        "impressions": 314,
-        "reach": 221,
+        "impressions": 315,
+        "reach": 222,
         "reactions": 5,
         "comments": 2,
         "shares": 0,
-        "engagementRate": 2.23
+        "engagementRate": 2.22
       },
-      "impressions": 314,
-      "reach": 221,
+      "impressions": 315,
+      "reach": 222,
       "reactions": 5,
       "comments": 2,
       "shares": 0,
-      "engagementRate": 2.23
+      "engagementRate": 2.22
     },
     {
       "post_id": "6b0fe9bdb53eb056012375bc",
@@ -7394,7 +7757,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7533402886353920000",
       "sent_at_utc": "2026-12-02T05:43:49Z",
       "sent_at_ast": "2026-12-02T08:43:49+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.537Z",
       "metrics": {
         "impressions": 100,
         "reach": 30,
@@ -7460,7 +7823,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533134917749305344",
       "sent_at_utc": "2026-12-01T16:01:36Z",
       "sent_at_ast": "2026-12-01T19:01:36+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.537Z",
       "metrics": {
         "impressions": 141,
         "reach": 51,
@@ -7493,7 +7856,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7532946007047983104",
       "sent_at_utc": "2026-12-01T13:30:22Z",
       "sent_at_ast": "2026-12-01T16:30:22+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.537Z",
       "metrics": {
         "impressions": 115,
         "reach": 53,
@@ -7559,7 +7922,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7532929445574238208",
       "sent_at_utc": "2026-12-01T09:30:15Z",
       "sent_at_ast": "2026-12-01T12:30:15+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.537Z",
       "metrics": {
         "impressions": 57,
         "reach": 33,
@@ -7625,7 +7988,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7533390332277919744",
       "sent_at_utc": "2026-12-01T05:33:22Z",
       "sent_at_ast": "2026-12-01T08:33:22+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.537Z",
       "metrics": {
         "impressions": 318,
         "reach": 189,
@@ -7691,7 +8054,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532775322950328320",
       "sent_at_utc": "2026-11-30T16:00:05Z",
       "sent_at_ast": "2026-11-30T19:00:05+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.537Z",
       "metrics": {
         "impressions": 259,
         "reach": 119,
@@ -7757,7 +8120,7 @@
       "external_link": "https://www.linkedin.com/feed/update/urn:li:share:7532928150801010688",
       "sent_at_utc": "2026-11-30T13:30:16Z",
       "sent_at_ast": "2026-11-30T16:30:16+03:00",
-      "metrics_updated_at": "2026-12-21T21:44:38.861Z",
+      "metrics_updated_at": "2026-12-22T21:07:18.537Z",
       "metrics": {
         "impressions": 68,
         "reach": 26,
@@ -11754,6 +12117,34 @@
         "reach": 11760,
         "reactions": 438,
         "comments": 238,
+        "shares": 1,
+        "engagementRate": 2.91
+      }
+    },
+    {
+      "captured_utc": "2026-12-23T08:57:24Z",
+      "captured_ast": "2026-12-23T11:57:24+03:00",
+      "mode": "live",
+      "post_count": 360,
+      "harvested_count": 200,
+      "personal_impressions": 19706,
+      "company_impressions": 3422,
+      "total_impressions": 23128,
+      "combined_7d": {
+        "postCount": 74,
+        "impressions": 6768,
+        "reach": 2348,
+        "reactions": 95,
+        "comments": 83,
+        "shares": 0,
+        "engagementRate": 3.12
+      },
+      "combined_30d": {
+        "postCount": 258,
+        "impressions": 28298,
+        "reach": 12125,
+        "reactions": 448,
+        "comments": 247,
         "shares": 1,
         "engagementRate": 2.91
       }
