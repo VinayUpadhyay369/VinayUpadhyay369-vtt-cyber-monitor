@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-23T02:34:48Z",
-  "generated_ast": "2026-12-23T05:34:48+03:00",
+  "generated_utc": "2026-12-23T11:39:02Z",
+  "generated_ast": "2026-12-23T14:39:02+03:00",
   "window_min": 120.0,
   "sla_minutes": 45,
   "active_post_count": 0,
@@ -9,28 +9,28 @@
     {
       "direction": "personal_to_company",
       "source": "latest_sent_fallback",
-      "source_post_id": "6b1ab47dad261314e4860a36",
+      "source_post_id": "6b2ba43a76e6ba26a89592c8",
       "source_channel": "personal",
       "target_channel": "company",
       "target_channel_id": "6adddd022f1f5ed648c718d5",
       "pillar": "personal_leadership",
-      "headline": "🎬 60 seconds: Transit Gateway, Direct Connect and ExpressRoute, how clouds and datacentres really connect.",
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541012345884532736",
+      "headline": "𝐖𝐨𝐮𝐥𝐝 𝐲𝐨𝐮 𝐬𝐩𝐞𝐧𝐝 𝐐𝐀𝐑 20 𝐦𝐢𝐥𝐥𝐢𝐨𝐧 𝐫𝐞𝐩𝐥𝐚𝐜𝐢𝐧𝐠 𝐚 𝐧𝐞𝐭𝐰𝐨𝐫𝐤 𝐭𝐡𝐚𝐭 𝐬𝐭𝐢𝐥𝐥 𝐰𝐨𝐫𝐤𝐬?",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539743238442786816",
       "suggested_angle": "Company Page institutional amplification: comment as Vinay's Take on Tech within 30 minutes and share key enterprise takeaway.",
-      "commentary_draft": "Executive highlight from Vinay Upadhyay on 🎬 60 seconds: Transit Gateway, Direct Connect and ExpressRoute, how clouds...: enterprise teams that pair clear governance with measurable telemetry turn complex architecture into predictable outcomes. Read the full breakdown and join the practitioner discussion."
+      "commentary_draft": "Executive highlight from Vinay Upadhyay on 𝐖𝐨𝐮𝐥𝐝 𝐲𝐨𝐮 𝐬𝐩𝐞𝐧𝐝 𝐐𝐀𝐑 20 𝐦𝐢𝐥𝐥𝐢𝐨𝐧 𝐫𝐞𝐩𝐥𝐚𝐜𝐢𝐧𝐠 𝐚 𝐧𝐞𝐭𝐰𝐨𝐫𝐤 𝐭𝐡𝐚𝐭 𝐬𝐭𝐢𝐥𝐥 𝐰𝐨𝐫𝐤𝐬?: enterprise teams that pair clear governance with measurable telemetry turn complex architecture into predictable outcomes. Read the full breakdown and join the practitioner discussion."
     },
     {
       "direction": "company_to_personal",
       "source": "latest_sent_fallback",
-      "source_post_id": "6b297224e9080671966f4bec",
+      "source_post_id": "6b2b649b0e2d6912ecd8c7a7",
       "source_channel": "company",
       "target_channel": "personal",
       "target_channel_id": "6a244779c687a22dd469cdc4",
       "pillar": "netsec_comparator",
-      "headline": "🔍 Attackers now exploit critical CVEs in 5 days—yet most enterprises still run vulnerability scanners built for 30-day patch cycles.",
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7541156453928071168",
+      "headline": "🛡️ Audit fatigue is no longer a spreadsheet problem—in 2026, buyers demand continuous, API-verified proof across SOC 2, ISO 27001, DORA, and AI governance befor",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7541404874282921984",
       "suggested_angle": "Personal Profile executive quote-repost or top-comment amplification within 30 minutes adding Principal Architect field commentary.",
-      "commentary_draft": "Sharing our latest Vinay's Take on Tech analysis on 🔍 Attackers now exploit critical CVEs in 5 days—yet most enterprises still.... In real enterprise evaluations, day-2 operations, TCO predictability, and security telemetry matter far more than marketing benchmarks. Curious which architecture criteria your team prioritizes."
+      "commentary_draft": "Sharing our latest Vinay's Take on Tech analysis on 🛡️ Audit fatigue is no longer a spreadsheet problem—in 2026, buyers demand.... In real enterprise evaluations, day-2 operations, TCO predictability, and security telemetry matter far more than marketing benchmarks. Curious which architecture criteria your team prioritizes."
     }
   ],
   "tier1_outbound_targets": [
