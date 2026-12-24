@@ -1,42 +1,27 @@
 {
-  "generated_utc": "2026-12-24T08:59:15Z",
-  "generated_ast": "2026-12-24T11:59:15+03:00",
+  "generated_utc": "2026-12-24T17:20:49Z",
+  "generated_ast": "2026-12-24T20:20:49+03:00",
   "window_min": 120.0,
   "sla_minutes": 45,
-  "active_post_count": 1,
-  "active_posts": [
-    {
-      "post_id": "6b2972f2e9080671966f9a6d",
-      "channel": "company",
-      "channel_id": "6adddd022f1f5ed648c718d5",
-      "sent_at_utc": "2026-12-24T07:31:02Z",
-      "sent_at_ast": "2026-12-24T10:31:02+03:00",
-      "age_minutes": 88.22,
-      "within_45m_sla": false,
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7541767375713562624",
-      "pillar": "netsec_comparator",
-      "headline": "📡 Why do attackers dwell undetected inside networks running EDR and SIEM? Endpoints can be blinded—raw east-west packets never lie.",
-      "existing_first_comment": "When evaluating NDR in a live POC, mirror a real east-west core trunk carrying TLS 1.3 and Active Directory traffic—not a sterile lab replay—and measure false-positive rate per 1,000 hosts alongside packet-capture retrieval speed. Are your NetOps and SecOps teams sharing one NDR/NPM platform yet, or running separate tools?",
-      "metrics": {
-        "impressions": 0,
-        "reactions": 0,
-        "comments": 0,
-        "shares": 0,
-        "engagementRate": 0.0
-      },
-      "pin_comment": "Architect selection tip on 📡 Why do attackers dwell undetected inside networks running EDR and SIEM?...: ignore peak datasheet numbers and benchmark encrypted inspection throughput, day-2 policy automation, and 3-year renewal TCO against your real traffic profile. Which vendor criteria carries the highest weight in your current RFP?",
-      "pin_comment_chars": 334,
-      "reply_templates": [
-        "Great point — in production deployments of 📡 Why do attackers dwell undetected inside networks running EDR and SIEM?..., that exact operational trade-off usually surfaces during Day 2 handover rather than initial PoC. Have you standardized a specific telemetry check to catch it early?",
-        "Appreciate you sharing that perspective. Balancing architectural purity against budget, legacy dependencies, and team skillsets is where Principal Architects create real executive leverage.",
-        "Spot on. We are tracking this closely across netsec comparator programs — happy to compare notes on how your team structures governance and rollback gates for this."
-      ]
-    }
-  ],
+  "active_post_count": 0,
+  "active_posts": [],
   "cross_pollination_briefs": [
     {
+      "direction": "personal_to_company",
+      "source": "latest_sent_fallback",
+      "source_post_id": "6b2cf5c563d8044254ddc430",
+      "source_channel": "personal",
+      "target_channel": "company",
+      "target_channel_id": "6adddd022f1f5ed648c718d5",
+      "pillar": "personal_leadership",
+      "headline": "Most SASE architectures fail at the simplest boundary: keeping guest Wi-Fi completely decoupled from corporate trust.",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7541785241611313152",
+      "suggested_angle": "Company Page institutional amplification: comment as Vinay's Take on Tech within 30 minutes and share key enterprise takeaway.",
+      "commentary_draft": "Executive highlight from Vinay Upadhyay on Most SASE architectures fail at the simplest boundary: keeping guest Wi-Fi...: enterprise teams that pair clear governance with measurable telemetry turn complex architecture into predictable outcomes. Read the full breakdown and join the practitioner discussion."
+    },
+    {
       "direction": "company_to_personal",
-      "source": "active_golden_hour",
+      "source": "latest_sent_fallback",
       "source_post_id": "6b2972f2e9080671966f9a6d",
       "source_channel": "company",
       "target_channel": "personal",
@@ -46,19 +31,6 @@
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7541767375713562624",
       "suggested_angle": "Personal Profile executive quote-repost or top-comment amplification within 30 minutes adding Principal Architect field commentary.",
       "commentary_draft": "Sharing our latest Vinay's Take on Tech analysis on 📡 Why do attackers dwell undetected inside networks running EDR and SIEM?.... In real enterprise evaluations, day-2 operations, TCO predictability, and security telemetry matter far more than marketing benchmarks. Curious which architecture criteria your team prioritizes."
-    },
-    {
-      "direction": "personal_to_company",
-      "source": "latest_sent_fallback",
-      "source_post_id": "6b1ab486e8f515f50981c78d",
-      "source_channel": "personal",
-      "target_channel": "company",
-      "target_channel_id": "6adddd022f1f5ed648c718d5",
-      "pillar": "personal_leadership",
-      "headline": "🎬 60 seconds: SOC automation, how an alert becomes a contained incident without burning out your analysts.",
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541737153593110528",
-      "suggested_angle": "Company Page institutional amplification: comment as Vinay's Take on Tech within 30 minutes and share key enterprise takeaway.",
-      "commentary_draft": "Executive highlight from Vinay Upadhyay on 🎬 60 seconds: SOC automation, how an alert becomes a contained incident...: enterprise teams that pair clear governance with measurable telemetry turn complex architecture into predictable outcomes. Read the full breakdown and join the practitioner discussion."
     }
   ],
   "tier1_outbound_targets": [
