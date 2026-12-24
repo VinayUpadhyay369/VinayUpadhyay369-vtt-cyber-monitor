@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-24T00:16:00Z",
-  "generated_ast": "2026-12-24T03:16:00+03:00",
+  "generated_utc": "2026-12-24T11:26:21Z",
+  "generated_ast": "2026-12-24T14:26:21+03:00",
   "skills_dir": null,
   "repo_dir": ".",
   "skills_audit": {
@@ -169,9 +169,9 @@
   },
   "live_buffer": {
     "checked": true,
-    "personal_scheduled": 8,
+    "personal_scheduled": 0,
     "personal_drafts": 0,
-    "company_scheduled": 6,
+    "company_scheduled": 0,
     "company_drafts": 2,
     "missing_first_comment_ids": [],
     "orphan_draft_ids": [
