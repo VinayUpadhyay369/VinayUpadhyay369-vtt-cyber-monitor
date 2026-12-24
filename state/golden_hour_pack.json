@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-23T19:08:30Z",
-  "generated_ast": "2026-12-23T22:08:30+03:00",
+  "generated_utc": "2026-12-24T00:30:18Z",
+  "generated_ast": "2026-12-24T03:30:18+03:00",
   "window_min": 120.0,
   "sla_minutes": 45,
   "active_post_count": 0,
@@ -22,15 +22,15 @@
     {
       "direction": "company_to_personal",
       "source": "latest_sent_fallback",
-      "source_post_id": "6b2b649b0e2d6912ecd8c7a7",
+      "source_post_id": "6b2972ee09c616b361ae39c1",
       "source_channel": "company",
       "target_channel": "personal",
       "target_channel_id": "6a244779c687a22dd469cdc4",
       "pillar": "netsec_comparator",
-      "headline": "🛡️ Audit fatigue is no longer a spreadsheet problem—in 2026, buyers demand continuous, API-verified proof across SOC 2, ISO 27001, DORA, and AI governance befor",
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7541404874282921984",
+      "headline": "🛡️ Why can one stolen credential sweep 100% of a flat VLAN behind your NGFW in minutes? Perimeter rules ignore east-west flows.",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7541586411175542784",
       "suggested_angle": "Personal Profile executive quote-repost or top-comment amplification within 30 minutes adding Principal Architect field commentary.",
-      "commentary_draft": "Sharing our latest Vinay's Take on Tech analysis on 🛡️ Audit fatigue is no longer a spreadsheet problem—in 2026, buyers demand.... In real enterprise evaluations, day-2 operations, TCO predictability, and security telemetry matter far more than marketing benchmarks. Curious which architecture criteria your team prioritizes."
+      "commentary_draft": "Sharing our latest Vinay's Take on Tech analysis on 🛡️ Why can one stolen credential sweep 100% of a flat VLAN behind your.... In real enterprise evaluations, day-2 operations, TCO predictability, and security telemetry matter far more than marketing benchmarks. Curious which architecture criteria your team prioritizes."
     }
   ],
   "tier1_outbound_targets": [
