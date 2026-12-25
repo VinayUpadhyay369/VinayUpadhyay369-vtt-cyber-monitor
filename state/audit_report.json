@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-25T15:41:46Z",
-  "generated_ast": "2026-12-25T18:41:46+03:00",
+  "generated_utc": "2026-12-25T21:18:16Z",
+  "generated_ast": "2026-12-26T00:18:16+03:00",
   "skills_dir": null,
   "repo_dir": ".",
   "skills_audit": {
@@ -69,13 +69,31 @@
       "id": "F12-007",
       "check": "live_buffer",
       "severity": "CRITICAL",
+      "target": "buffer:personal:6b2ebfb02b0a871074ef8f63",
+      "line": null,
+      "message": "Scheduled post is missing mandatory #VinaysTakeOnTech hashtag.",
+      "remediation": "Append #VinaysTakeOnTech to post copy."
+    },
+    {
+      "id": "F12-008",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b2ebfb02b0a871074ef8f63",
+      "line": null,
+      "message": "Personal scheduled post at 2026-12-30 16:00 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-009",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
       "target": "buffer:company:6b296aa441d6af49db6be81c",
       "line": null,
       "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
       "remediation": "Review and either promote via locked publisher or delete orphan draft."
     },
     {
-      "id": "F12-008",
+      "id": "F12-010",
       "check": "live_buffer",
       "severity": "CRITICAL",
       "target": "buffer:company:6b296214d9439389ce734740",
@@ -143,13 +161,31 @@
       "id": "F12-007",
       "check": "live_buffer",
       "severity": "CRITICAL",
+      "target": "buffer:personal:6b2ebfb02b0a871074ef8f63",
+      "line": null,
+      "message": "Scheduled post is missing mandatory #VinaysTakeOnTech hashtag.",
+      "remediation": "Append #VinaysTakeOnTech to post copy."
+    },
+    {
+      "id": "F12-008",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b2ebfb02b0a871074ef8f63",
+      "line": null,
+      "message": "Personal scheduled post at 2026-12-30 16:00 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-009",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
       "target": "buffer:company:6b296aa441d6af49db6be81c",
       "line": null,
       "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
       "remediation": "Review and either promote via locked publisher or delete orphan draft."
     },
     {
-      "id": "F12-008",
+      "id": "F12-010",
       "check": "live_buffer",
       "severity": "CRITICAL",
       "target": "buffer:company:6b296214d9439389ce734740",
@@ -158,7 +194,16 @@
       "remediation": "Review and either promote via locked publisher or delete orphan draft."
     }
   ],
-  "warnings": [],
+  "warnings": [
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b2ebfb02b0a871074ef8f63",
+      "line": null,
+      "message": "Scheduled post 6b2ebfb02b0a871074ef8f63 (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    }
+  ],
   "checks_passed": 6,
   "checks_total": 9,
   "lock_compliance_pct": 44.4,
@@ -169,16 +214,20 @@
   },
   "live_buffer": {
     "checked": true,
-    "personal_scheduled": 0,
+    "personal_scheduled": 1,
     "personal_drafts": 0,
     "company_scheduled": 0,
     "company_drafts": 2,
-    "missing_first_comment_ids": [],
+    "missing_first_comment_ids": [
+      "6b2ebfb02b0a871074ef8f63"
+    ],
     "orphan_draft_ids": [
       "6b296aa441d6af49db6be81c",
       "6b296214d9439389ce734740"
     ],
-    "slot_drift_ids": [],
+    "slot_drift_ids": [
+      "6b2ebfb02b0a871074ef8f63"
+    ],
     "markdown_violation_ids": []
   },
   "checks": {
@@ -231,8 +280,8 @@
     },
     "live_buffer": {
       "status": "FAIL",
-      "issues": 2,
-      "missing_first_comment_count": 0
+      "issues": 4,
+      "missing_first_comment_count": 1
     }
   }
 }
