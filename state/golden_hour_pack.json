@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-25T06:25:45Z",
-  "generated_ast": "2026-12-25T09:25:45+03:00",
+  "generated_utc": "2026-12-25T15:49:25Z",
+  "generated_ast": "2026-12-25T18:49:25+03:00",
   "window_min": 120.0,
   "sla_minutes": 45,
   "active_post_count": 0,
@@ -9,15 +9,15 @@
     {
       "direction": "personal_to_company",
       "source": "latest_sent_fallback",
-      "source_post_id": "6b2cf5c563d8044254ddc430",
+      "source_post_id": "6b2e4750a9ef9e7b39b51081",
       "source_channel": "personal",
       "target_channel": "company",
       "target_channel_id": "6adddd022f1f5ed648c718d5",
-      "pillar": "personal_leadership",
-      "headline": "Most SASE architectures fail at the simplest boundary: keeping guest Wi-Fi completely decoupled from corporate trust.",
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7541785241611313152",
+      "pillar": "ccde_architecture",
+      "headline": "𝗗𝗮𝘆 𝟮𝟭 𝗼𝗳 𝟯𝟬 — 𝗩𝗧𝗧 | 𝗖𝗖𝗗𝗘: 𝗖𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝗔𝗽𝗽𝗹𝗶𝗰𝗮𝘁𝗶𝗼𝗻 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 𝗗𝗲𝘀𝗶𝗴𝗻",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540425885120827392",
       "suggested_angle": "Company Page institutional amplification: comment as Vinay's Take on Tech within 30 minutes and share key enterprise takeaway.",
-      "commentary_draft": "Executive highlight from Vinay Upadhyay on Most SASE architectures fail at the simplest boundary: keeping guest Wi-Fi...: enterprise teams that pair clear governance with measurable telemetry turn complex architecture into predictable outcomes. Read the full breakdown and join the practitioner discussion."
+      "commentary_draft": "Executive highlight from Vinay Upadhyay on 𝗗𝗮𝘆 𝟮𝟭 𝗼𝗳 𝟯𝟬 — 𝗩𝗧𝗧 𝗖𝗖𝗗𝗘: 𝗖𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝗔𝗽𝗽𝗹𝗶𝗰𝗮𝘁𝗶𝗼𝗻 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 𝗗𝗲𝘀𝗶𝗴𝗻: enterprise teams that pair clear governance with measurable telemetry turn complex architecture into predictable outcomes. Read the full breakdown and join the practitioner discussion."
     },
     {
       "direction": "company_to_personal",
