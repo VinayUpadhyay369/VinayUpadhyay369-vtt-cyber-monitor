@@ -3,8 +3,8 @@
 ## 1. Executive Summary
 
 - **Overall Status:** `CRITICAL`
-- **Generated (AST / Asia/Qatar):** `2026-12-25T03:11:02+03:00`
-- **Generated (UTC):** `2026-12-25T00:11:02Z`
+- **Generated (AST / Asia/Qatar):** `2026-12-25T08:56:16+03:00`
+- **Generated (UTC):** `2026-12-25T05:56:16Z`
 - **Runway SLA Policy:** Hard Floor `>= 48h` (P0) | Rolling Target `>= 72h` (P1)
 - **Buffer Org Scheduled Capacity:** `5000` posts (`Org 6a24471ec35a1b9f38b08a7a`)
 - **Active Alerts:** `4` | **Dispatch Orders:** `20`
@@ -20,7 +20,6 @@
 
 | Priority | Channel | Slot (AST) | Pillar | Target Skill | Action | Reason |
 |---|---|---|---|---|---|---|
-| `P0` | personal | `2026-12-25T08:30:00+03:00` | architect_to_cto | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P0` | company | `2026-12-25T10:30:00+03:00` | netsec_comparator | `netsec-linkedin-comparator` | produce_and_schedule | Missing company slot inside 48h SLA floor |
 | `P0` | personal | `2026-12-25T12:30:00+03:00` | cybersecurity_knowledge | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P0` | personal | `2026-12-25T16:30:00+03:00` | daily_tech_learning | `vtt-personal-daily-tech-learning` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
@@ -32,14 +31,15 @@
 | `P0` | personal | `2026-12-26T16:30:00+03:00` | daily_tech_learning | `vtt-personal-daily-tech-learning` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P0` | company | `2026-12-26T18:00:00+03:00` | netsec_comparator | `netsec-linkedin-comparator` | produce_and_schedule | Missing company slot inside 48h SLA floor |
 | `P0` | personal | `2026-12-26T20:30:00+03:00` | ccde_architecture | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
-| `P1` | personal | `2026-12-27T08:30:00+03:00` | architect_to_cto | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 72h target horizon |
+| `P0` | personal | `2026-12-27T08:30:00+03:00` | architect_to_cto | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P1` | company | `2026-12-27T10:30:00+03:00` | netsec_comparator | `netsec-linkedin-comparator` | produce_and_schedule | Missing company slot inside 72h target horizon |
 | `P1` | personal | `2026-12-27T12:30:00+03:00` | cybersecurity_knowledge | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 72h target horizon |
 | `P1` | personal | `2026-12-27T16:30:00+03:00` | daily_tech_learning | `vtt-personal-daily-tech-learning` | produce_and_schedule | Missing personal slot inside 72h target horizon |
 | `P1` | company | `2026-12-27T18:00:00+03:00` | netsec_comparator | `netsec-linkedin-comparator` | produce_and_schedule | Missing company slot inside 72h target horizon |
 | `P1` | personal | `2026-12-27T20:30:00+03:00` | ccde_architecture | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 72h target horizon |
-| `P2` | company | `2026-12-25T03:10:58+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296aa441d6af49db6be81c: Asset-less draft sitting in Buffer |
-| `P2` | company | `2026-12-25T03:10:58+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296214d9439389ce734740: Unscheduled draft sitting in Buffer |
+| `P1` | personal | `2026-12-28T08:30:00+03:00` | architect_to_cto | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 72h target horizon |
+| `P2` | company | `2026-12-25T08:56:13+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296aa441d6af49db6be81c: Asset-less draft sitting in Buffer |
+| `P2` | company | `2026-12-25T08:56:13+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296214d9439389ce734740: Unscheduled draft sitting in Buffer |
 
 ## 4. Staging Vault Readiness (Days 3–7 Sealed Buffer)
 
