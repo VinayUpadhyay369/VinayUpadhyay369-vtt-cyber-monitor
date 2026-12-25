@@ -3,8 +3,8 @@
 ## 1. Executive Summary
 
 - **Overall Status:** `CRITICAL`
-- **Generated (AST / Asia/Qatar):** `2026-12-24T21:41:58+03:00`
-- **Generated (UTC):** `2026-12-24T18:41:58Z`
+- **Generated (AST / Asia/Qatar):** `2026-12-25T03:11:02+03:00`
+- **Generated (UTC):** `2026-12-25T00:11:02Z`
 - **Runway SLA Policy:** Hard Floor `>= 48h` (P0) | Rolling Target `>= 72h` (P1)
 - **Buffer Org Scheduled Capacity:** `5000` posts (`Org 6a24471ec35a1b9f38b08a7a`)
 - **Active Alerts:** `4` | **Dispatch Orders:** `20`
@@ -38,8 +38,8 @@
 | `P1` | personal | `2026-12-27T16:30:00+03:00` | daily_tech_learning | `vtt-personal-daily-tech-learning` | produce_and_schedule | Missing personal slot inside 72h target horizon |
 | `P1` | company | `2026-12-27T18:00:00+03:00` | netsec_comparator | `netsec-linkedin-comparator` | produce_and_schedule | Missing company slot inside 72h target horizon |
 | `P1` | personal | `2026-12-27T20:30:00+03:00` | ccde_architecture | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 72h target horizon |
-| `P2` | company | `2026-12-24T21:41:54+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296aa441d6af49db6be81c: Asset-less draft sitting in Buffer |
-| `P2` | company | `2026-12-24T21:41:54+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296214d9439389ce734740: Unscheduled draft sitting in Buffer |
+| `P2` | company | `2026-12-25T03:10:58+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296aa441d6af49db6be81c: Asset-less draft sitting in Buffer |
+| `P2` | company | `2026-12-25T03:10:58+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296214d9439389ce734740: Unscheduled draft sitting in Buffer |
 
 ## 4. Staging Vault Readiness (Days 3–7 Sealed Buffer)
 
