@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-26T02:25:45Z",
-  "generated_ast": "2026-12-26T05:25:45+03:00",
+  "generated_utc": "2026-12-26T11:05:56Z",
+  "generated_ast": "2026-12-26T14:05:56+03:00",
   "window_min": 120.0,
   "sla_minutes": 45,
   "active_post_count": 0,
@@ -9,15 +9,15 @@
     {
       "direction": "personal_to_company",
       "source": "latest_sent_fallback",
-      "source_post_id": "6b2e4750a9ef9e7b39b51081",
+      "source_post_id": "6b2f98db900ae360ee2460c7",
       "source_channel": "personal",
       "target_channel": "company",
       "target_channel_id": "6adddd022f1f5ed648c718d5",
-      "pillar": "ccde_architecture",
-      "headline": "𝗗𝗮𝘆 𝟮𝟭 𝗼𝗳 𝟯𝟬 — 𝗩𝗧𝗧 | 𝗖𝗖𝗗𝗘: 𝗖𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝗔𝗽𝗽𝗹𝗶𝗰𝗮𝘁𝗶𝗼𝗻 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 𝗗𝗲𝘀𝗶𝗴𝗻",
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540425885120827392",
+      "pillar": "personal_leadership",
+      "headline": "𝗖𝗜𝗦𝗢 & 𝗔𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁 𝗧𝗿𝗮𝗱𝗲-𝗢𝗳𝗳𝘀 (𝗗𝗮𝘆 𝟲/𝟯𝟬): 𝗦𝗲𝗰𝘂𝗿𝗶𝗻𝗴 𝗗𝗮𝘁𝗮 𝗶𝗻 𝗠𝗼𝘁𝗶𝗼𝗻 — 𝗖𝗿𝘆𝗽𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝘆, 𝗟𝗮𝘁𝗲𝗻𝗰𝘆 & 𝗘𝗺𝗮𝗶𝗹 𝗧𝗿𝘂𝘀𝘁 🌐🔐",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540379076247654400",
       "suggested_angle": "Company Page institutional amplification: comment as Vinay's Take on Tech within 30 minutes and share key enterprise takeaway.",
-      "commentary_draft": "Executive highlight from Vinay Upadhyay on 𝗗𝗮𝘆 𝟮𝟭 𝗼𝗳 𝟯𝟬 — 𝗩𝗧𝗧 𝗖𝗖𝗗𝗘: 𝗖𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝗔𝗽𝗽𝗹𝗶𝗰𝗮𝘁𝗶𝗼𝗻 𝗦𝗲𝗿𝘃𝗶𝗰𝗲 𝗗𝗲𝘀𝗶𝗴𝗻: enterprise teams that pair clear governance with measurable telemetry turn complex architecture into predictable outcomes. Read the full breakdown and join the practitioner discussion."
+      "commentary_draft": "Executive highlight from Vinay Upadhyay on 𝗖𝗜𝗦𝗢 & 𝗔𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁 𝗧𝗿𝗮𝗱𝗲-𝗢𝗳𝗳𝘀 (𝗗𝗮𝘆 𝟲/𝟯𝟬): 𝗦𝗲𝗰𝘂𝗿𝗶𝗻𝗴 𝗗𝗮𝘁𝗮 𝗶𝗻 𝗠𝗼𝘁𝗶𝗼𝗻 —...: enterprise teams that pair clear governance with measurable telemetry turn complex architecture into predictable outcomes. Read the full breakdown and join the practitioner discussion."
     },
     {
       "direction": "company_to_personal",
