@@ -3,8 +3,8 @@
 ## 1. Executive Summary
 
 - **Overall Status:** `CRITICAL`
-- **Generated (AST / Asia/Qatar):** `2026-12-26T23:06:33+03:00`
-- **Generated (UTC):** `2026-12-26T20:06:33Z`
+- **Generated (AST / Asia/Qatar):** `2026-12-27T02:38:39+03:00`
+- **Generated (UTC):** `2026-12-26T23:38:39Z`
 - **Runway SLA Policy:** Hard Floor `>= 48h` (P0) | Rolling Target `>= 72h` (P1)
 - **Buffer Org Scheduled Capacity:** `5000` posts (`Org 6a24471ec35a1b9f38b08a7a`)
 - **Active Alerts:** `6` | **Dispatch Orders:** `22`
@@ -38,9 +38,9 @@
 | `P1` | personal | `2026-12-29T16:30:00+03:00` | daily_tech_learning | `vtt-personal-daily-tech-learning` | produce_and_schedule | Missing personal slot inside 72h target horizon |
 | `P1` | company | `2026-12-29T18:00:00+03:00` | netsec_comparator | `netsec-linkedin-comparator` | produce_and_schedule | Missing company slot inside 72h target horizon |
 | `P1` | personal | `2026-12-29T20:30:00+03:00` | ccde_architecture | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 72h target horizon |
-| `P2` | company | `2026-12-26T23:06:29+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296aa441d6af49db6be81c: Asset-less draft sitting in Buffer |
-| `P2` | company | `2026-12-26T23:06:29+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296214d9439389ce734740: Unscheduled draft sitting in Buffer |
-| `P2` | personal | `2026-12-26T23:06:29+03:00` | first_comment_enrichment | `vtt-linkedin-golden-hour-agent` | attach_first_comment | 1 scheduled personal post(s) missing native LinkedIn firstComment |
+| `P2` | company | `2026-12-27T02:38:36+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296aa441d6af49db6be81c: Asset-less draft sitting in Buffer |
+| `P2` | company | `2026-12-27T02:38:36+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296214d9439389ce734740: Unscheduled draft sitting in Buffer |
+| `P2` | personal | `2026-12-27T02:38:36+03:00` | first_comment_enrichment | `vtt-linkedin-golden-hour-agent` | attach_first_comment | 1 scheduled personal post(s) missing native LinkedIn firstComment |
 | `P2` | personal | `2026-12-30T16:30:00+03:00` | daily_tech_learning | `vtt-program-manager` | reschedule_drift | Reschedule post 6b2ebfb02b0a871074ef8f63 from 2026-12-30T16:00:00+03:00 to 2026-12-30T16:30:00+03:00 (off_slot_drift) |
 
 ## 4. Staging Vault Readiness (Days 3–7 Sealed Buffer)
