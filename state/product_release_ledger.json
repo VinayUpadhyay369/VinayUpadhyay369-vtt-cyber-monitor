@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "last_successful_scan_utc": "2026-12-26T22:48:38Z",
+  "last_successful_scan_utc": "2026-12-27T22:53:38Z",
   "last_published_at_utc": "2026-12-10T06:43:58Z",
-  "total_runs": 72,
+  "total_runs": 73,
   "seen_uids": {
     "d1ba1c5d0f556b4cfd84": "2026-12-10T06:43:58Z",
     "907e98426107f32f674e": "2026-12-10T06:43:58Z",
@@ -781,7 +781,10 @@
     "1ba8385461f4147a5a4d": "2026-12-25T23:27:01Z",
     "01b6466585297a166915": "2026-12-26T22:48:38Z",
     "2a8d1ddef4a7f69337ea": "2026-12-26T22:48:38Z",
-    "8c1f2db83c3d10e97808": "2026-12-26T22:48:38Z"
+    "8c1f2db83c3d10e97808": "2026-12-26T22:48:38Z",
+    "d0fd2c380869edc87e9c": "2026-12-27T22:53:38Z",
+    "2372c272cbac81f41edd": "2026-12-27T22:53:38Z",
+    "87430096aa09bdecde1e": "2026-12-27T22:53:38Z"
   },
   "published_items": [
     {
@@ -1516,6 +1519,15 @@
       "run_ast": "2026-12-27 01:48 AM AST",
       "status": "no_qualifying_releases",
       "healthy_sources": 35,
+      "qualifying": 0,
+      "released_count": 0,
+      "published_titles": []
+    },
+    {
+      "run_utc": "2026-12-27T22:53:38Z",
+      "run_ast": "2026-12-28 01:53 AM AST",
+      "status": "no_qualifying_releases",
+      "healthy_sources": 34,
       "qualifying": 0,
       "released_count": 0,
       "published_titles": []
