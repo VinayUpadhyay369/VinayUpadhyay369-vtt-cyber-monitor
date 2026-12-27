@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-27T05:37:50Z",
-  "generated_ast": "2026-12-27T08:37:50+03:00",
+  "generated_utc": "2026-12-27T15:17:06Z",
+  "generated_ast": "2026-12-27T18:17:06+03:00",
   "skills_dir": null,
   "repo_dir": ".",
   "skills_audit": {
@@ -87,13 +87,112 @@
       "id": "F12-009",
       "check": "live_buffer",
       "severity": "CRITICAL",
+      "target": "buffer:personal:6b30ad97eecc05c0d3d6796c",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-03 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-010",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30ad9b3b7750b7ea5471f0",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-05 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-011",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30ad9908ffecf39ecc4d26",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-06 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-012",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30ec9c099bea9d03f7e73d",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-10 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-013",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30d2ee3e18cd5004984e64",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-12 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-014",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30d2f03e18cd5004984e66",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-13 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-015",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30eca0d03096894376271c",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-17 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-016",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30eca1e1a66c0620b54381",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-19 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-017",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30ad9c7c55a0d3257e37fc",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-26 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-018",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:company:6b2f59ab73b72b98a4fc4634",
+      "line": null,
+      "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
+      "remediation": "Review and either promote via locked publisher or delete orphan draft."
+    },
+    {
+      "id": "F12-019",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:company:6b2f59a51190b2fe84e5e508",
+      "line": null,
+      "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
+      "remediation": "Review and either promote via locked publisher or delete orphan draft."
+    },
+    {
+      "id": "F12-020",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
       "target": "buffer:company:6b296aa441d6af49db6be81c",
       "line": null,
       "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
       "remediation": "Review and either promote via locked publisher or delete orphan draft."
     },
     {
-      "id": "F12-010",
+      "id": "F12-021",
       "check": "live_buffer",
       "severity": "CRITICAL",
       "target": "buffer:company:6b296214d9439389ce734740",
@@ -179,13 +278,112 @@
       "id": "F12-009",
       "check": "live_buffer",
       "severity": "CRITICAL",
+      "target": "buffer:personal:6b30ad97eecc05c0d3d6796c",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-03 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-010",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30ad9b3b7750b7ea5471f0",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-05 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-011",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30ad9908ffecf39ecc4d26",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-06 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-012",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30ec9c099bea9d03f7e73d",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-10 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-013",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30d2ee3e18cd5004984e64",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-12 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-014",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30d2f03e18cd5004984e66",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-13 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-015",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30eca0d03096894376271c",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-17 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-016",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30eca1e1a66c0620b54381",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-19 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-017",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:personal:6b30ad9c7c55a0d3257e37fc",
+      "line": null,
+      "message": "Personal scheduled post at 2027-01-26 10:30 AST violates Option B 4-slot cadence (non-Option-B).",
+      "remediation": "Reschedule to 08:30, 12:30, 16:30, or 20:30 AST (±15m)."
+    },
+    {
+      "id": "F12-018",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:company:6b2f59ab73b72b98a4fc4634",
+      "line": null,
+      "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
+      "remediation": "Review and either promote via locked publisher or delete orphan draft."
+    },
+    {
+      "id": "F12-019",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
+      "target": "buffer:company:6b2f59a51190b2fe84e5e508",
+      "line": null,
+      "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
+      "remediation": "Review and either promote via locked publisher or delete orphan draft."
+    },
+    {
+      "id": "F12-020",
+      "check": "live_buffer",
+      "severity": "CRITICAL",
       "target": "buffer:company:6b296aa441d6af49db6be81c",
       "line": null,
       "message": "Orphan draft post detected on company channel (6adddd022f1f5ed648c718d5).",
       "remediation": "Review and either promote via locked publisher or delete orphan draft."
     },
     {
-      "id": "F12-010",
+      "id": "F12-021",
       "check": "live_buffer",
       "severity": "CRITICAL",
       "target": "buffer:company:6b296214d9439389ce734740",
@@ -202,6 +400,78 @@
       "line": null,
       "message": "Scheduled post 6b2ebfb02b0a871074ef8f63 (personal) is missing native metadata.linkedin.firstComment.",
       "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b30ad97eecc05c0d3d6796c",
+      "line": null,
+      "message": "Scheduled post 6b30ad97eecc05c0d3d6796c (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b30ad9b3b7750b7ea5471f0",
+      "line": null,
+      "message": "Scheduled post 6b30ad9b3b7750b7ea5471f0 (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b30ad9908ffecf39ecc4d26",
+      "line": null,
+      "message": "Scheduled post 6b30ad9908ffecf39ecc4d26 (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b30ec9c099bea9d03f7e73d",
+      "line": null,
+      "message": "Scheduled post 6b30ec9c099bea9d03f7e73d (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b30d2ee3e18cd5004984e64",
+      "line": null,
+      "message": "Scheduled post 6b30d2ee3e18cd5004984e64 (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b30d2f03e18cd5004984e66",
+      "line": null,
+      "message": "Scheduled post 6b30d2f03e18cd5004984e66 (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b30eca0d03096894376271c",
+      "line": null,
+      "message": "Scheduled post 6b30eca0d03096894376271c (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b30eca1e1a66c0620b54381",
+      "line": null,
+      "message": "Scheduled post 6b30eca1e1a66c0620b54381 (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
+    },
+    {
+      "check": "live_buffer",
+      "severity": "WARNING",
+      "target": "buffer:personal:6b30ad9c7c55a0d3257e37fc",
+      "line": null,
+      "message": "Scheduled post 6b30ad9c7c55a0d3257e37fc (personal) is missing native metadata.linkedin.firstComment.",
+      "remediation": "Run golden_hour_radar.py --attach-first-comments or pass --first-comment when scheduling."
     }
   ],
   "checks_passed": 6,
@@ -214,19 +484,39 @@
   },
   "live_buffer": {
     "checked": true,
-    "personal_scheduled": 1,
+    "personal_scheduled": 10,
     "personal_drafts": 0,
-    "company_scheduled": 2,
-    "company_drafts": 2,
+    "company_scheduled": 0,
+    "company_drafts": 4,
     "missing_first_comment_ids": [
-      "6b2ebfb02b0a871074ef8f63"
+      "6b2ebfb02b0a871074ef8f63",
+      "6b30ad97eecc05c0d3d6796c",
+      "6b30ad9b3b7750b7ea5471f0",
+      "6b30ad9908ffecf39ecc4d26",
+      "6b30ec9c099bea9d03f7e73d",
+      "6b30d2ee3e18cd5004984e64",
+      "6b30d2f03e18cd5004984e66",
+      "6b30eca0d03096894376271c",
+      "6b30eca1e1a66c0620b54381",
+      "6b30ad9c7c55a0d3257e37fc"
     ],
     "orphan_draft_ids": [
+      "6b2f59ab73b72b98a4fc4634",
+      "6b2f59a51190b2fe84e5e508",
       "6b296aa441d6af49db6be81c",
       "6b296214d9439389ce734740"
     ],
     "slot_drift_ids": [
-      "6b2ebfb02b0a871074ef8f63"
+      "6b2ebfb02b0a871074ef8f63",
+      "6b30ad97eecc05c0d3d6796c",
+      "6b30ad9b3b7750b7ea5471f0",
+      "6b30ad9908ffecf39ecc4d26",
+      "6b30ec9c099bea9d03f7e73d",
+      "6b30d2ee3e18cd5004984e64",
+      "6b30d2f03e18cd5004984e66",
+      "6b30eca0d03096894376271c",
+      "6b30eca1e1a66c0620b54381",
+      "6b30ad9c7c55a0d3257e37fc"
     ],
     "markdown_violation_ids": []
   },
@@ -280,8 +570,8 @@
     },
     "live_buffer": {
       "status": "FAIL",
-      "issues": 4,
-      "missing_first_comment_count": 1
+      "issues": 15,
+      "missing_first_comment_count": 10
     }
   }
 }
