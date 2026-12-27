@@ -3,8 +3,8 @@
 ## 1. Executive Summary
 
 - **Overall Status:** `CRITICAL`
-- **Generated (AST / Asia/Qatar):** `2026-12-27T18:17:08+03:00`
-- **Generated (UTC):** `2026-12-27T15:17:08Z`
+- **Generated (AST / Asia/Qatar):** `2026-12-27T23:38:16+03:00`
+- **Generated (UTC):** `2026-12-27T20:38:16Z`
 - **Runway SLA Policy:** Hard Floor `>= 48h` (P0) | Rolling Target `>= 72h` (P1)
 - **Buffer Org Scheduled Capacity:** `5000` posts (`Org 6a24471ec35a1b9f38b08a7a`)
 - **Active Alerts:** `6` | **Dispatch Orders:** `32`
@@ -20,7 +20,6 @@
 
 | Priority | Channel | Slot (AST) | Pillar | Target Skill | Action | Reason |
 |---|---|---|---|---|---|---|
-| `P0` | personal | `2026-12-27T20:30:00+03:00` | ccde_architecture | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P0` | personal | `2026-12-28T08:30:00+03:00` | architect_to_cto | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P0` | company | `2026-12-28T10:30:00+03:00` | netsec_comparator | `netsec-linkedin-comparator` | produce_and_schedule | Missing company slot inside 48h SLA floor |
 | `P0` | personal | `2026-12-28T12:30:00+03:00` | cybersecurity_knowledge | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
@@ -32,16 +31,17 @@
 | `P0` | personal | `2026-12-29T12:30:00+03:00` | cybersecurity_knowledge | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P0` | personal | `2026-12-29T16:30:00+03:00` | daily_tech_learning | `vtt-personal-daily-tech-learning` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P0` | company | `2026-12-29T18:00:00+03:00` | netsec_comparator | `netsec-linkedin-comparator` | produce_and_schedule | Missing company slot inside 48h SLA floor |
-| `P1` | personal | `2026-12-29T20:30:00+03:00` | ccde_architecture | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 72h target horizon |
+| `P0` | personal | `2026-12-29T20:30:00+03:00` | ccde_architecture | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 48h SLA floor |
 | `P1` | personal | `2026-12-30T08:30:00+03:00` | architect_to_cto | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 72h target horizon |
 | `P1` | company | `2026-12-30T10:30:00+03:00` | netsec_comparator | `netsec-linkedin-comparator` | produce_and_schedule | Missing company slot inside 72h target horizon |
 | `P1` | personal | `2026-12-30T12:30:00+03:00` | cybersecurity_knowledge | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 72h target horizon |
 | `P1` | company | `2026-12-30T18:00:00+03:00` | netsec_comparator | `netsec-linkedin-comparator` | produce_and_schedule | Missing company slot inside 72h target horizon |
-| `P2` | company | `2026-12-27T18:17:01+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b2f59ab73b72b98a4fc4634: Unscheduled draft sitting in Buffer |
-| `P2` | company | `2026-12-27T18:17:01+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b2f59a51190b2fe84e5e508: Unscheduled draft sitting in Buffer |
-| `P2` | company | `2026-12-27T18:17:01+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296aa441d6af49db6be81c: Asset-less draft sitting in Buffer |
-| `P2` | company | `2026-12-27T18:17:01+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296214d9439389ce734740: Unscheduled draft sitting in Buffer |
-| `P2` | personal | `2026-12-27T18:17:01+03:00` | first_comment_enrichment | `vtt-linkedin-golden-hour-agent` | attach_first_comment | 10 scheduled personal post(s) missing native LinkedIn firstComment |
+| `P1` | personal | `2026-12-30T20:30:00+03:00` | ccde_architecture | `vtt-personal-ccde-cyber-decks` | produce_and_schedule | Missing personal slot inside 72h target horizon |
+| `P2` | company | `2026-12-27T23:38:13+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b2f59ab73b72b98a4fc4634: Unscheduled draft sitting in Buffer |
+| `P2` | company | `2026-12-27T23:38:13+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b2f59a51190b2fe84e5e508: Unscheduled draft sitting in Buffer |
+| `P2` | company | `2026-12-27T23:38:13+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296aa441d6af49db6be81c: Asset-less draft sitting in Buffer |
+| `P2` | company | `2026-12-27T23:38:13+03:00` | queue_hygiene | `vtt-program-manager` | cleanup_orphan_draft | Remove or resolve orphan draft 6b296214d9439389ce734740: Unscheduled draft sitting in Buffer |
+| `P2` | personal | `2026-12-27T23:38:13+03:00` | first_comment_enrichment | `vtt-linkedin-golden-hour-agent` | attach_first_comment | 10 scheduled personal post(s) missing native LinkedIn firstComment |
 | `P2` | personal | `2026-12-30T16:30:00+03:00` | daily_tech_learning | `vtt-program-manager` | reschedule_drift | Reschedule post 6b2ebfb02b0a871074ef8f63 from 2026-12-30T16:00:00+03:00 to 2026-12-30T16:30:00+03:00 (off_slot_drift) |
 | `P2` | personal | `2027-01-03T12:30:00+03:00` | cybersecurity_knowledge | `vtt-program-manager` | reschedule_drift | Reschedule post 6b30ad97eecc05c0d3d6796c from 2027-01-03T10:30:00+03:00 to 2027-01-03T12:30:00+03:00 (off_slot_drift) |
 | `P2` | personal | `2027-01-05T12:30:00+03:00` | cybersecurity_knowledge | `vtt-program-manager` | reschedule_drift | Reschedule post 6b30ad9b3b7750b7ea5471f0 from 2027-01-05T10:30:00+03:00 to 2027-01-05T12:30:00+03:00 (off_slot_drift) |
