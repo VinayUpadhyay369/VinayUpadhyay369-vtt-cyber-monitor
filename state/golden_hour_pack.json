@@ -1,6 +1,6 @@
 {
-  "generated_utc": "2026-12-27T01:40:44Z",
-  "generated_ast": "2026-12-27T04:40:44+03:00",
+  "generated_utc": "2026-12-27T08:59:23Z",
+  "generated_ast": "2026-12-27T11:59:23+03:00",
   "window_min": 120.0,
   "sla_minutes": 45,
   "active_post_count": 0,
@@ -22,15 +22,15 @@
     {
       "direction": "company_to_personal",
       "source": "latest_sent_fallback",
-      "source_post_id": "6b2972f2e9080671966f9a6d",
+      "source_post_id": "6b2f59a0b240e18b87cf889f",
       "source_channel": "company",
       "target_channel": "personal",
       "target_channel_id": "6a244779c687a22dd469cdc4",
       "pillar": "netsec_comparator",
-      "headline": "📡 Why do attackers dwell undetected inside networks running EDR and SIEM? Endpoints can be blinded—raw east-west packets never lie.",
-      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7541767375713562624",
+      "headline": "Hardcoded secrets are still one of the fastest paths from a leaked CI/CD token to full cloud lateral movement.",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7542779072511139840",
       "suggested_angle": "Personal Profile executive quote-repost or top-comment amplification within 30 minutes adding Principal Architect field commentary.",
-      "commentary_draft": "Sharing our latest Vinay's Take on Tech analysis on 📡 Why do attackers dwell undetected inside networks running EDR and SIEM?.... In real enterprise evaluations, day-2 operations, TCO predictability, and security telemetry matter far more than marketing benchmarks. Curious which architecture criteria your team prioritizes."
+      "commentary_draft": "Sharing our latest Vinay's Take on Tech analysis on Hardcoded secrets are still one of the fastest paths from a leaked CI/CD.... In real enterprise evaluations, day-2 operations, TCO predictability, and security telemetry matter far more than marketing benchmarks. Curious which architecture criteria your team prioritizes."
     }
   ],
   "tier1_outbound_targets": [
