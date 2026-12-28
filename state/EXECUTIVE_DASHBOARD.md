@@ -3,8 +3,8 @@
 ## 1. Executive Summary
 
 - **Overall Status:** `CRITICAL`
-- **Generated (AST / Asia/Qatar):** `2026-12-28T09:15:19+03:00`
-- **Generated (UTC):** `2026-12-28T06:15:19Z`
+- **Generated (AST / Asia/Qatar):** `2026-12-28T13:03:36+03:00`
+- **Generated (UTC):** `2026-12-28T10:03:36Z`
 - **Runway SLA Policy:** Hard Floor `>= 48h` (P0) | Rolling Target `>= 72h` (P1)
 - **Buffer Org Scheduled Capacity:** `5000` posts (`Org 6a24471ec35a1b9f38b08a7a`)
 - **Active Alerts:** `6` | **Dispatch Orders:** `32`
@@ -66,8 +66,8 @@
 - **Current Followers:** `0` | **Target (60d):** `15000` | **Pacing Status:** `TRACKING`
 - **Daily Velocity:** `0.0` followers/day | **Required Velocity:** `254.24` followers/day
 - **LinkedIn SSI Composite:** `0.0/100` (Target `>= 85/100`)
-- **Buffer Metrics Ledger:** Updated `2026-12-27T09:07:46Z` | Tracked Posts: `381`
-- **Master Editorial Calendar:** Horizon `14d` | Generated `2026-12-27T09:07:49Z`
+- **Buffer Metrics Ledger:** Updated `2026-12-28T10:03:32Z` | Tracked Posts: `383`
+- **Master Editorial Calendar:** Horizon `14d` | Generated `2026-12-28T10:03:36Z`
 
 ## 6. Fleet Health, Publish Mutex & Governance Drift Alerts
 
